@@ -1,10 +1,10 @@
 {
-    "generated":  "2026-12-08T14:02:02Z",
-    "generated_epoch":  1796738522,
+    "generated":  "2026-12-08T14:12:02Z",
+    "generated_epoch":  1796739122,
     "as_of":  "2026-11-20",
     "vm":  "VM1317 (Wagon) - 1 VM today; rolls into a combined total as more come online",
     "fleet_24_7":  true,
-    "uptime_h":  0.6,
+    "uptime_h":  0.7,
     "dials":  {
                   "analyzing_done_pct":  88,
                   "analyzing_left_pct":  12,
