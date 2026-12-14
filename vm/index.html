@@ -33,19 +33,19 @@ The morning research (10 agents, 5 angles) is kept below. Prices exclude VAT, 24
 <tbody>
 <tr>
 <td>1</td>
-<td>AWS WorkSpaces 128 GB</td>
-<td><strong>85</strong></td>
-<td>~720</td>
-<td>Seoul</td>
-<td>No</td>
-</tr>
-<tr>
-<td>2</td>
 <td>Servers99 EPYC 128 GB</td>
 <td><strong>85</strong></td>
 <td>~554</td>
 <td>Seoul</td>
 <td>No (passport check)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>AWS WorkSpaces 128 GB</td>
+<td><strong>83</strong> (locks on disconnect by default)</td>
+<td>~720</td>
+<td>Seoul</td>
+<td>No</td>
 </tr>
 <tr>
 <td>3</td>
@@ -89,7 +89,7 @@ The morning research (10 agents, 5 angles) is kept below. Prices exclude VAT, 24
 </tr>
 </tbody>
 </table></div>
-<p>Next step: a ~€60 one-week WorkSpaces test (Cowork starts? automation keeps working after disconnect?) before any switch. Every 64 GB option is excluded.</p>
+<p>Next step: order Servers99 Seoul from your own connection (passport check, first month not refundable), or first run the ~€60 one-week WorkSpaces test with os-auto-lock switched off. Every 64 GB option is excluded.</p>
 <p>Judge: Claude Opus 5.5 at max effort; 5 verifier agents read every provider page from the VM today. All prices are in EUR, excluding VAT, converted at the ECB 11 Dec rates (1.082 USD, 1.4024 SGD and 1,434.19 KRW per EUR).</p>
 <p><strong>What this is based on</strong></p>
 <ul>
@@ -99,6 +99,12 @@ The morning research (10 agents, 5 angles) is kept below. Prices exclude VAT, 24
 <li>Hardware virtualization is not passed through to it (VirtualizationFirmwareEnabled = False). That is why Cowork's VM fails here: Windows error 0x80370102, logged 2,626 times in cowork_vm_node.log. Codex saw the same error again today.</li>
 </ul>
 </li>
+</ul>
+<p><strong>Addendum 18:45 UTC (Codex checked, curator verified on the AWS pages):</strong></p>
+<ul>
+<li>Amazon DCV, the protocol WorkSpaces uses, has <code>os-auto-lock</code> = 1 by default on Windows: "the OS session is locked when the last client connection is closed" (<a href="https://docs.aws.amazon.com/dcv/latest/adminguide/config-param-ref.html" target="_blank" rel="noopener">AWS DCV parameters</a>). On a default WorkSpace, closing the client therefore locks Windows and stops screen-driven automation, unless that setting can be switched off and the switch survives AWS maintenance.</li>
+<li>The default quota is one GeneralPurpose.8xlarge per account per Region, and it is adjustable (<a href="https://docs.aws.amazon.com/workspaces/latest/adminguide/workspaces-limits.html" target="_blank" rel="noopener">AWS quotas</a>). One is enough.</li>
+<li><strong>Re-score:</strong> WorkSpaces' "Windows stack" sub-score drops from 78 to 65, so its Quality drops from 85 to <strong>about 83</strong>. <strong>Servers99 Seoul (85%) becomes the primary pick.</strong> It is a physical Windows Server with plain RDP, where the usual auto-logon + tscon fix keeps the session unlocked, and Cowork runs without nesting. The ~EUR 60 WorkSpaces test is still the cheapest way to try a Seoul desktop first, but it must include switching <code>os-auto-lock</code> off.</li>
 </ul>
 <h3>Ranked table</h3>
 <div class="tw"><table class="wide">
