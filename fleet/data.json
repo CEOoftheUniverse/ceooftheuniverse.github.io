@@ -1,10 +1,10 @@
 {
-    "generated":  "2026-12-14T13:42:03Z",
-    "generated_epoch":  1797255723,
+    "generated":  "2026-12-14T13:52:04Z",
+    "generated_epoch":  1797256324,
     "as_of":  "2026-11-20",
     "vm":  "VM1317 (Wagon) - 1 VM today; rolls into a combined total as more come online",
     "fleet_24_7":  true,
-    "uptime_h":  7.8,
+    "uptime_h":  8,
     "dials":  {
                   "analyzing_done_pct":  88,
                   "analyzing_left_pct":  12,
@@ -167,11 +167,11 @@
                  "roster_total":  21,
                  "utilization_pct":  33,
                  "node_procs":  106,
-                 "python_procs":  33,
+                 "python_procs":  35,
                  "sessions":  80,
                  "deliverables_24h":  0,
                  "deliverables_7d":  0,
-                 "burn_per_hour":  15834,
+                 "burn_per_hour":  2310,
                  "stream_state":  "idle"
              }
 }
