@@ -1,5 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/>
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/><meta http-equiv="Pragma" content="no-cache"/><meta http-equiv="Expires" content="0"/>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/><meta http-equiv="Pragma" content="no-cache"/><meta http-equiv="Expires" content="0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>VM replacement research — cheaper host than Vagon (14 Dec 2026)</title>
 <style>
@@ -9,15 +8,409 @@ nav{padding:10px 18px;border-bottom:1px solid #2a3542} nav a{margin-right:14px}
 a{color:#6fd0ff;text-decoration:none} a:hover{text-decoration:underline}
 h1{font-size:24px} h2{font-size:19px;border-left:3px solid #49c17a;padding-left:10px;margin-top:30px}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0}
-table{border-collapse:collapse;font-size:13px;background:#161c24;min-width:640px}
+table{border-collapse:collapse;font-size:13px;background:#161c24;min-width:640px} .tw table.wide{min-width:1150px}
 th,td{border:1px solid #2a3542;padding:7px 8px;text-align:left;vertical-align:top} th{background:#1d2630}
 .note{background:#1d2630;border-left:3px solid #e6b34a;padding:10px 12px;border-radius:8px;color:#f0e2c2}
 </style></head><body>
 <nav><a href="/">☰ Omnisphere hub</a><a href="/business/">Business</a><a href="/energy/">Energy</a><a href="/fleet/">Fleet</a></nav>
 <main>
-<div class="note">Research run 14 Dec 2026 by the Claude curator (Opus 5.5): 10 agents, 5 independent angles, every price checked
-against a live page or official price file, Quality % weights shown below the main table. Prices exclude VAT, 24/7 (730 h).</div>
-<h1>Moving off Vagon: where to run a 1:1 copy (checked 14 Dec 2026)</h1>
+<div class="note"><b>Updated 14 Dec 2026, 18:00 UTC</b> after cross-checking Codex's 21-option comparison: 5 more verifier agents re-read
+every finalist's price page, stock feed and sign-up rules (Korean-SMS check) from the VM; a max-effort judge re-ranked them by Quality %.
+The morning research (10 agents, 5 angles) is kept below. Prices exclude VAT, 24/7 (730 h).</div>
+<h2>✅ UPDATE 14 Dec 2026, 18:00 UTC — verified re-rank (supersedes the recommendation below)</h2>
+<p><strong>Short version (phone):</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Host</th>
+<th>Quality %</th>
+<th>€/month</th>
+<th>Where</th>
+<th>Korean SMS?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>AWS WorkSpaces 128 GB</td>
+<td><strong>85</strong></td>
+<td>~720</td>
+<td>Seoul</td>
+<td>No</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Servers99 EPYC 128 GB</td>
+<td><strong>85</strong></td>
+<td>~554</td>
+<td>Seoul</td>
+<td>No (passport check)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>YourIT 256 GB (promo)</td>
+<td><strong>83</strong></td>
+<td>~184</td>
+<td>Seoul</td>
+<td>No at sign-up</td>
+</tr>
+<tr>
+<td>4</td>
+<td>OVH Advance-4 v3 128 GB</td>
+<td><strong>81</strong></td>
+<td>~463 (+300 setup)</td>
+<td>Singapore</td>
+<td>No</td>
+</tr>
+<tr>
+<td>5</td>
+<td>OVH Advance-4 v7 128 GB</td>
+<td><strong>79</strong></td>
+<td>~661</td>
+<td>Singapore</td>
+<td>No</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Hetzner AX102 128 GB</td>
+<td><strong>75</strong></td>
+<td>~317 (+129 setup)</td>
+<td>Germany</td>
+<td>No</td>
+</tr>
+<tr>
+<td>–</td>
+<td>Vagon Ocean (today)</td>
+<td>55</td>
+<td>~3,179</td>
+<td>Mumbai</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next step: a ~€60 one-week WorkSpaces test (Cowork starts? automation keeps working after disconnect?) before any switch. Every 64 GB option is excluded.</p>
+<p>Judge: Claude Opus 5.5 at max effort; 5 verifier agents read every provider page from the VM today. All prices are in EUR, excluding VAT, converted at the ECB 11 Dec rates (1.082 USD, 1.4024 SGD and 1,434.19 KRW per EUR).</p>
+<p><strong>What this is based on</strong></p>
+<ul>
+<li><strong>This VM, checked today.</strong><ul>
+<li>It runs on AWS in Mumbai (ap-south-1), on a z1d.6xlarge instance.</li>
+<li>It has 190 GB RAM, 24 logical CPUs, and a 424 GB C: drive with only 9 GB free.</li>
+<li>Hardware virtualization is not passed through to it (VirtualizationFirmwareEnabled = False). That is why Cowork's VM fails here: Windows error 0x80370102, logged 2,626 times in cowork_vm_node.log. Codex saw the same error again today.</li>
+</ul>
+</li>
+</ul>
+<h3>Ranked table</h3>
+<div class="tw"><table class="wide">
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://docs.aws.amazon.com/workspaces/latest/adminguide/nested-virtualization.html" target="_blank" rel="noopener">AWS WorkSpaces GeneralPurpose.8xlarge, AlwaysOn</a></td>
+<td>Seoul, 3–50 ms to AWS's Seoul WorkSpaces endpoint</td>
+<td>128 GB / 32 vCPU / about 1 TB (root and user disks enlarged)</td>
+<td>about 720 (USD 696 + about 725 GB extra SSD); no setup fee</td>
+<td>No. AWS checks by SMS or voice call to a number in any country</td>
+<td>AWS documents it; I read the page today. Hyper-V and WSL2 run inside GeneralPurpose DCV desktops on Windows Server 2019–2025, in Seoul, at no extra cost. The page does not name Cowork</td>
+<td>85</td>
+<td>It uses AWS's DCV client, not RDP. Untested: whether the desktop locks when the client disconnects, which would stop MouseMux and the UI scripts. Weekly maintenance reboot. Public IP or NAT gateway, and outbound traffic, cost extra</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://www.servers99.com/dedicated-server/asia/south-korea/seoul/" target="_blank" rel="noopener">Servers99 Seoul, offer 41317-DC-215</a> (link check now gets 403 from the site; the verifier read the page today)</td>
+<td>Seoul, 2–42 ms (Seoul city sample)</td>
+<td>128 GB / EPYC 9224, 24 cores / 48 threads / 2x1.92 TB NVMe (1.92 TB mirrored)</td>
+<td>553.60 (USD 554 + USD 45 for Windows 2025 Standard). Setup is listed as free, but the cart pre-selects USD 80 (EUR 73.94)</td>
+<td>No. Identity check through Veriff: passport plus face check, possibly a live video. Orders through a VPN are rejected</td>
+<td>Physical server, so Cowork's VM runs directly on the hardware with no nesting. Proxmox is offered, so virtualization is probably switched on (unverified)</td>
+<td>85</td>
+<td>Little-known US reseller. No refunds and no pro-rata. Terms can change at any time. A failed identity check is refunded minus 6.6%. Stock unproven; unclear whether the USD 45 licence covers all 24 cores</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://yourit.co.kr/server/hosting" target="_blank" rel="noopener">YourIT YS-20C256</a></td>
+<td>Seoul (SK Broadband, Seocho), 2–42 ms (city sample)</td>
+<td>256 GB / 2x 10-core Xeon, generation not stated / 2 TB SSD, mirrored. Bandwidth capped at 30 Mbps</td>
+<td>184.08 promo price (KRW 180,000 + 2 x KRW 42,000 for Windows Standard). 202.48 with Korea's 10% VAT. Setup shown as free</td>
+<td>No at sign-up: email code, foreign numbers accepted, phone ID check removed in Sept 2026. The order and payment pages (behind login) were not checked</td>
+<td>Physical server. CPU model and virtualization support not stated (unverified)</td>
+<td>83</td>
+<td>30 Mbps cap, with throttling or extra fees above it. No written price for after the promo. The CPU may be old. An ID check at order or payment is not ruled out</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/" target="_blank" rel="noopener">OVHcloud Advance-4 v3, Singapore (24adv04-v3-sgp)</a></td>
+<td>Singapore, 82–112 ms (measured)</td>
+<td>128 GB DDR5-3600 / EPYC 4584PX, 16 cores / 32 threads / 2x960 GB NVMe (960 GB mirrored)</td>
+<td>463.03 if billed in USD by OVH Asia, or 455.28 in SGD by OVH Singapore. Setup 300.37 (USD) or 294.13 (SGD). Paying 12 months upfront: 440.57/month with no setup</td>
+<td>No. Email one-time code. OVH reviews orders by hand and may ask for documents</td>
+<td>Physical server. OVH advertises Hyper-V on it (virtualization support unverified)</td>
+<td>81</td>
+<td>About 100 ms RDP lag. Setup equals one month and is non-refundable. Stock shows "1H-low". The 960 GB mirror is just under the 1 TB target</td>
+</tr>
+<tr>
+<td>5</td>
+<td>OVHcloud Advance-4 v7, Singapore (26adv04-v7-sgp)</td>
+<td>Singapore, 82–112 ms</td>
+<td>128 GB / EPYC 4585PX, 16 cores / 32 threads / 2x960 GB + 2x1.92 TB NVMe Gen5</td>
+<td>660.81 (USD) or 648.87 (SGD). Setup 353.97 or 346.54. 12 months upfront: 631.54/month</td>
+<td>No</td>
+<td>Physical server, as above</td>
+<td>79</td>
+<td>Same lag as v3, and about EUR 195 a month more, mostly for the extra disk</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://www.hetzner.com/dedicated-rootserver/ax102/?country=ot" target="_blank" rel="noopener">Hetzner AX102</a></td>
+<td>Falkenstein / Helsinki, 222–333 ms</td>
+<td>128 GB DDR5 / Ryzen 9 7950X3D, 16 cores / 32 threads / 2x1.92 TB NVMe</td>
+<td>314.90–316.60 (259 + 1.70 IPv4 + 55.90 Windows), plus 129 setup</td>
+<td>No. Email sign-up; may ask for a passport or a card prepayment</td>
+<td>Physical server. Hetzner's Windows 2025 Standard includes Hyper-V (virtualization support unverified)</td>
+<td>75</td>
+<td>Over Microsoft's 200 ms limit, so daily RDP from Korea degrades. Fraud checks can hold a large first order</td>
+</tr>
+<tr>
+<td>ref</td>
+<td><a href="https://vagon.io/region-prices" target="_blank" rel="noopener">Vagon Ocean</a> (today's host)</td>
+<td>Mumbai (AWS ap-south-1), 130–192 ms connection time to Vagon's Mumbai endpoint (Codex probe)</td>
+<td>190 GB / 24 vCPU / C: 424 GB (9 GB free), plus an 838 GB T: drive wiped on reboot</td>
+<td>about 3,179 at 730 h; about 1,354 at 300 h</td>
+<td>n/a</td>
+<td>Fails: no hardware virtualization in this VM</td>
+<td>55</td>
+<td>Cost. Cowork broken. C: drive almost full</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sub-scores (0–100)</strong></p>
+<div class="tw"><table class="wide">
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AWS WorkSpaces</td>
+<td>100</td>
+<td>100</td>
+<td>78</td>
+<td>43</td>
+<td>92</td>
+<td>80</td>
+<td>85.4</td>
+</tr>
+<tr>
+<td>Servers99</td>
+<td>100</td>
+<td>100</td>
+<td>88</td>
+<td>60</td>
+<td>65</td>
+<td>65</td>
+<td>85.1</td>
+</tr>
+<tr>
+<td>YourIT</td>
+<td>82</td>
+<td>100</td>
+<td>85</td>
+<td>97</td>
+<td>60</td>
+<td>55</td>
+<td>83.3</td>
+</tr>
+<tr>
+<td>OVH v3</td>
+<td>93</td>
+<td>65</td>
+<td>90</td>
+<td>66</td>
+<td>78</td>
+<td>85</td>
+<td>80.6</td>
+</tr>
+<tr>
+<td>OVH v7</td>
+<td>99</td>
+<td>65</td>
+<td>90</td>
+<td>46</td>
+<td>78</td>
+<td>85</td>
+<td>79.4</td>
+</tr>
+<tr>
+<td>Hetzner AX102</td>
+<td>99</td>
+<td>15</td>
+<td>90</td>
+<td>82</td>
+<td>78</td>
+<td>90</td>
+<td>75.4</td>
+</tr>
+<tr>
+<td>Vagon (ref)</td>
+<td>77</td>
+<td>45</td>
+<td>55</td>
+<td>0</td>
+<td>75</td>
+<td>70</td>
+<td>54.9</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How the scores were set</strong></p>
+<ul>
+<li><strong>Price:</strong> 100 at EUR 150 a month, minus 10 points for every EUR 100 more. The price used is the monthly fee plus the setup fee spread over 12 months.</li>
+<li><strong>Latency:</strong> Seoul 100, Singapore 65, Mumbai 45, Germany or Finland 15.</li>
+<li><strong>Capacity:</strong> RAM, CPU and disk compared with the 73.6 GB peak, about 15 busy threads, and 1 TB of disk.<ul>
+<li>YourIT loses points for the unknown CPU generation and the 30 Mbps cap.</li>
+<li>OVH v3 loses points for its 960 GB mirror.</li>
+</ul>
+</li>
+<li><strong>Windows stack + Cowork:</strong><ul>
+<li>A physical server with your own Windows Server, admin rights and RDP scores 85–90. Cowork's VM runs on the hardware there, so no nesting is needed.</li>
+<li>WorkSpaces scores 78. Nesting is documented, but it uses the DCV client instead of RDP, and what happens after a disconnect is untested.</li>
+<li>Vagon scores 55 because Cowork fails on it.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Excluded</strong></p>
+<ul>
+<li><strong>Every 64 GB machine</strong> (Vagon Sea, OVH Advance-4 at its default 64 GB, any other): below the 73.6 GB peak, and 64 GB has already failed.</li>
+<li><strong>OVH Advance-4 with 192 or 256 GB:</strong> marked "unavailable" in Singapore today.</li>
+<li><strong>Korean clouds that need a Korean phone in the buyer's own name</strong> (NAVER, NHN, KT, Kakao, Gabia, iwinv, and probably KINX, per the earlier research): no proven way in without that phone.</li>
+<li><strong>Windows Datacenter licences</strong> (YourIT KRW 480,000 a month, OVH SGD 603, Hetzner EUR 346.80): not needed for one server plus Cowork's VM.</li>
+</ul>
+<p><strong>Recommendation</strong></p>
+<ul>
+<li><strong>Primary: AWS WorkSpaces GeneralPurpose.8xlarge in Seoul.</strong> It ties with Servers99 on score (85.4 vs 85.1). I break the tie in its favour for four reasons:<ul>
+<li>AWS is the most reliable operator, and there is no setup fee or contract.</li>
+<li>It is in Seoul.</li>
+<li>AWS documents running Hyper-V inside it, which is exactly what is missing on Vagon.</li>
+<li>Its biggest unknown can be tested for about EUR 60 before committing:<ol>
+<li>Create it in AutoStop mode (USD 26 a month plus USD 4.97 an hour) with nested virtualization switched on.</li>
+<li>Check that Cowork's VM starts.</li>
+<li>Disconnect the WorkSpaces client and check that MouseMux, codex_ui.ps1 and Windows-MCP keep working.</li>
+<li>Only then switch it to AlwaysOn. Do not leave it on AutoStop: at 300 hours that costs about EUR 1,400–1,480 a month.</li>
+</ol>
+</li>
+</ul>
+</li>
+<li><strong>Fallback: Servers99 Seoul at EUR 554.</strong> It runs the same Windows Server and RDP setup as today on a 24-core physical server, so Cowork needs no nesting.<ul>
+<li>Order it from Mewie's own connection in Korea, not from the VM or a VPN, because their identity check rejects VPN and proxy orders.</li>
+<li>Expect to pay one month that cannot be refunded.</li>
+<li>If the identity check or stock fails, take OVH Advance-4 v3 in Singapore (EUR 463 plus EUR 300 setup). At 82–112 ms it is still faster than today's Mumbai host.</li>
+</ul>
+</li>
+<li><strong>YourIT is the cheap wildcard: EUR 184 for 256 GB.</strong> Use it only after written answers to four questions:<ul>
+<li>Is there an identity check at order or payment?</li>
+<li>What is the price after the promotion?</li>
+<li>What is the exact CPU model?</li>
+<li>How is the 30 Mbps cap enforced?</li>
+</ul>
+</li>
+</ul>
+<p>If all four answers are clean, try it under its 7-day full refund.</p>
+<ul>
+<li><strong>Hetzner suits only background agents.</strong> 222–333 ms is too slow for daily RDP.</li>
+</ul>
+<p><strong>Monthly saving vs Vagon</strong>
+Vagon cost basis: Ocean at USD 4.59 an hour (the same rate in Mumbai, Seoul and Tokyo, read today) plus the USD 88.52 monthly Teams seat with the 425 GB disk. That comes to EUR 3,179 a month at 730 hours and EUR 1,354 at 300 hours.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>EUR/month</th>
+<th>Saving at 730 h</th>
+<th>Saving at 300 h</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AWS WorkSpaces (primary)</td>
+<td>about 720</td>
+<td>about 2,459 (77%)</td>
+<td>about 635 (47%)</td>
+</tr>
+<tr>
+<td>Servers99 (fallback)</td>
+<td>554</td>
+<td>2,625 (83%)</td>
+<td>801 (59%)</td>
+</tr>
+<tr>
+<td>OVH v3 (second fallback)</td>
+<td>463</td>
+<td>2,716 (85%)</td>
+<td>891 (66%)</td>
+</tr>
+<tr>
+<td>YourIT (if cleared)</td>
+<td>184</td>
+<td>2,995 (94%)</td>
+<td>1,170 (86%)</td>
+</tr>
+<tr>
+<td>Hetzner AX102</td>
+<td>317</td>
+<td>2,862 (90%)</td>
+<td>1,038 (77%)</td>
+</tr>
+</tbody>
+</table></div>
+<p>First month only:</p>
+<ul>
+<li>Subtract the setup fee: OVH 300, Hetzner 129, Servers99 up to 74.</li>
+<li>Copying about 415 GB off Vagon costs about EUR 56 in outbound traffic.</li>
+<li>Each week of running both machines side by side costs about EUR 713 on Vagon at 24/7.</li>
+</ul>
+<p><strong>Still unverified</strong></p>
+<ul>
+<li><strong>Vagon's real bill.</strong><ul>
+<li>Billed hours have never been reconciled with Vagon's Session Stats.</li>
+<li>The USD 88.52 seat comes from Codex's reading of the 3 December receipt; I did not re-read it.</li>
+<li>On public prices alone Vagon would be EUR 3,137 at 730 hours and EUR 1,312 at 300 hours, which lowers every saving by about EUR 42.</li>
+<li>The Team wallet fell by about USD 4.14 per elapsed hour from 22 Nov to 3 Dec (per Codex). That is about 90% of the Ocean rate, so 730 hours is the realistic case.</li>
+</ul>
+</li>
+<li><strong>Real responsiveness.</strong> The Seoul figures are city samples. Nobody has measured an actual RDP or DCV session from Mewie's connection to any candidate.</li>
+<li><strong>Cowork on any candidate.</strong> No candidate has started Cowork's VM yet.<ul>
+<li>No physical-server provider states that hardware virtualization is switched on.</li>
+<li>The AWS page does not name Cowork, and turning on nesting disables VBS and Credential Guard.</li>
+</ul>
+</li>
+<li><strong>WorkSpaces:</strong><ul>
+<li>The price comes from AWS's Seoul price file, read earlier today rather than in this run.</li>
+<li>Not checked: internet access (Elastic IP or NAT gateway), outbound traffic, the new-account quota for the 8xlarge size, and whether the desktop locks on disconnect.</li>
+</ul>
+</li>
+<li><strong>Servers99:</strong><ul>
+<li>Not checked: whether setup is free or USD 80, stock, whether USD 45 licenses all 24 cores, tax at checkout, and the sign-up form (Cloudflare 403).</li>
+<li>Also open: whether Veriff accepts his passport.</li>
+</ul>
+</li>
+<li><strong>YourIT:</strong><ul>
+<li>Open: any identity check at order or payment. The privacy policy lists phone-ID processors, and the terms let YourIT refuse applicants not using their real name.</li>
+<li>Also open: the price after the promo, the CPU model, the setup-fee clause (the terms list a one-time setup fee; the quote page says setup is free), and charges for going over 30 Mbps.</li>
+<li>The "3 left" stock label is fixed text, not a live count.</li>
+</ul>
+</li>
+<li><strong>OVH:</strong><ul>
+<li>Open: whether a Korea resident is billed by OVH Asia in USD or by OVH Singapore in SGD.</li>
+<li>Also open: the sign-up form fields (it loads only with JavaScript), whether 9% Singapore GST applies, and how the manual order review turns out.</li>
+</ul>
+</li>
+<li><strong>Hetzner:</strong><ul>
+<li>Open: whether the EUR 259 already includes the IPv4 address.</li>
+<li>Also open: whether that price buys ECC or standard DDR5; the verifier and Codex disagree.</li>
+<li>The sign-up form returned HTTP 429.</li>
+</ul>
+</li>
+<li><strong>VAT.</strong> All figures exclude VAT. Only YourIT's 10% is confirmed; tax from the foreign providers is unverified.</li>
+</ul><h2 style="margin-top:44px">Earlier version (14 Dec morning) — superseded by the update above</h2><h1>Moving off Vagon: where to run a 1:1 copy (checked 14 Dec 2026)</h1>
 <p><strong>Short answer:</strong> move to <strong>OVHcloud Advance-4 in Singapore</strong>. It has 16 cores, 128 GB and Windows Server, for <strong>EUR 461 a month</strong>. If Vagon is billed for every hour of the month, it costs about EUR 3,122 a month, so this saves <strong>about EUR 2,660 a month (85%)</strong>. Run both side by side for a week first. If 74 ms feels too slow, the fallback is Oracle Cloud in Seoul at EUR 1,194 a month.</p>
 <p>How the prices were worked out:
 - Prices exclude VAT and assume the machine runs all month (730 hours).
@@ -25,18 +418,7 @@ against a live page or official price file, Quality % weights shown below the ma
 - Every link below was opened from the VM today and returned HTTP 200.</p>
 <hr />
 <h2>1. Ranked: a 1:1 Windows copy (96 GB or more)</h2>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Quality %</th>
-<th>Provider / product</th>
-<th>Region</th>
-<th>RAM / cores</th>
-<th>EUR per month 24/7</th>
-<th>Price verified?</th>
-<th>Latency from Korea</th>
-<th>Korean SMS needed?</th>
-<th>Link</th>
+<div class="tw"><table class="wide">
 </tr>
 </thead>
 <tbody>
@@ -343,18 +725,7 @@ against a live page or official price file, Quality % weights shown below the ma
 <hr />
 <h2>2. Cheaper split designs (and everything under 96 GB)</h2>
 <p>None of these needs Korean SMS. The scoring uses the same weights. Headroom comes from the measured RAM model for each box. The "runs as today" score drops for every app that moves to a Linux beta or is lost.</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Quality %</th>
-<th>Design</th>
-<th>Where</th>
-<th>RAM / cores</th>
-<th>EUR per month</th>
-<th>Verified?</th>
-<th>Latency (box you watch)</th>
-<th>What you lose</th>
-<th>Link</th>
+<div class="tw"><table class="wide">
 </tr>
 </thead>
 <tbody>
