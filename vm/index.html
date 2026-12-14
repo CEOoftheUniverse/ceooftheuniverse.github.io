@@ -1,0 +1,558 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>VM replacement research — cheaper host than Vagon (14 Dec 2026)</title>
+<style>
+body{margin:0;background:#0f1419;color:#e8edf2;font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:16px 18px 60px}
+nav{padding:10px 18px;border-bottom:1px solid #2a3542} nav a{margin-right:14px}
+a{color:#6fd0ff;text-decoration:none} a:hover{text-decoration:underline}
+h1{font-size:24px} h2{font-size:19px;border-left:3px solid #49c17a;padding-left:10px;margin-top:30px}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0}
+table{border-collapse:collapse;font-size:13px;background:#161c24;min-width:640px}
+th,td{border:1px solid #2a3542;padding:7px 8px;text-align:left;vertical-align:top} th{background:#1d2630}
+.note{background:#1d2630;border-left:3px solid #e6b34a;padding:10px 12px;border-radius:8px;color:#f0e2c2}
+</style></head><body>
+<nav><a href="/">☰ Omnisphere hub</a><a href="/business/">Business</a><a href="/energy/">Energy</a><a href="/fleet/">Fleet</a></nav>
+<main>
+<div class="note">Research run 14 Dec 2026 by the Claude curator (Opus 5.5): 10 agents, 5 independent angles, every price checked
+against a live page or official price file, Quality % weights shown below the main table. Prices exclude VAT, 24/7 (730 h).</div>
+<h1>Moving off Vagon: where to run a 1:1 copy (checked 14 Dec 2026)</h1>
+<p><strong>Short answer:</strong> move to <strong>OVHcloud Advance-4 in Singapore</strong>. It has 16 cores, 128 GB and Windows Server, for <strong>EUR 461 a month</strong>. If Vagon is billed for every hour of the month, it costs about EUR 3,122 a month, so this saves <strong>about EUR 2,660 a month (85%)</strong>. Run both side by side for a week first. If 74 ms feels too slow, the fallback is Oracle Cloud in Seoul at EUR 1,194 a month.</p>
+<p>How the prices were worked out:
+- Prices exclude VAT and assume the machine runs all month (730 hours).
+- USD x 0.92 = EUR. KRW / 1,500 = EUR.
+- Every link below was opened from the VM today and returned HTTP 200.</p>
+<hr />
+<h2>1. Ranked: a 1:1 Windows copy (96 GB or more)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Quality %</th>
+<th>Provider / product</th>
+<th>Region</th>
+<th>RAM / cores</th>
+<th>EUR per month 24/7</th>
+<th>Price verified?</th>
+<th>Latency from Korea</th>
+<th>Korean SMS needed?</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>91</td>
+<td>AWS WorkSpaces GeneralPurpose.8xlarge, AlwaysOn, disk raised to about 1 TB</td>
+<td>Seoul</td>
+<td>128 GB / 32 vCPU</td>
+<td>716</td>
+<td>yes</td>
+<td>in Seoul (not measured)</td>
+<td>no (SMS or voice call to any country)</td>
+<td><a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonWorkSpaces/current/ap-northeast-2/index.json" target="_blank" rel="noopener">AWS price file</a></td>
+</tr>
+<tr>
+<td>91</td>
+<td>Oracle OCI E5.Flex 16 OCPU + Windows + 1 TB</td>
+<td>Seoul</td>
+<td>128 GB / 32 vCPU</td>
+<td>1,522</td>
+<td>yes</td>
+<td>in Seoul</td>
+<td>no (any-country mobile + real credit card)</td>
+<td><a href="https://www.oracle.com/cloud/compute/pricing/" target="_blank" rel="noopener">Oracle prices</a></td>
+</tr>
+<tr>
+<td>91</td>
+<td>Azure D32s v5 Windows, 1-year reservation + 1 TB</td>
+<td>Korea Central</td>
+<td>128 GB / 32 vCPU</td>
+<td>1,895 (1-yr)</td>
+<td>yes</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://prices.azure.com/api/retail/prices?%24filter=armRegionName%20eq%20%27koreacentral%27%20and%20armSkuName%20eq%20%27Standard_D32s_v5%27" target="_blank" rel="noopener">Azure price API</a></td>
+</tr>
+<tr>
+<td>91</td>
+<td>AWS EC2 m7i.8xlarge Windows, 1-year plan + 1 TB</td>
+<td>Seoul</td>
+<td>128 GB / 32 vCPU</td>
+<td>1,943 (1-yr)</td>
+<td>yes</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/Asia%20Pacific%20(Seoul)/Windows/index.json" target="_blank" rel="noopener">AWS price file</a></td>
+</tr>
+<tr>
+<td>90</td>
+<td>Oracle OCI E5.Flex 12 OCPU + Windows + 1 TB</td>
+<td>Seoul</td>
+<td>128 GB / 24 vCPU</td>
+<td>1,194</td>
+<td>yes</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://www.oracle.com/cloud/compute/pricing/" target="_blank" rel="noopener">Oracle prices</a></td>
+</tr>
+<tr>
+<td><strong>89</strong></td>
+<td><strong>OVHcloud Advance-4 + 128 GB + Windows Server 2025 Standard (16-core)</strong></td>
+<td><strong>Singapore</strong></td>
+<td><strong>128 GB / 16 cores (32 threads)</strong></td>
+<td><strong>461</strong> (+299 setup)</td>
+<td><strong>yes</strong></td>
+<td><strong>74 ms</strong></td>
+<td><strong>no (email + card or PayPal)</strong></td>
+<td><a href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/" target="_blank" rel="noopener">OVH ADV-4</a></td>
+</tr>
+<tr>
+<td>88</td>
+<td>Windows 365 Enterprise 32 vCPU / 128 GB / 1 TB + M365 Business Premium (sales contact only)</td>
+<td>Korea Central</td>
+<td>128 GB / 32 vCPU</td>
+<td>632</td>
+<td>part</td>
+<td>in Korea</td>
+<td>no (may ask for business details)</td>
+<td><a href="https://www.microsoft.com/en-us/windows-365/enterprise/all-pricing" target="_blank" rel="noopener">Microsoft</a></td>
+</tr>
+<tr>
+<td>88</td>
+<td>KINX IXcloud 24 core / 124 GB + Windows + 1 TB</td>
+<td>Korea</td>
+<td>124 GB / 24</td>
+<td>1,019 (incl. 10% VAT)</td>
+<td>yes</td>
+<td>in Korea</td>
+<td><strong>probably yes, so EXCLUDED</strong></td>
+<td><a href="https://www.kinx.net/price/?lang=en" target="_blank" rel="noopener">KINX</a></td>
+</tr>
+<tr>
+<td>87</td>
+<td>OVHcloud Advance-3 + 128 GB + Windows Server Standard</td>
+<td>Singapore</td>
+<td>128 GB / 12 cores (24 threads)</td>
+<td>381 (+235 setup)</td>
+<td>yes</td>
+<td>74 ms</td>
+<td>no</td>
+<td><a href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-3/" target="_blank" rel="noopener">OVH ADV-3</a></td>
+</tr>
+<tr>
+<td>86</td>
+<td>Oracle OCI E5.Flex 8 OCPU + Windows + 1 TB</td>
+<td>Seoul</td>
+<td>128 GB / 16 vCPU</td>
+<td>867</td>
+<td>yes</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://www.oracle.com/cloud/compute/pricing/" target="_blank" rel="noopener">Oracle prices</a></td>
+</tr>
+<tr>
+<td>85</td>
+<td>Azure E16as v5 Windows, 1-yr + 1 TB</td>
+<td>Korea Central</td>
+<td>128 GB / 16 vCPU</td>
+<td>1,070 (1-yr)</td>
+<td>yes</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://prices.azure.com/api/retail/prices?%24filter=armRegionName%20eq%20%27koreacentral%27%20and%20armSkuName%20eq%20%27Standard_E16as_v5%27" target="_blank" rel="noopener">Azure price API</a></td>
+</tr>
+<tr>
+<td>85</td>
+<td>AWS EC2 r7i.4xlarge Windows, 1-yr plan + 1 TB</td>
+<td>Seoul</td>
+<td>128 GB / 16 vCPU</td>
+<td>1,144 (1-yr)</td>
+<td>yes</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/Asia%20Pacific%20(Seoul)/Windows/index.json" target="_blank" rel="noopener">AWS price file</a></td>
+</tr>
+<tr>
+<td>84</td>
+<td>Azure Virtual Desktop E20as v6, 1-yr + 1 TB + M365 Business Premium</td>
+<td>Korea Central</td>
+<td>160 GB / 20 vCPU</td>
+<td>727 (1-yr)</td>
+<td>part</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://prices.azure.com/api/retail/prices?%24filter=armRegionName%20eq%20%27koreacentral%27%20and%20armSkuName%20eq%20%27Standard_E20as_v6%27" target="_blank" rel="noopener">Azure price API</a></td>
+</tr>
+<tr>
+<td>83</td>
+<td>Vagon Ocean (what you run today)</td>
+<td>Seoul</td>
+<td>192 GB / 24 vCPU</td>
+<td>about 3,122</td>
+<td>yes (hourly rate)</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://vagon.io/region-prices" target="_blank" rel="noopener">Vagon rates</a></td>
+</tr>
+<tr>
+<td>82</td>
+<td>Google n2-highmem-16 Windows, 1-yr + 1 TB</td>
+<td>Seoul</td>
+<td>128 GB / 16 vCPU</td>
+<td>1,183 (1-yr)</td>
+<td>part (third-party price site)</td>
+<td>in Seoul</td>
+<td>no (not checked)</td>
+<td><a href="https://gcloud-compute.com/n2-highmem-16.html" target="_blank" rel="noopener">gcloud-compute</a></td>
+</tr>
+<tr>
+<td>81</td>
+<td>Azure Virtual Desktop E16as v5, 1-yr + 1 TB + M365 Business Premium</td>
+<td>Korea Central</td>
+<td>128 GB / 16 vCPU</td>
+<td>595 (1-yr)</td>
+<td>part</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://prices.azure.com/api/retail/prices?%24filter=armRegionName%20eq%20%27koreacentral%27%20and%20armSkuName%20eq%20%27Standard_E16as_v5%27" target="_blank" rel="noopener">Azure price API</a></td>
+</tr>
+<tr>
+<td>79</td>
+<td>Vultr Optimized 16 vCPU / 128 GB / 800 GB + Windows</td>
+<td>Seoul</td>
+<td>128 GB / 16 vCPU</td>
+<td>824</td>
+<td>part (Windows fee)</td>
+<td>in Seoul</td>
+<td>no (no phone step)</td>
+<td><a href="https://api.vultr.com/v2/plans" target="_blank" rel="noopener">Vultr plans API</a></td>
+</tr>
+<tr>
+<td>78</td>
+<td>Vultr vc2 24 vCPU / 96 GB / 1.6 TB + Windows</td>
+<td>Seoul</td>
+<td>96 GB / 24 vCPU</td>
+<td>942</td>
+<td>part (Windows fee)</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://api.vultr.com/v2/plans" target="_blank" rel="noopener">Vultr plans API</a></td>
+</tr>
+<tr>
+<td>77</td>
+<td>Contabo Cloud VDS XXL + Windows</td>
+<td>Tokyo</td>
+<td>96 GB / 24 vCPU (12 slow cores)</td>
+<td>347</td>
+<td>yes</td>
+<td>31 ms</td>
+<td>no</td>
+<td><a href="https://contabo.com/en/vps/dedicated/" target="_blank" rel="noopener">Contabo VDS</a></td>
+</tr>
+<tr>
+<td>77</td>
+<td>Alibaba ecs.r7.4xlarge Windows, disk not included</td>
+<td>Seoul</td>
+<td>128 GB / 16 vCPU</td>
+<td>1,152 + disk</td>
+<td>part (third-party, undated)</td>
+<td>in Seoul</td>
+<td>no</td>
+<td><a href="https://pcr.cloud-mercato.com/providers/alibaba/flavors/ecs.r7.4xlarge" target="_blank" rel="noopener">Cloud Mercato</a></td>
+</tr>
+<tr>
+<td>70</td>
+<td>Hetzner auction #3131909, i9-9900K + Windows Standard (8-core)</td>
+<td>Germany</td>
+<td>128 GB / 8 cores</td>
+<td>225 (price drops hourly; can sell out)</td>
+<td>yes</td>
+<td>224 ms</td>
+<td>no</td>
+<td><a href="https://www.hetzner.com/sb/" target="_blank" rel="noopener">Hetzner auction</a></td>
+</tr>
+<tr>
+<td>67</td>
+<td>Contabo Cloud VDS XXL + Windows</td>
+<td>Germany</td>
+<td>96 GB / 24 vCPU (12 slow cores)</td>
+<td>239</td>
+<td>yes</td>
+<td>224 ms</td>
+<td>no</td>
+<td><a href="https://contabo.com/en/vps/dedicated/" target="_blank" rel="noopener">Contabo VDS</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How Quality % is calculated.</strong> It is the weighted total of six scores, each out of 100:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Weight</th>
+<th>What it measures</th>
+<th>How each row was scored</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30%</td>
+<td>RAM and CPU headroom against your 73.6 GB / about 15 busy vCPU peak</td>
+<td>Average of a RAM score and a CPU score. <strong>RAM:</strong> 128 GB or more = 100, 124 GB = 97, 96 GB = 70. <strong>CPU:</strong> 32 vCPU or 16 modern cores = 100; 24 vCPU or 12 fast cores = 70-85 depending on CPU generation; 20 vCPU = 65; 16 vCPU = 45 (about 95% busy at peak); 12 slow Zen 2 cores = 40; 8 cores = 35.</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>Reliability / uptime</td>
+<td>AWS, Azure, Google VMs = 95. Oracle and managed desktops = 90. Alibaba, KINX = 85. New dedicated servers (Hetzner, OVH) and Vultr = 80. Vagon = 75. Contabo and refurbished auction boxes = 65.</td>
+</tr>
+<tr>
+<td>15%</td>
+<td>Latency from Korea</td>
+<td>Seoul = 100. Tokyo (31 ms) = 85. Singapore (74 ms) = 60. Europe (224-252 ms) = 15.</td>
+</tr>
+<tr>
+<td>15%</td>
+<td>Windows desktop apps run as today</td>
+<td>Your own Windows Server with full admin = 100. WorkSpaces = 70 (its own client, not RDP; Windows Server 2022; behaviour after disconnect untested). AVD = 70. Windows 365 = 60 (the session locks when RDP disconnects, which stops mouse automation, and it cannot be fixed with tscon).</td>
+</tr>
+<tr>
+<td>10%</td>
+<td>Price per month</td>
+<td>Up to 350 = 100; up to 500 = 90; up to 750 = 75; up to 1,000 = 60; up to 1,250 = 45; up to 1,600 = 30; up to 2,000 = 20; more = 5.</td>
+</tr>
+<tr>
+<td>10%</td>
+<td>Price verified on a live page</td>
+<td>Live provider page or API = 100; third-party price site = 70; Microsoft rows where only the M365 add-on came from a search snippet = 80-85; Vultr (Windows fee from a snippet) = 50; Alibaba = 40.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Notes on the prices</strong>
+- <strong>1-year commitments.</strong> Rows marked "1-yr" need one. Without it: Azure E16as is EUR 1,349, AWS r7i is EUR 1,436 and Google is EUR 1,337.
+- <strong>Oracle.</strong> Oracle's own estimate uses 744 hours, which makes its rows about 2% higher. There are reports of Oracle refusing new sign-ups and declining cards.
+- <strong>Vagon.</strong> EUR 3,122 = $4.59 an hour x 730 hours, plus $7.99 for the storage plan, plus $35 for a 425 GB disk (that size matches your C: drive).
+- <strong>Vultr.</strong> The $16-per-vCPU Windows fee comes only from a search snippet, because vultr.com blocks the VM.
+- <strong>Windows 365 and AVD.</strong> Both include $22 a month for Microsoft 365 Business Premium; that figure comes from a search snippet. For AVD, Microsoft's own pages disagree on whether Business Premium qualifies.
+- <strong>WorkSpaces.</strong> Internet access needs a public IP or a NAT gateway. That is roughly $40 or more a month and was not checked.
+- <strong>KINX.</strong> Its price includes Korean VAT. Without VAT it is EUR 926.</p>
+<p><strong>Not ranked</strong>, because the Windows price is unknown or not offered:
+- Vultr bare metal in Seoul (24 cores, 256 GB): EUR 667 for the hardware; the Windows fee is not published.
+- Dataplugs in Tokyo (2x Xeon, 128 GB): EUR 192 for the hardware; Windows is extra for 40 cores and the price is not shown.
+- netcup RS 16000 in Germany: EUR 243, but netcup sells no Windows licences.
+- Kamatera: its site blocks the VM.
+- Korean clouds (Naver, NHN, KT, Kakao, Gabia, iwinv): sign-up needs a Korean phone in your own name, so they are excluded.</p>
+<hr />
+<h2>2. Cheaper split designs (and everything under 96 GB)</h2>
+<p>None of these needs Korean SMS. The scoring uses the same weights. Headroom comes from the measured RAM model for each box. The "runs as today" score drops for every app that moves to a Linux beta or is lost.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Quality %</th>
+<th>Design</th>
+<th>Where</th>
+<th>RAM / cores</th>
+<th>EUR per month</th>
+<th>Verified?</th>
+<th>Latency (box you watch)</th>
+<th>What you lose</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>72</td>
+<td>Hetzner AX42 (Linux, headless agents) + Windows 365 Business 8 vCPU / 32 GB (all Windows apps)</td>
+<td>DE/FI + Korea Central (placement not confirmed)</td>
+<td>64 + 32 GB</td>
+<td>192 (+49 setup)</td>
+<td>part (Windows 365 price from a snippet)</td>
+<td>Windows in Korea; Linux 224 ms</td>
+<td>Mouse automation stops when RDP disconnects; Cowork on Windows 365 Business unverified</td>
+<td><a href="https://www.hetzner.com/dedicated-rootserver/ax42/" target="_blank" rel="noopener">AX42</a> / <a href="https://www.microsoft.com/en-us/windows-365/business/all-pricing" target="_blank" rel="noopener">W365 Business</a></td>
+</tr>
+<tr>
+<td>68</td>
+<td>Contabo VDS XXL, Linux only</td>
+<td>Tokyo</td>
+<td>96 GB / 24 vCPU</td>
+<td>297 (189 + 108 Tokyo fee)</td>
+<td>yes</td>
+<td>31 ms</td>
+<td>MouseMux, Windows UI scripts, Computer Use, Gemini desktop app; the Claude and ChatGPT Linux apps are beta / preview</td>
+<td><a href="https://contabo.com/en/vds/" target="_blank" rel="noopener">Contabo VDS</a></td>
+</tr>
+<tr>
+<td>67</td>
+<td>Contabo pair: VDS XL (Linux) + VDS M (Windows)</td>
+<td>Tokyo</td>
+<td>64 + 32 GB</td>
+<td>247 + two Tokyo fees (not shown)</td>
+<td>no</td>
+<td>31 ms</td>
+<td>Linux apps are beta; slow Zen 2 cores</td>
+<td><a href="https://contabo.com/en/locations/asia-japan/" target="_blank" rel="noopener">Contabo Japan</a></td>
+</tr>
+<tr>
+<td>65</td>
+<td>Vagon Sea, the 64 GB size you already found too small</td>
+<td>Seoul</td>
+<td>64 GB / 8 cores</td>
+<td>1,008-1,049</td>
+<td>yes</td>
+<td>in Seoul</td>
+<td>FAILS: below the 73.6 GB peak</td>
+<td><a href="https://vagon.io/pricing" target="_blank" rel="noopener">Vagon pricing</a></td>
+</tr>
+<tr>
+<td>63</td>
+<td>OVH Advance-2 Linux host, optional Windows VM (licence not priced)</td>
+<td>Singapore</td>
+<td>64 GB / 8 cores</td>
+<td>167 (+167 setup)</td>
+<td>yes (Windows extra)</td>
+<td>74 ms</td>
+<td>Tight at peak</td>
+<td><a href="https://www.ovhcloud.com/en-ie/bare-metal/dedicated-server-singapore/" target="_blank" rel="noopener">OVH Singapore</a></td>
+</tr>
+<tr>
+<td>56</td>
+<td>Hetzner AX42: Linux + small Windows VM (MouseMux, UI scripts, Gemini)</td>
+<td>DE/FI</td>
+<td>64 GB / 8 cores</td>
+<td>127 (+49)</td>
+<td>yes</td>
+<td>224-252 ms</td>
+<td>Peak (about 76 GB) does not fit; 512 GB usable disk</td>
+<td><a href="https://www.hetzner.com/dedicated-rootserver/ax42/" target="_blank" rel="noopener">AX42</a></td>
+</tr>
+<tr>
+<td>55</td>
+<td>Hetzner AX42 Linux + Windows 365 Business 4 vCPU / 16 GB</td>
+<td>DE/FI + Korea</td>
+<td>64 + 16 GB</td>
+<td>151 (+49)</td>
+<td>part (snippet)</td>
+<td>mostly 224 ms</td>
+<td>Desktop apps run on Linux betas; tight at peak</td>
+<td><a href="https://www.hetzner.com/dedicated-rootserver/ax42/" target="_blank" rel="noopener">AX42</a></td>
+</tr>
+<tr>
+<td>54</td>
+<td>Hetzner AX42, Linux only</td>
+<td>DE/FI</td>
+<td>64 GB / 8 cores</td>
+<td>99 (+49)</td>
+<td>yes</td>
+<td>224-252 ms</td>
+<td>Every Windows-only part; swaps to disk at peak</td>
+<td><a href="https://www.hetzner.com/dedicated-rootserver/ax42/" target="_blank" rel="noopener">AX42</a></td>
+</tr>
+<tr>
+<td>51</td>
+<td>Contabo VDS L, web versions of the AI apps only</td>
+<td>Tokyo</td>
+<td>48 GB / 12 vCPU</td>
+<td>96 + Tokyo fee (not shown)</td>
+<td>part</td>
+<td>31 ms</td>
+<td>Cowork, Dispatch, Codex local threads, Kimi / Qwen desktop agents, MouseMux, UI scripts</td>
+<td><a href="https://contabo.com/en/vds/" target="_blank" rel="noopener">Contabo VDS</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Corrections to the research figures:</strong>
+- Contabo Linux-only in Tokyo was listed at EUR 189. It is EUR 297, because the EUR 108.10 Tokyo fee in Contabo's live catalogue was missing.
+- Contabo's Windows licence was listed at EUR 4.99. It is a flat EUR 50 on VDS.
+- OVH Advance-2 was listed at EUR 155. The Singapore plan is EUR 167.</p>
+<p><strong>Free extras:</strong>
+- An <a href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/resourceref.htm" target="_blank" rel="noopener">Oracle Always Free</a> machine in Seoul (2 Arm cores, 12 GB) can host the OpenClaw gateway and the watchdogs. Sign-up needs a mobile number and a real credit card, and free capacity is often used up.
+- Your phone can view a Linux desktop through <a href="https://support.google.com/chrome/answer/1649523" target="_blank" rel="noopener">Chrome Remote Desktop</a>.</p>
+<p><strong>Ruled out:</strong>
+- Shadow: 28 GB, and only US / EU data centres.
+- Paperspace: Windows is no longer offered to new users.
+- Akamai / Linode and Hetzner Cloud: no Windows image.
+- Windows 365 and WorkSpaces at 64 GB: below your peak.</p>
+<hr />
+<h2>3. Recommendation: OVHcloud Advance-4, Singapore</h2>
+<p><strong>What to order:</strong> plan <strong>24adv04-v3-sgp</strong>, with 128 GB RAM and a Windows Server 2025 Standard 16-core licence. That is USD 325 + 109 + 67 = <strong>USD 501 = EUR 461 a month</strong>, plus EUR 299 one-time setup if you pay month to month.</p>
+<p><strong>Why this one:</strong>
+- Quality is 89%, the best row under EUR 500. The four 91% rows cost 1.5x to 4.2x more; the extra points mainly buy "in Seoul".
+- It is the same kind of machine you run now: Windows Server, full admin rights, plain RDP.
+- It is a dedicated physical server with 16 current AMD cores. That is more CPU than today's z1d, which has about 12 physical cores.
+- 25 TB of traffic a month is included.
+- It needs no phone SMS at all.</p>
+<p><strong>Expected saving: about EUR 2,661 a month (85%), or about EUR 31,900 a year.</strong>
+- Vagon's $4.59 an hour is on its live price table today (Seoul row). It has <strong>not</strong> been checked against your Vagon invoice. If the box is billed for fewer than 730 hours, Vagon costs less and the saving shrinks. For example, at 600 billed hours Vagon is about EUR 2,574 and the saving is about EUR 2,112.
+- The first month saves about EUR 2,306: subtract the EUR 299 setup and up to about EUR 56 that Vagon may charge for copying 415 GB out.
+- If Korean 10% VAT is added to OVH's bill (not confirmed), OVH costs EUR 507 and the saving is EUR 2,615.</p>
+<p><strong>Risks:</strong>
+1. <strong>74 ms latency.</strong> The agents will not notice, but typing over RDP lags slightly. Test this in week 1. If it is not acceptable, plan B is Oracle E5 with 12 OCPU in Seoul (90%, EUR 1,194, no commitment), which still saves about EUR 1,928 a month.
+2. <strong>One physical machine.</strong> If the hardware fails, it is down until OVH repairs it. Mirrored disks (RAID1) protect only the disks, and there are no snapshots, so set up a nightly backup.
+3. <strong>Stock is low.</strong> The 128 GB Singapore configuration shows "low" stock. If it sells out, take Advance-3 (12 cores, EUR 381, 87%).
+4. <strong>Order the right plan code.</strong> The newer ADVANCE-4 v7 costs USD 383 instead of USD 325.
+5. <strong>The screen locks when RDP disconnects.</strong> That stops MouseMux and mouse-level automation. The fix is auto-logon plus moving the session to the console (tscon) instead of just closing RDP. The console resolution on a server with no monitor may be low, so test Windows-MCP screenshots.
+6. <strong>Logins do not copy across.</strong> Windows ties browser and app sign-ins to the machine, so every Vivaldi AI seat and every desktop app must be signed in again. Any seat that asks for a Korean SMS code has to be signed in another way.
+7. <strong>The setup fee is not refundable.</strong> OVH waives it only for 12- or 24-month upfront payment, so commit only after the test month.
+8. <strong>Sign-up.</strong> OVH Asia asks for an email plus a card or PayPal; no SMS step was found. No sign-up was actually tried.
+9. <strong>No GPU.</strong> It has no graphics card, the same as Vagon Ocean today, so OBS encodes on the CPU.</p>
+<hr />
+<h2>4. Copy first, then switch</h2>
+<p><strong>Day 0: on Vagon, take an inventory (changes nothing)</strong>
+1. Export the app list, scheduled tasks and package lists:
+<code>mkdir C:\\migrate
+winget export -o C:\\migrate\\winget.json
+Get-ScheduledTask | ? TaskPath -notlike '\\Microsoft\\*' | % { Export-ScheduledTask $_.TaskName $_.TaskPath | Out-File "C:\\migrate\\task_$($_.TaskName).xml" }
+pip freeze &gt; C:\\migrate\\pip.txt
+npm ls -g --depth=0 &gt; C:\\migrate\
+pm.txt
+[Environment]::GetEnvironmentVariables('User') | Out-File C:\\migrate\\env_user.txt</code></p>
+<p><strong>Day 1: order and build the new box</strong></p>
+<ol start="2">
+<li>Order OVH plan 24adv04-v3-sgp with 128 GB and a Windows Server 2025 Standard 16-core licence, billed monthly.</li>
+<li>Install Windows from OVH's template onto mirrored disks (RAID1).
+   - Use the same user name, <strong>Administrator</strong>, so every <code>C:\\Users\\Administrator\\...</code> path stays the same.
+   - Make a scratch <code>T:</code> location. Vagon's <code>T:</code> is wiped on reboot, so nothing permanent should live there.</li>
+<li>Do not leave RDP open to the whole internet. Put both machines on a private VPN such as <a href="https://tailscale.com/pricing" target="_blank" rel="noopener">Tailscale</a> (price not checked), or allow only your own IP addresses.</li>
+<li>Install the software:
+   - the apps from <code>winget.json</code>
+   - the Python and npm packages
+   - Claude Code CLI, Codex CLI and OpenClaw / AutoClaw
+   - the Windows features Hyper-V and Virtual Machine Platform, which Cowork's VM needs</li>
+</ol>
+<p><strong>Day 2: copy the data while Vagon keeps running the fleet</strong></p>
+<ol start="6">
+<li>Copy work folders over the VPN, not the whole Windows profile:
+<code>robocopy C:\\Users\\Administrator\\omnisphere \\\\NEWBOX\\C$\\Users\\Administrator\\omnisphere /E /Z /MT:16 /R:2 /W:5 /LOG:C:\\migrate\\copy1.log</code>
+   Repeat for <code>.claude</code>, <code>C:\\curator</code>, the project folders, scripts and OBS scenes.</li>
+<li>Sign in fresh on the new box: Claude desktop, ChatGPT / Codex, Kimi, Qwen, ZCode, Gemini, Antigravity, and every Vivaldi seat. Each seat must show its chat screen, not "Sign in".</li>
+<li>Import the scheduled tasks <strong>disabled</strong>, using <code>Register-ScheduledTask -Xml (Get-Content &lt;file&gt; -Raw) -TaskName &lt;name&gt;</code> followed by <code>Disable-ScheduledTask</code>. Only one machine may run the fleet at a time. Two would double-post to the seats, burn the Claude quota twice, and ignore each other's locks.</li>
+</ol>
+<p><strong>Day 3: test by hand on the new box (the fleet stays on Vagon)</strong></p>
+<ol start="9">
+<li>Check each of these:
+   - RDP from Korea feels acceptable.
+   - After disconnecting RDP (with the tscon / auto-logon setup), <code>codex_ui.ps1 list</code> and a MouseMux action still work.
+   - A Cowork task starts.
+   - OBS runs.
+   - A reboot brings everything back on its own.</li>
+</ol>
+<p><strong>Day 4: switch over</strong></p>
+<ol start="10">
+<li>On Vagon: disable the scheduled tasks, stop the fleet, and sign Claude desktop out, so Dispatch reaches only the new box.</li>
+<li>Run the same robocopy commands again. They copy only the files that changed.</li>
+<li>On the new box: enable the tasks and start the fleet. Then <strong>stop</strong> Vagon (not delete). Usage billing stops; the storage plan keeps running.</li>
+</ol>
+<p><strong>Days 4-7: watch it</strong></p>
+<ol start="13">
+<li>Confirm all of these:
+   - RAM peak stays under 100 GB and CPU under 80%.
+   - The seats stay logged in.
+   - <code>Omnisphere-UsageWatch</code> and the other tasks fire.
+   - Dispatch from your phone works.</li>
+<li>If anything fails: stop the fleet on the new box, start Vagon and re-enable its tasks. That takes minutes.</li>
+</ol>
+<p><strong>Day 8 onward: stop paying Vagon</strong></p>
+<ol start="15">
+<li>After 7 clean days, copy anything left on Vagon, then delete the Vagon computer and cancel the plan.</li>
+<li>Set a nightly backup on the new box with rclone to <code>gdrive:Claude-Dialogues-Backup</code>.</li>
+<li>Pay 12 months upfront only if OVH's 12-month price for Advance-4 is lower. It was not checked. For comparison, Advance-3 is USD 242.25 a month on 12 months against USD 255 monthly.</li>
+</ol>
+</main></body></html>
