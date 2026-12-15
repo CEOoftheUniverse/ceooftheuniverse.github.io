@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VM move plan — from Vagon to the cheaper server (15 Dec 2026)</title>
+<style>body{font:15px/1.5 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:14px;color:#1d1f23;background:#f7f7f5}
+@media (prefers-color-scheme:dark){body{color:#e6e8ec;background:#14161a}a{color:#7aa2ff}}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #8884;padding:6px;text-align:left;vertical-align:top}.you{background:#ffd54a33}.me{background:#4fc27f22}
+.small{font-size:13px;opacity:.85}</style></head><body>
+<p class="small"><a href="../">Omnisphere hub</a> · <a href="./">VM replacement research (ranking)</a></p>
+<h1>VM move plan — Vagon → cheaper server</h1>
+<p>You said on 15 Dec: <i>"about the content of that VM replacement research, you can make the movement, make it work."</i> This is the plan. Only the yellow steps need you (money or your identity); I do the green ones and check each with proof.</p>
+<table>
+<tr><th>#</th><th>Step</th><th>Who</th><th>Time</th><th>Status</th></tr>
+<tr class="you"><td>1</td><td><b>Order the server.</b> Primary: <a href="https://www.servers99.com/dedicated-server/asia/south-korea/seoul/">Servers99 Seoul</a> (Quality 85%, 128 GB, 24 cores, 1.92 TB mirrored, about EUR 554/month). It needs a passport + face check (Veriff) on your phone and payment. If you prefer no ID video: AWS WorkSpaces Seoul (Quality 83%, ~EUR 720/month; needs an AWS account with your card).</td><td>you</td><td>~10 min</td><td>waiting for you</td></tr>
+<tr class="you"><td>2</td><td><b>Google 2-Step Verification</b> (unblocks moving archives to your 30 TB Drive): on your phone open <a href="https://myaccount.google.com/signinoptions/twosv">myaccount.google.com/signinoptions/twosv</a>, choose "Google prompt" or a passkey (no Korean SMS needed). Google asks for your password first, which I cannot type.</td><td>you</td><td>~3 min</td><td>waiting for you</td></tr>
+<tr class="me"><td>3</td><td>Program list exported: 58 winget packages (<code>winget_packages.json</code>) + the apps winget cannot install (AutoClaw, Kimi desktop, MouseMux, Vivaldi profile).</td><td>me</td><td>done</td><td>done 15 Dec</td></tr>
+<tr class="me"><td>4</td><td>62 scheduled tasks exported as XML (Remote Control, OutcomeWatch, Fleet, gateways, backups) for import on the new machine.</td><td>me</td><td>done</td><td>done 15 Dec</td></tr>
+<tr class="me"><td>5</td><td>Make C: lighter before copying: archives to Drive (~98 GB, after step 2), caches stay behind (~53 GB). The rest to copy: about 270 GB.</td><td>me</td><td>~2 h</td><td>after step 2</td></tr>
+<tr class="me"><td>6</td><td>On the new server: Windows, <code>winget import</code>, then copy data over a private link (Tailscale + robocopy, resumable): omnisphere, threads, curator, Claude/Codex/OpenClaw configs, Vivaldi profile (keeps your AI-seat logins), Documents\Codex.</td><td>me</td><td>~4–6 h</td><td>after step 1</td></tr>
+<tr class="me"><td>7</td><td>Re-create scheduled tasks; start MoltBot gateway; test every AI seat (Gemini, Kimi, ChatGPT/Codex, GLM, Claude) and the Remote Control link; Cowork works there (real hardware virtualization).</td><td>me</td><td>~1 h</td><td>after step 6</td></tr>
+<tr class="me"><td>8</td><td>Run both machines side by side one day; when every check passes, stop Vagon (saves about EUR 2,600/month at 730 h).</td><td>me + your OK to stop Vagon</td><td>1 day</td><td>last</td></tr>
+</table>
+<p class="small">Nothing is ordered, paid or deleted without you. Vagon keeps running until the new server passes every check. Sources: the ranking on the <a href="./">VM page</a> (prices checked 14 Dec), the disk measurement of 15 Dec (C: 424.5 GB, 8.6 GB free; ~270 GB to move after cleanup).</p>
+</body></html>
