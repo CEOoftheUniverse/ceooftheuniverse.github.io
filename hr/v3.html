@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/><meta http-equiv="Pragma" content="no-cache"/><meta http-equiv="Expires" content="0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="dark"/>
+<title>HR &amp; talent resources v3 - Omnisphere panel FINAL (16 Dec 2026)</title>
+<style>
+  :root{
+    --bg:#0f1419; --panel:#161c24; --panel2:#1d2630; --ink:#e8edf2; --mut:#9fb0c0;
+    --line:#2a3542; --accent:#49c17a; --accent2:#3ba3e6; --warn:#e6b34a; --bad:#e2685f;
+    --chip:#223041;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#0d1116,#0f1419 40%);color:var(--ink);
+    font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:0 0 60px}
+  header{padding:30px 22px 18px;border-bottom:1px solid var(--line);
+    background:radial-gradient(900px 300px at 20% -40%,rgba(73,193,122,.18),transparent)}
+  h1{margin:0 0 6px;font-size:26px;letter-spacing:.2px}
+  h2{margin:34px 0 12px;font-size:20px;border-left:3px solid var(--accent);padding-left:10px}
+  h3{margin:0 0 4px;font-size:15px}
+  .sub{color:var(--mut);max-width:900px}
+  main{max-width:1120px;margin:0 auto;padding:0 22px}
+  .tag{font-size:11px;color:var(--mut)}
+  .k{color:#8fe3b2;font-weight:700}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:16px 0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .card p{margin:4px 0 0;color:var(--mut);font-size:13.5px}
+  .badge{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px;margin-top:8px}
+  .b-good{background:rgba(73,193,122,.16);color:#8fe3b2;border:1px solid rgba(73,193,122,.35)}
+  .b-mid{background:rgba(230,179,74,.15);color:#f0cf8a;border:1px solid rgba(230,179,74,.35)}
+  .b-low{background:rgba(226,104,95,.15);color:#f0a39c;border:1px solid rgba(226,104,95,.35)}
+  .note{background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--warn);
+    border-radius:10px;padding:12px 14px;margin:14px 0;color:#f0e2c2;font-size:14px}
+  .rec{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+    border-radius:12px;padding:16px 18px;margin:12px 0}
+  .rec b{color:#8fe3b2}
+  table{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:13px;background:var(--panel);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:var(--panel2);color:#cfe0ee;cursor:pointer;user-select:none;white-space:nowrap}
+  th.nos{cursor:default}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  tr:hover td{background:rgba(59,163,230,.06)}
+  .score{font-weight:800;border-radius:6px;padding:2px 8px;display:inline-block;min-width:34px;text-align:center}
+  .s-hi{background:rgba(73,193,122,.18);color:#8fe3b2}
+  .s-md{background:rgba(230,179,74,.16);color:#f0cf8a}
+  .s-lo{background:rgba(226,104,95,.16);color:#f0a39c}
+  .path{font-size:11px;font-weight:700;padding:2px 7px;border-radius:14px;background:var(--chip);color:#bcd}
+  .legend{color:var(--mut);font-size:12px;margin:2px 0 14px}
+  ul{margin:8px 0 8px 0;padding-left:20px}
+  li{margin:4px 0}
+  .pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:14px;background:var(--chip);color:#bcd;margin:2px 4px 2px 0}
+  footer{max-width:1120px;margin:30px auto 0;padding:16px 22px;border-top:1px solid var(--line);color:var(--mut);font-size:12.5px}
+  a{color:#6fd0ff;text-decoration:none}a:hover{text-decoration:underline}
+
+  /* ---- cooling-cap page additions (same palette as the Energy page) ---- */
+  .s-top{background:rgba(73,193,122,.34);color:#c8f7da;border:1px solid rgba(73,193,122,.7)}
+  .s-gap{background:rgba(59,163,230,.18);color:#9fd8ff;border:1px solid rgba(59,163,230,.45)}
+  td.v-top{background:rgba(73,193,122,.13)}
+  td.v-hi{background:rgba(73,193,122,.07)}
+  td.v-md{background:rgba(230,179,74,.07)}
+  td.v-lo{background:rgba(226,104,95,.07)}
+  td.v-gap{background:rgba(59,163,230,.07)}
+  .vwhy{display:block;font-size:12px;color:#cfe0ee;margin-top:4px;white-space:normal}
+  .yes{color:#8fe3b2;font-weight:700}.unk{color:#f0cf8a;font-weight:700}.no{color:#f0a39c;font-weight:700}
+  .nc{color:#f0cf8a;font-size:11.5px;display:block;margin-top:2px}
+  .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;margin:10px 0 6px}
+  .tw table{margin:0;border:0;border-radius:0;overflow:visible}
+  .tw th{cursor:default;white-space:normal}
+  #buyt{min-width:980px}#vart{min-width:900px}#bizt{min-width:720px}
+  #buyt td:first-child,#buyt th:first-child,#vart td:first-child,#vart th:first-child,#bizt td:first-child,#bizt th:first-child{
+    position:sticky;left:0;z-index:2;background:#18202a;box-shadow:1px 0 0 var(--line)}
+  #buyt td:first-child,#vart td:first-child{width:150px;min-width:130px}
+  a.go{display:inline-flex;align-items:center;min-height:40px;padding:6px 10px;border-radius:8px;font-weight:700;
+    background:rgba(59,163,230,.14);border:1px solid rgba(59,163,230,.4);margin:2px 0;line-height:1.25}
+  a.go:hover{text-decoration:none;background:rgba(59,163,230,.26)}
+  main p a,main li a,.legend a,.note a,.rec a:not(.go),footer a,.card a,td a:not(.go){padding:12px 1px}
+  .nav{background:#0c1118;border-bottom:1px solid #2a3542;padding:0 16px;font-size:13px;position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center}
+  .nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 8px;color:#6fd0ff}
+  .nav a.home{color:#8fe3b2;font-weight:700}
+  .big{font-size:17px;line-height:1.5}
+  .seat{font-size:12px;color:#9fd8ff;font-weight:700}
+  .vm{display:none}
+  @media(max-width:700px){.vm{display:inline-block;margin-top:6px;font-size:11px;padding:1px 6px}
+    #buyt td:first-child,#vart td:first-child,#bizt td:first-child{width:112px;min-width:112px;max-width:112px;font-size:12.5px;padding:8px 7px}
+    #buyt th:first-child,#vart th:first-child,#bizt th:first-child{width:112px;min-width:112px;max-width:112px;padding:8px 7px}}
+  @media(max-width:600px){h1{font-size:22px}header{padding:22px 16px 14px}main{padding:0 14px}h2{font-size:18px}.big{font-size:16px}}
+</style>
+<meta name="models-used" content="Claude Opus 5.5 (page build, link checks); sourcing: Claude Opus 5.5 subagents; panel: GPT-6.3 Astra (Codex CLI, ultra), GLM-5.4 (AutoClaw, high), GPT-6.3 Astra (Codex app, max); 2026-12-16">
+<style>.banner{border:1px solid var(--line);border-left:4px solid #e3b341;border-radius:12px;padding:12px 14px;margin:14px 0;font-size:.95em}.tw table{min-width:860px}nav.top a{margin-right:14px}pre{white-space:pre-wrap;word-break:break-word;font-size:.8em;overflow-x:auto}</style></head>
+<body>
+<header><nav class="top"><a href="../">☰ Omnisphere ventures hub</a> · <a href="./">HR v2 table (846 resources)</a> <a href="../business/">Business table</a></nav><h1>HR &amp; talent resources v3 - full Omnisphere panel</h1><p class="muted">16 Dec 2026 · 17 AIs briefed in Vivaldi tabs + 2 command-line seats, 2 rounds, 3 h 10 min, judged by Claude Opus 5.5 · proof screenshots of every seat are in Mewie's Google Drive (Omnisphere-proofs/HR)</p></header>
+<main>
+<div class="banner"><b>Coverage:</b> roster gate PASS (panel_roster_gate.py exit 0: 12 &gt;= 12 verified seats; output in section 10). 12 seats answered BOTH rounds (11 browser AIs + Codex CLI), 14 answered Round 0 (13 usable; GLM CLI partial). 3 seats were briefed but never answered - P6 Gemini Deep Research, P9 Kimi, P11 Qwen were still stuck at the 11:10Z poll and are NOT scored. 14 seats blocked with screenshot proof (Cloudflare, sign-in, paywall, captcha, dead service). P4 Claude was not briefed (section 9). Honest count: the gate&#x27;s 12 includes P6, which never delivered; the browser seats that actually produced usable answers are P1, P2, P3, P5 (Round 0 only), P7, P8, P12, P15, P17, P18, P21, P26 = 12.</div>
+<h1>OMNISPHERE PANEL - HR &amp; talent resources v3 - FINAL v1</h1>
+<p>started 2026-12-16 08:10Z · FINAL written 2026-12-16 11:20Z · judge/synthesis: Claude Opus 5.5 (Claude Code panel runner) · browser: Vivaldi (logged-in seats), one dedicated window for this topic (28 tabs).
+Source material: Kimi K3.1 Pro Max HR report v21 (747 resources) + the HR v2 panel verdict, pasted verbatim into every seat (BRIEF_R0.md). Round 1 = every seat got every other seat's Round-0 answer verbatim (218-245k-char digests); P8 DeepSeek was the designated dissenter (reason: its Round 0 had reproduced the v2/majority combination almost word for word).
+Evidence grades: <strong>A</strong> = primary page opened and confirmed (marked <strong>A-me</strong> where I, the judge, opened it myself today from the VM) · <strong>B</strong> = two or more panelists independently cite the same primary page · <strong>C</strong> = model consensus only, shown as (unverified). Votes = how many of the 10 Round-1 top-15 tables list the item.</p>
+<hr />
+<h2>1. Bottom line for Mewie (Ukrainian in Seoul, no Korean SMS number)</h2>
+<p>Hire your first person - the AI-agency delivery engineer - with <strong>a paid pilot, not a recruiter mandate</strong>:</p>
+<ol>
+<li><strong>This week, by email:</strong> ask <a href="https://stworzmystrone.pl/uslugi/automatyzacja" target="_blank" rel="noopener">Michał Czapski</a> for one fixed-scope automation (order -&gt; invoice -&gt; email, with error alerts and a handover note). His page says <em>"Pojedyncza automatyzacja od 500 zł"</em> (single automation from PLN 500, about €112; final quote after a short call) - <strong>A-me</strong>. No Korean phone anywhere in this route.</li>
+<li><strong>Same day, free:</strong> post one <em>hiring</em> ad (not a "for hire" browse) on <a href="https://community.n8n.io/c/jobs/13" target="_blank" rel="noopener">n8n Community Jobs</a> and a free post on <a href="https://dev-korea.com/post-a-job" target="_blank" rel="noopener">Dev Korea</a> (7% only if you hire). Optional: <a href="https://djinni.co/" target="_blank" rel="noopener">Djinni</a> - <strong>but only after you confirm Djinni accepts your entity as an employer</strong>, and only message candidates whose <em>listed</em> salary expectation is under $700 (then the fee is $0).</li>
+<li><strong>Only if fewer than 3 credible candidates by day 10-14:</strong> buy the <a href="https://www.findittalent.com/" target="_blank" rel="noopener">Find IT Talent</a> Pre-Vetted Shortlist, <strong>€350</strong> (<strong>A-me</strong>: the live page lists €350 / €1,150 Deep Vetting / €3,500 Full Recruitment; the "€650" that 3 panelists quoted does not appear on the page).</li>
+<li>Give the 3 best people the same paid test (~€100 each), hire the winner on a one-month contract, pay through <a href="https://useme.com/en/pricing/" target="_blank" rel="noopener">Useme</a> (link not checked: site refuses the VM) <strong>in EUR</strong> (4.99%, not the 9.8% PLN rate) or <a href="https://www.deel.com/pricing/" target="_blank" rel="noopener">Deel</a> ($49/month contractor) from month 2.</li>
+</ol>
+<p><strong>30-day cost before the hire's own pay:</strong> core route ≈ <strong>€420</strong> (Czapski €112 + 3 tests €300 + Useme fees ≈ €6); with the conditional shortlist ≈ <strong>€770</strong>; with an optional second comparison pilot from Ivan / EasyTarget ($200 ≈ €186) ≈ <strong>€960</strong>. v2 said €800-1,000 for a route that did not include any productive work.</p>
+<hr />
+<h2>2. Consolidated top 15 - usable now without a Korean phone</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Resource</th>
+<th>Cost (as published)</th>
+<th>Korean phone / ID check</th>
+<th>Grade</th>
+<th>Votes /10</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://community.n8n.io/c/jobs/13" target="_blank" rel="noopener">n8n Community Jobs</a> - post a HIRING ad only</td>
+<td>Free</td>
+<td><span title="no Korean phone needed">🟢</span> No (email sign-up)</td>
+<td>B (P8, P17, P21: hiring posts only, replies closed, 30-day archive)</td>
+<td>10</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://stworzmystrone.pl/uslugi/automatyzacja" target="_blank" rel="noopener">Michał Czapski - stworzmystrone.pl</a></td>
+<td>From PLN 500 single automation; PLN 2,500 ops pack; PLN 6,500 full</td>
+<td><span title="no Korean phone needed">🟢</span> No (form / email)</td>
+<td><strong>A-me</strong></td>
+<td>8</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://useme.com/en/pricing/" target="_blank" rel="noopener">Useme</a> (link not checked: site refuses the VM) - payment + Polish invoice rail</td>
+<td>4.99% in EUR/USD/GBP ($5-69 cap); 9.8% in PLN (19-249 cap)</td>
+<td><span title="no Korean phone needed">🟢</span> No for freelancer-initiated invoice; 🟠 employer account unconfirmed</td>
+<td>B</td>
+<td>10</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://www.findittalent.com/" target="_blank" rel="noopener">Find IT Talent (Olena Mishakova)</a> - recruiter, conditional</td>
+<td>€350 shortlist (upfront, no replacement guarantee at this tier) / €1,150 / €3,500</td>
+<td><span title="no Korean phone needed">🟢</span> No (email)</td>
+<td><strong>A-me</strong> (price)</td>
+<td>9</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://easytarget.com.ua/en/about/" target="_blank" rel="noopener">Ivan Blagoveshchenskiy - EasyTarget</a> - n8n / AI-agent builder</td>
+<td>$200 minimum task, $20-35/h</td>
+<td><span title="no Korean phone needed">🟢</span> No (email)</td>
+<td>B (P1, P2, P18 opened)</td>
+<td>4</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://guide.djinni.co/pricing" target="_blank" rel="noopener">Djinni</a> - Ukrainian tech board</td>
+<td>Free post; on hire 20% (UA) / 50% (other) of the candidate's LISTED monthly expectation, fixed at first contact; under $700 = free</td>
+<td>🟠 Amber: employer eligibility (corporate email / company; freelancers and agencies excluded per P1, P8)</td>
+<td><strong>A-me</strong> (fee rule)</td>
+<td>8</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://dou.ua/adv/" target="_blank" rel="noopener">DOU Jobs</a> (link not checked: site refuses the VM)</td>
+<td>$25 per vacancy per month</td>
+<td>🟠 Amber (company moderation)</td>
+<td>B</td>
+<td>9</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://news.ycombinator.com/submitted?id=whoishiring" target="_blank" rel="noopener">Hacker News "Who is hiring" / freelancer threads</a></td>
+<td>Free; your own role only</td>
+<td><span title="no Korean phone needed">🟢</span> No</td>
+<td>B</td>
+<td>8</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://kriatiz.com/services/business-automation/" target="_blank" rel="noopener">KRIATIZ (Vladyslav Koshelyev)</a> - UA automation studio</td>
+<td>$150-300 basic; $400-900 AI + CRM</td>
+<td><span title="no Korean phone needed">🟢</span> No</td>
+<td>B</td>
+<td>5</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://community.make.com/t/make-com-automation-services-google-sheets-airtable-gmail-ai-workflows/121265" target="_blank" rel="noopener">Grzegorz Linga - Make community</a></td>
+<td>Quote</td>
+<td><span title="no Korean phone needed">🟢</span>/🟠 forum contact</td>
+<td>B</td>
+<td>5</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://dev-korea.com/post-a-job" target="_blank" rel="noopener">Dev Korea</a> - English tech jobs in Korea</td>
+<td>Free post, 7% only on a completed hire; foreign HQ accepted</td>
+<td><span title="no Korean phone needed">🟢</span> No</td>
+<td>B</td>
+<td>5</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee" target="_blank" rel="noopener">Upwork</a> (link not checked: site refuses the VM)</td>
+<td>~5% (up to 7.99%) + $0.99-14.99 per contract; fee schedule changes <strong>14 Jan 2027</strong> (start any trial before)</td>
+<td>🟠 Amber: needs a non-VoIP mobile of ANY country - works only if you have a live Ukrainian/other SIM</td>
+<td>B</td>
+<td>8</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="https://www.deel.com/pricing/" target="_blank" rel="noopener">Deel</a> - month-2 contractor rail</td>
+<td>$49/month contractor; $325 COR; $599 EOR (cheaper EOR: <a href="https://www.remofirst.com/price" target="_blank" rel="noopener">RemoFirst</a> $199)</td>
+<td><span title="no Korean phone needed">🟢</span> No</td>
+<td>B</td>
+<td>6</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="https://www.rocketpunch.com/" target="_blank" rel="noopener">RocketPunch</a> (link not checked: site refuses the VM) - Korean startup board</td>
+<td>Free basic posting</td>
+<td>🟠 Amber: foreign ID route via Persona/Sumsub/Stripe documented; overseas-employer posting untested</td>
+<td>B</td>
+<td>5</td>
+</tr>
+<tr>
+<td>15</td>
+<td><a href="https://findjobs.kr/en/post-a-job" target="_blank" rel="noopener">FindJobs.kr</a> - bilingual Korean help</td>
+<td>₩0 standard post</td>
+<td>🟠 Amber (organisation review)</td>
+<td>B</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Single-source new finds worth one email (not yet cross-checked by a second seat): <a href="https://szymonlakomy.pl/automatyzacja-n8n" target="_blank" rel="noopener">Szymon Łakomy</a> (n8n, PLN 500 simple / PLN 1,200 AI pilot - P3), <a href="https://freelancers.in.ua/freelancers/viacheslav-potalap-4104" target="_blank" rel="noopener">Viacheslav Potalap</a> (UA AI automation - P1), <a href="https://www.proop.pl/pl/uslugi/automatyzacja-procesow-ai/" target="_blank" rel="noopener">PROOP - Adrian Baczyński</a> (independent technical review, PLN 250-300/h - P1, P3), <a href="https://myradostudio.com/n8n-automation/" target="_blank" rel="noopener">Myrado Studio</a> (n8n audit from UAH 4,000 - P2), <a href="https://www.koreaheung.com/concierge" target="_blank" rel="noopener">Inyeon concierge</a> (Korean calls/translation $15-29 per request, states no Korean number needed - CLI-A, P3, P21), <a href="https://employukraine.org/" target="_blank" rel="noopener">EmployUkraine</a> (free board for Ukrainian talent; its terms allow contracting directly; Korean phone: amber-unknown - CLI-A only, unverified), Freelancehunt Invoice as a Ukrainian invoice rail (9% freelancer fee / 3% customer processing per CLI-A; its help page refuses the VM, so it is not linked here).</p>
+<p><strong>Do not use (Korean domestic mobile / PASS / 사업자등록증 required) - every seat agreed:</strong> Saramin, Kmong, Soomgo, Work24, Albamon, Karrot (당근). <strong>JobKorea</strong> = amber, not red (an international@jobkorea route is claimed by P1/P7/P8; P17 could not confirm it). <strong>KLiK</strong> (JobKorea's foreigner site) shut down June 2026 (P17, P21). <strong>KOWORK</strong> = amber (free posting, but its own guide recommends a local entity - P17). <strong>Seoulstart</strong> = amber (paid, from ₩100,000 + VAT).</p>
+<hr />
+<h2>3. One best 30-day combination (person + agency + platform) and fallback</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Pick</th>
+<th>Cost</th>
+<th>Trigger / note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Person (paid pilot)</td>
+<td>Michał Czapski - one order-&gt;invoice automation + error alerts + handover doc</td>
+<td>PLN 500 ≈ €112 (written quote first)</td>
+<td>Votes: Czapski 6 of 12 R1 seats (P7, P8, P12, P21, P26, CLI-A); Ivan 3 (P1, P2, P18); Szymon Łakomy 1 (P3); KRIATIZ 1 (P15); Sangyoon paid test 1 (P17)</td>
+</tr>
+<tr>
+<td>Platform (sourcing)</td>
+<td>n8n Jobs hiring post + Dev Korea free post (+ Djinni only after employer-eligibility check, contact only &lt; $700 expectations)</td>
+<td>€0 (+ $25 DOU booster in week 2 if replies are thin)</td>
+<td>Djinni fee is locked at FIRST contact - filter before you message</td>
+</tr>
+<tr>
+<td>Agency (conditional)</td>
+<td>Find IT Talent Pre-Vetted Shortlist</td>
+<td>€350</td>
+<td>Only if &lt; 3 credible candidates by day 10-14; get scope and part-time acceptance in writing</td>
+</tr>
+<tr>
+<td>Tests</td>
+<td>Same paid test for 3 finalists</td>
+<td>~€300</td>
+<td>Compare like with like</td>
+</tr>
+<tr>
+<td>Rail</td>
+<td>Useme in EUR for the pilot; Deel $49/month (or RemoFirst) from month 2</td>
+<td>~€6 in month 1</td>
+<td>Use EUR, not PLN</td>
+</tr>
+<tr>
+<td>Optional reviewer</td>
+<td>PROOP, 1 hour code/handover review</td>
+<td>PLN 300 ≈ €67</td>
+<td>Suggested by P1 and P3 - you cannot judge the build yourself yet</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Fallback (day 10-14, funnel thin or pilot fails):</strong> second pilot with Ivan / EasyTarget ($200) or KRIATIZ ($150-300); start any Upwork trial <strong>before 14 Jan 2027</strong>; if the need turns out to be operations rather than engineering, OnlineJobs.ph Pro ($69/month).</p>
+<hr />
+<h2>4. Where the panel disagreed and how it was resolved</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Question</th>
+<th>Positions</th>
+<th>Resolution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Find IT Talent shortlist price</td>
+<td>€350 (P1, P2, P3, P7, P8, P12, CLI-A) vs €650 (P15, P18, P21) vs "unverified" (P17, P26)</td>
+<td><strong>€350 - A-me.</strong> I opened findittalent.com at 10:45Z: "Pre-Vetted Shortlist (€350), Deep Vetting Shortlist (€1,150), Full IT Recruitment (€3,500)"; the string "650" occurs 0 times.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Czapski entry price</td>
+<td>PLN 500 (7 seats) vs PLN 800 (P18) vs "no public price" (P17, P26)</td>
+<td><strong>PLN 500 - A-me.</strong> Page: "Pojedyncza automatyzacja od 500 zł … ostateczna wycena po krótkiej rozmowie".</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Djinni "free below $700/month" (v2)</td>
+<td>v2 wording vs P1/P2/P3/P8/P17</td>
+<td><strong>v2 was half right - A-me.</strong> guide.djinni.co: 20% (UA) / 50% (other) of monthly salary <em>expectations</em>; juniors with expectations under $700 are free. The fee is fixed at first contact (P17, P21, P26) and refunded if the hire leaves within a month (P17, P18, P26).</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Djinni as the default platform leg</td>
+<td>#1 (P15, P21, P26) vs #12-15 (P1, P2, P3) vs removed (P8, dissenter)</td>
+<td>Keep it, but conditional: employer eligibility excludes freelancers/agencies (P1, P8 - not opened by me, B).</td>
+</tr>
+<tr>
+<td>5</td>
+<td>n8n "[FOR HIRE]" browsing (v2)</td>
+<td>v2 vs P8, P17, P21</td>
+<td>Wrong now: hiring posts only, replies closed, posts archive after 30 days (B).</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Useme fee</td>
+<td>4.99% vs 9.8%</td>
+<td>Both true: 4.99% in EUR/USD/GBP, 9.8% in PLN -&gt; settle in EUR (B).</td>
+</tr>
+<tr>
+<td>7</td>
+<td>JobKorea</td>
+<td>red (v2, P17) vs open via international team (P1, P7, P8)</td>
+<td>Amber - not verified by a second independent read.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>RocketPunch</td>
+<td>"do not rely" (v2) vs open (P5, P8)</td>
+<td>Amber: non-Korean ID route documented; overseas employer posting untested.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Sangyoon Lee "first task free"</td>
+<td>v2, P26 vs P17</td>
+<td>Treat as paid: P17 found only a paid Upwork service ($120-550). (unverified)</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Chocomoco / Miarka in a hiring list</td>
+<td>P7 vs P17</td>
+<td>Not hiring channels; they belong to the cocoa and habitat ventures (Miarka: PLN 500 consult credited to the PLN 1,500 plot analysis within 7 days - CLI-A, P21).</td>
+</tr>
+<tr>
+<td>11</td>
+<td>EOR cost</td>
+<td>Deel $599 vs RemoFirst $199 / Columbus $179</td>
+<td>Month 2 decision; RemoFirst B (P18, P26), Columbus (unverified).</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Who is the first person</td>
+<td>Czapski vs Ivan vs Szymon vs KRIATIZ</td>
+<td>Czapski primary (most votes + A-me price + Polish invoice for the Poland venture); Ivan is the paid comparison/backup.</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>5. What changed vs the Kimi v21 report and vs HR v2</h2>
+<p><strong>vs Kimi K3.1 v21 (747 resources, crawled Sept 2026):</strong> Kimi's strategic answer was "one fractional generalist recruiter + named specialists on contingency, $2,000-8,000 to staff the first team". The panel replaces that with a <strong>€420-960 paid-pilot route</strong>; cuts 747 resources to ~15 that a Ukrainian without Korean SMS can actually use; marks Kimi's Korean domestic boards (Saramin, Kmong, Soomgo, Work24, Albamon, Karrot) red; adds people Kimi did not have (Ivan/EasyTarget, KRIATIZ, Szymon Łakomy, Viacheslav Potalap, PROOP, Myrado, Inyeon, Dev Korea, FindJobs.kr); and records services that died since Kimi's crawl (KLiK closed June 2026; CLOVA X domain no longer resolves).</p>
+<p><strong>vs HR v2 (15 Dec, 3 AIs, 1 round):</strong> the v2 skeleton (Czapski PLN 500 + Find IT Talent €350 + Djinni) survives, and both prices are now primary-verified. Changed: (1) Djinni is no longer a "free" default - fee basis, first-contact lock and employer eligibility; (2) Find IT Talent moves from day-1 purchase to a day-10-14 trigger; (3) n8n Jobs and Dev Korea become the free sourcing legs; (4) settle Useme in EUR; (5) the Upwork 14 Jan 2027 fee change; (6) an optional independent reviewer (PROOP); (7) JobKorea red -&gt; amber, RocketPunch untested -&gt; amber; (8) the 30-day budget now includes productive work (€420 core vs €800-1,000).</p>
+<hr />
+<h2>6. Per-AI rating (this run)</h2>
+<p>Quality = judge's 0-10 for evidence, correctness after Round 1 and usefulness to Mewie. "Unique" = what only that seat (or it first) contributed.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Seat</th>
+<th>Model + mode (read back)</th>
+<th>R0</th>
+<th>R1</th>
+<th>Quality</th>
+<th>Unique contributions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1 GPT-PRO</td>
+<td>GPT-6.3 Astra, effort Pro</td>
+<td>yes (28 KB)</td>
+<td>yes (51k)</td>
+<td><strong>9.0</strong></td>
+<td>Viacheslav Potalap; Upwork conversion-fee risk; n8n licensing question; NBP-rate budget; €350 correct</td>
+</tr>
+<tr>
+<td>P2 GPT-THINK</td>
+<td>GPT-6.3 Astra, effort Max</td>
+<td>yes</td>
+<td>yes (32k)</td>
+<td><strong>8.5</strong></td>
+<td>Djinni fee worked example (expectation vs pay); Myrado audit; Useme VAT scenarios</td>
+</tr>
+<tr>
+<td>P3 GPT-CUSTOM</td>
+<td>GPT-6.3 Astra Max + web, recruiter persona (no GPT store in build)</td>
+<td>yes</td>
+<td>yes (39k)</td>
+<td><strong>8.5</strong></td>
+<td>Szymon Łakomy; vote count /12; PROOP reviewer; IP/commercial-rights clause; workbook + pilot brief in ChatGPT library (not opened by me)</td>
+</tr>
+<tr>
+<td>P8 DEEPSEEK</td>
+<td>DeepThink + Search (designated dissenter)</td>
+<td>yes</td>
+<td>yes (17k)</td>
+<td><strong>8.0</strong></td>
+<td>Attacked v2 combo: Djinni eligibility, Useme EUR, Upwork 14 Jan 2027, BazaIT</td>
+</tr>
+<tr>
+<td>CLI-A CODEX</td>
+<td>GPT-6.3 Astra, effort ultra (CLI)</td>
+<td>yes (32.7 KB)</td>
+<td>yes (44 KB, 1,095 s)</td>
+<td><strong>8.0</strong></td>
+<td>Inyeon concierge; Miarka credit rule; R1: €350 confirmed from both live homepages, <a href="https://employukraine.org/" target="_blank" rel="noopener">EmployUkraine</a> (free, employer terms allow direct contracting) + Freelancehunt Invoice fallback</td>
+</tr>
+<tr>
+<td>P21 MISTRAL</td>
+<td>Le Chat Think (Large 4 paywalled)</td>
+<td>yes</td>
+<td>yes (16k)</td>
+<td><strong>7.0</strong></td>
+<td>Djinni first-contact screening rule; KLiK closure; Upwork deadline (but repeated €650)</td>
+</tr>
+<tr>
+<td>P26 YANDEXGPT</td>
+<td>Alice, Intelligence: Expert</td>
+<td>yes (Russian)</td>
+<td>yes (16k)</td>
+<td><strong>7.0</strong></td>
+<td>Upwork &lt;$100 contracts cap initiation at $4.99; lacha.co.kr legality guide; WorkGo Korea; KOWORK live</td>
+</tr>
+<tr>
+<td>P17 META</td>
+<td>Meta AI Thinking</td>
+<td>yes</td>
+<td>yes, after 1 retry (12k)</td>
+<td><strong>6.5</strong></td>
+<td>Strict refutations (Djinni warranty 30 not 180 days, Shair M. $20, JustJoin 1 PLN not found, Chocomoco/Miarka not boards); Worxphere; but left two verifiable prices "unverified"</td>
+</tr>
+<tr>
+<td>P7 GROK</td>
+<td>Grok 4.7 Expert (Heavy = Ultra paywall)</td>
+<td>yes</td>
+<td>yes (8k)</td>
+<td><strong>6.5</strong></td>
+<td>KRIATIZ high; JobKorea International; padded list with non-hiring items</td>
+</tr>
+<tr>
+<td>P5 GEM-DT</td>
+<td>Gemini 4 Neon High</td>
+<td>yes (cut off mid-row)</td>
+<td>BLOCKED</td>
+<td><strong>6.0</strong></td>
+<td>R0: RocketPunch foreign-ID route; Czapski fit challenge</td>
+</tr>
+<tr>
+<td>P15 DOUBAO</td>
+<td>专家 Expert</td>
+<td>yes (Chinese, after nudge)</td>
+<td>yes (Chinese, 7k)</td>
+<td><strong>6.0</strong></td>
+<td>LinkedIn free post; RemoFirst; claimed €650 as "official" (wrong)</td>
+</tr>
+<tr>
+<td>P18 BRAVE-LEO</td>
+<td>Ask Brave Deep Research (R1 input capped ~10k, got a trimmed digest)</td>
+<td>yes</td>
+<td>yes (12.6k)</td>
+<td><strong>6.0</strong></td>
+<td>FindJobs.kr opened; EOR price spread; but €650 and PLN 800 both wrong</td>
+</tr>
+<tr>
+<td>P12 MANUS</td>
+<td>Manus 2.0 Lite (Max/Pro paywalled)</td>
+<td>yes</td>
+<td>yes (5k, tables not captured by harvest)</td>
+<td><strong>5.0</strong></td>
+<td>Conservative, correct €350; short R1</td>
+</tr>
+<tr>
+<td>CLI-B GLM</td>
+<td>GLM-5.4 via AutoClaw CLI</td>
+<td>partial (search + file read failed)</td>
+<td>not sent</td>
+<td><strong>2.0</strong></td>
+<td>none usable</td>
+</tr>
+<tr>
+<td>P6 GEM-DR</td>
+<td>Gemini Deep Research</td>
+<td>no answer (Deep Research ran 2h21m; still on one step at the 11:10Z poll)</td>
+<td>-</td>
+<td>n/r</td>
+<td>none - stuck, not scored</td>
+</tr>
+<tr>
+<td>P9 KIMI</td>
+<td>K3.1 Pro Max (desktop app)</td>
+<td>no answer (spinner, no text 93 min after the continuation)</td>
+<td>-</td>
+<td>n/r</td>
+<td>network failure 09:02; continuation M009b stuck - not scored</td>
+</tr>
+<tr>
+<td>P11 QWEN</td>
+<td>Qwen4-Max + Thinking + Web search (desktop app)</td>
+<td>no answer (no text 95 min after the retry)</td>
+<td>-</td>
+<td>n/r</td>
+<td>first run 'high demand' error; retry stuck - not scored</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>7. Seats per round</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Sent (mode read back)</th>
+<th>Answered</th>
+<th>Not answered / blocked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R0</td>
+<td>17 delivered (P1, P2, P3, P5, P6, P7, P8, P9, P11, P12, P15, P17, P18, P21, P26, CLI-A, CLI-B) + 2 attempted (P14 capacity error then captcha, P19 points paywall)</td>
+<td>14 (13 usable; CLI-B partial)</td>
+<td>No answer by FINAL (stuck at the 11:10Z poll, not scored): P6, P9, P11</td>
+</tr>
+<tr>
+<td>R1</td>
+<td>13 (P1, P2, P3, P5, P7, P8, P12, P15, P17, P18-trimmed, P21, P26, CLI-A)</td>
+<td>12 (11 browser seats + CLI-A)</td>
+<td>P5 (hung 45 min, retry errored; same error at the 11:10Z poll)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Blocked with screenshot proof (proof\ folder):</strong> P4 Claude (Cloudflare 08:23Z), P10 Perplexity and P22 Perplexity Computer (Cloudflare human check), P13 Copilot (Microsoft sign-in), P14 AutoGLM / Z.ai (peak capacity, then slider captcha - not solved by rule), P16 Cici (now redirects to Dola) and P32 Dola (login wall, would create an account), P19 Poe (26,275 points needed, 300 available), P20/P23 LMArena = arena.ai (not logged in, empty model list), P24 AutoClaw web (desktop-app landing page; seat served by CLI-B), P27 GigaChat (logged out; Sber ID / Russian phone), P28 CLOVA X (NXDOMAIN - service gone), P31 Egune (no chat UI).</p>
+<hr />
+<h2>8. Open questions for Mewie (non-blocking)</h2>
+<ol>
+<li>Do you have a live <strong>non-Korean, non-VoIP mobile</strong> (e.g. a Ukrainian SIM) that can receive SMS? It decides whether Upwork (and possibly Djinni employer verification) is usable.</li>
+<li>Which entity hires - a Polish company (NIP, corporate domain) or you personally? Djinni, DOU and Just Join IT depend on it.</li>
+<li>Should the first hire be for the AI agency (assumed here) or for the cocoa / habitat ventures?</li>
+</ol>
+<hr />
+<h2>9. Process notes (honest)</h2>
+<ul>
+<li><strong>P4 Claude</strong> was Cloudflare-blocked at 08:23Z; at 10:18Z the claude.ai page loaded, but the seat was deliberately left unbriefed because Claude's weekly quota is the scarce resource this week (real usage page 55% on day 4 of 7, "run out Friday night" warning) and Claude Opus 5.5 is already the judge. No claude.ai chat was created. The ledger row was reworded to say so after the roster gate misread the unused seat URL as a created dialogue.</li>
+<li><strong>P5 Gemini Deep Think R1</strong> hung on "Searching the web" for 45 min; a reload dropped the chat; the one retry in a new chat returned "I seem to be encountering an error".</li>
+<li><strong>P17 Meta R1</strong> first errored ("Something went wrong") and answered on the single retry.</li>
+<li><strong>P18 Brave</strong> cannot take more than ~10k characters, so it got a trimmed digest (each panelist's section 4 opening, verbatim); its R1 is therefore less informed.</li>
+<li>Three prices were checked by the judge directly (VM-side HTTP reads, 10:45Z): Find IT Talent, Czapski, Djinni pricing. Everything else carries the panel's grade.</li>
+<li><strong>11:10Z seat poll:</strong> P6, P9 and P11 had produced no text (screens unchanged since 10:43Z); P5's retry chat still showed the error. Nothing was harvested late; the run closed there per Mewie's economy instruction (no extra rounds).</li>
+<li><strong>Tab group:</strong> Vivaldi has no Chrome tab groups; at 11:14Z all 28 seats were moved into a named Vivaldi Workspace "HR v3 automation-consultants-rating" (proof\TABGROUP_vivaldi_workspace_HR_v3_automation-consultants-rating.png). Two ledger mode rows carry notes where omnisphere\MAX_MODES.md does not match this build/roster (P2: the 'Thinking' label = the ChatGPT effort slider, read back 'Max'; MAX_MODES P18 is Poe, while here P18 is Brave Ask).</li>
+<li>All links in this FINAL were HTTP-checked VM-side at 10:53Z (EmployUkraine and the Freelancehunt help page at 11:18Z); results in section 11.</li>
+</ul>
+<h2>10. Roster gate</h2>
+<pre><code>$ python C:\Users\Administrator\omnisphere\panel_roster_gate.py LEDGER.md --min 12   (run 11:15Z)
+OPENED SEATS   : 29  -&gt; P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23, P24, P26, P27, P28, P31, P32
+VERIFIED SEATS : 12  -&gt; P1, P2, P3, P5, P6, P7, P8, P12, P17, P18, P21, P26
+BLOCKED+REASON : 9
+   P16: R0 09:08Z: cici.com now redirects to Dola; same login wall - proof/R0_
+   P19: R0 09:19Z: 'Subscribe to continue' - request needs 26,275 points, acco
+   P20: R0 09:23Z: not logged in ('Log in / Sign up for free'); anonymous mode
+   P22: R0 09:09Z: Cloudflare 'Verify you are human' checkbox (not solved, rul
+   P23: R0 09:23Z: same site as P20, not logged in, empty model list (proof/R0
+   P27: R0 09:09Z: logged out ('Войти' = Log in; GigaChat sign-in is Sber ID /
+   P28: R0 09:42Z: DNS_PROBE_FINISHED_NXDOMAIN - service no longer exists (pro
+   P31: R0 09:43Z: corporate landing page only; 'Egune Chat' entry not reachab
+   P32: R0 09:08Z: login wall ('Log In' / Continue with Google - would create 
+UNEXPLAINED    : 12   &lt;-- these are the failure, not the blockers
+   P4: mode not verified, no verified send
+   P9: mode not verified, no verified send
+   P10: mode not verified, no verified send
+   P11: no verified send
+   P13: mode not verified, no verified send
+   P14: no verified send
+   P15: mode not verified
+   P24: mode not verified, no verified send
+   P25: no ledger row at all
+   P29: no ledger row at all
+   P30: no ledger row at all
+   P33: no ledger row at all
+
+GATE PASS: 12 &gt;= min 12. FINAL may be written.
+exit=0
+</code></pre>
+<h2>11. Link check</h2>
+<pre><code>OK      200  Make.com Automation Services – Google Sheets, Airtable, Gmail &amp;amp; AI Workflows - Offer Help - Make Community  https://community.make.com/t/make-com-automation-services-google-sheets-airtable-gmail-ai-workflows/121265
+OK      200  Jobs - n8n Community  https://community.n8n.io/c/jobs/13
+OK      200  Hire global tech talent for Korea. Post jobs for free.  https://dev-korea.com/post-a-job
+OK      200  text/html  https://djinni.co/
+BLOCKED 403  bot wall / refuses the VM  https://dou.ua/adv/
+OK      200  About Ivan Blagoveshchenskiy: n8n and Make Automation  https://easytarget.com.ua/en/about/
+OK      200  Post a role | FindJobs  https://findjobs.kr/en/post-a-job
+OK      200  Viacheslav Potalap — Automation Systems Builder | AI, n8n, API… | Freelancers.in.ua  https://freelancers.in.ua/freelancers/viacheslav-potalap-4104
+OK      200  Pricing  https://guide.djinni.co/pricing
+OK      200  Автоматизація бізнес-процесів на n8n і AI — заявки, CRM, документи, зв�  https://kriatiz.com/services/business-automation/
+OK      200  Налаштування n8n і Make під ключ: розробник n8n | Myrado  https://myradostudio.com/n8n-automation/
+OK      200  whoishiring&amp;#x27;s submissions | Hacker News  https://news.ycombinator.com/submitted?id=whoishiring
+OK      200  Automatyzacje Procesów Biznesowych - Oferta | Michał Czapski  https://stworzmystrone.pl/uslugi/automatyzacja
+BLOCKED 403  bot wall / refuses the VM  https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee
+OK      200  Automatyzacja n8n i Make dla firm: wdrożenie i serwer  https://szymonlakomy.pl/automatyzacja-n8n
+BLOCKED 403  bot wall / refuses the VM  https://useme.com/en/pricing/
+OK      200  Pricing | Transparent &amp;amp; Fair Pricing | HRIS Costs | Deel  https://www.deel.com/pricing/
+OK      200  Find IT Talent: IT sourcing and IT recruiting  https://www.findittalent.com/
+OK      200  Korean-speaking concierge: calls, translations, errands in Korea — Inyeon  https://www.koreaheung.com/concierge
+OK      200  AI i oprogramowanie – agent AI, automatyzacje | PROOP  https://www.proop.pl/pl/uslugi/automatyzacja-procesow-ai/
+OK      200  Employer of Record Pricing | RemoFirst  https://www.remofirst.com/price
+BLOCKED 403  bot wall / refuses the VM  https://www.rocketpunch.com/
+OK      200  EmployUkraine - Matching Ukrainian Refugees with Jobs  https://employukraine.org/
+BLOCKED 403  bot wall / refuses the VM  https://help-ua.freelancehunt.com/uk/frilans-rakhunok/tarifi-poslughi-frilans-rakhunok
+</code></pre>
+</main>
+</body>
+</html>
