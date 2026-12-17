@@ -1,19 +1,19 @@
 {
     "schema":  "fleet-resume/1",
     "host":  "EC2AMAZ-TMCR7KB",
-    "generated":  "2026-12-16T04:40:05.9867369+00:00",
+    "generated":  "2026-12-17T06:01:18.5485759+00:00",
     "trigger":  "watchdog",
-    "boot_time":  "2026-12-16T04:26:35.6560480+00:00",
+    "boot_time":  "2026-12-17T05:58:16.5000000+00:00",
     "components":  [
                        {
                            "name":  "gateway-18789",
                            "critical":  true,
-                           "status":  "up"
+                           "status":  "down"
                        },
                        {
                            "name":  "omnisphere-3005",
                            "critical":  true,
-                           "status":  "up"
+                           "status":  "down"
                        },
                        {
                            "name":  "dashboard-8080",
@@ -23,7 +23,7 @@
                        {
                            "name":  "moltbot-saas-3000",
                            "critical":  false,
-                           "status":  "up"
+                           "status":  "down"
                        },
                        {
                            "name":  "vivaldi-seats",
@@ -33,7 +33,7 @@
                        {
                            "name":  "stream-stack-obs",
                            "critical":  true,
-                           "status":  "up"
+                           "status":  "down"
                        },
                        {
                            "name":  "selftest-3099",
@@ -48,7 +48,7 @@
                   },
                   {
                       "name":  "Fleet-Boot",
-                      "state":  "Ready"
+                      "state":  "Running"
                   },
                   {
                       "name":  "Fleet-Watchdog",
@@ -56,11 +56,11 @@
                   },
                   {
                       "name":  "Omnisphere-FleetStream",
-                      "state":  "Ready"
+                      "state":  "Running"
                   },
                   {
                       "name":  "OmnispherePagesDataRefresh",
-                      "state":  "Ready"
+                      "state":  "Running"
                   },
                   {
                       "name":  "SystemWatchdog",
