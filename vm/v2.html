@@ -1,0 +1,1613 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VM choice v2 - 59 options incl. China, India, rent vs buy (18 Dec 2026)</title>
+<style>body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:1100px;margin:0 auto;padding:16px;line-height:1.5;color:#1d1d1f;background:#fafaf7}
+h1{font-size:26px}h2,h3{margin-top:26px}.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}table{border-collapse:collapse;font-size:13px;margin:10px 0}
+th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:left}th{background:#eef3ea;position:sticky;top:0}
+.note{background:#fff7e0;border:1px solid #f0d48a;border-radius:8px;padding:10px 12px;font-size:14px}a{color:#1a5fb4}</style></head><body>
+<p class="note"><b>VM choice v2</b> (18 Dec 2026) - researched by Codex (GPT-6.3 Astra) from Mewie's request: one big table with every PC part and speed, Chinese- and Indian-located providers, rent vs buy and decentralised compute. <b>News:</b> YourIT answered the email you sent - price, renewals, no Korean mobile check and foreign cards confirmed - and its Seoul server is ranked #1. 84 of 87 outside links were opened and load; 3 sites refuse automated checks and are marked "not checked" on hover. The first comparison stays at <a href="./?v=20261217">VM replacement research v1</a>.</p>
+<h1>Which computer should run the automation?</h1>
+<p><strong>18 December 2026 · 59 options · One recommendation</strong></p>
+<p><strong>Test <a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">YourIT YS-20C256</a> in Seoul first. Keep the existing <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">Vagon</a> machine until the replacement passes the checks below.</strong> The quoted recurring base with <a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/addservice/software">Windows Server</a> is <strong>₩272,000 before VAT (€188.87)</strong>. At an illustrative 10% VAT it is ₩299,200 (€207.75). The larger disk and RAM are a good match. The biggest risks are older CPU cores, provisioning a working desktop and a 30 Mbps uplink shared by every service on the machine. No replacement was ordered, no paid trial was run and no user data was moved. <strong>0 of 3 finalists have completed a test.</strong></p>
+<h3>What changed</h3>
+<ul>
+<li>In four replies on 17 December UTC, the supplier confirmed ₩180,000 for the hardware, including renewals while the subscription continues. It quoted ₩92,000 for the full 20-core Windows Server 2025 Standard licence. This supersedes the ₩84,000 estimate. With an eligible existing licence and separate activation, hardware alone is €124.98. Verify the legal use and any <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/%20%20%20%20%20%20windows-server/remote/remote-desktop-services/rds-client-access-license">remote-session licences</a> separately. The base licence does not establish remote user entitlements.</li>
+<li>Email verification and a country-coded phone number are accepted without Korean mobile verification. International Mastercard and UnionPay were explicitly confirmed. The second message corrected the first on automatic card renewal. Neither checkout nor cancellation terms were tested. The renewal statement is from dated correspondence. The public pages cover the machine and licence categories.</li>
+<li>Two 10-core Xeon E5-2600 series processors, v2 through v4. Exact models, single-thread performance, firmware configuration and usable mirrored capacity remain open. The 1 Gbps port includes 30 Mbps upload <strong>and</strong> 30 Mbps download. Recurring excess would be discussed before extra bandwidth is charged. There is no automatic overage fee in the reply. A monthly byte limit was not specified. A 425 GB full transfer at 30 Mbps takes about <strong>31.5 hours</strong> at best even before protocol overhead.</li>
+<li>The <a target="_blank" rel="noopener" href="https://servers99.com/dedicated-server/asia/south-korea/seoul/" title="not checked - this site refuses automated checks from the VM">current regional catalog</a> shows the dual Xeon Titan. I could not re-establish the earlier EPYC offer there. Its earlier price remains a comparison only. <a target="_blank" rel="noopener" href="https://www.microsoft.com/en-us/windows-365/enterprise/all-pricing">Windows 365</a> lists $665 per month in the US for 32 vCPU with 128 GB and 1 TB, subject to sales and <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/windows-365/enterprise/requirements">licence prerequisites</a>. A Korean quote is still needed.</li>
+</ul>
+<h3>How to read the ranking</h3>
+<p>The matching CSV has the same 59 ranked rows and separates both price columns, traffic, location and the three latency questions. Quality is a <strong>subjective fit estimate</strong>, scored for the current Windows desktop first. The five numbers in order are application continuity /35, compute and disk /20, location /15, recurring cost /15 and acquisition confidence /15. An unpriced target earns zero cost points. A high score never overrides a failed desktop test. A provider can be excellent for batch jobs and still score poorly here.</p>
+<ul>
+<li><strong>W</strong> means a Windows candidate for desktop apps, browser sessions, CLI tools and Windows automation. <strong>P</strong> means a Windows client desktop candidate. Both need actual app, local Cowork, remote connection and foreground tests. <strong>Q</strong> means a target requiring a full quote and regional eligibility. Windows compatibility is open. <strong>T</strong> is a reduced load or a time-limited test. <strong>L</strong> can take Linux CLI, browser workers, Python, Node and scheduled background jobs. <strong>G</strong> means a bounded compute job. <strong>I</strong> is an inference or rendering service. <strong>C</strong> means client only.</li>
+<li>The 14 December measurements showed <strong>51–57 GiB typical RAM and 73.6 GiB peak</strong>, with a CPU sample of 63% of 24 vCPUs. Model inference is remote. Browser processes, local tools, editors, recording, tabs and working data consume host resources. Aim for 128 GB, 24–32 modern vCPUs or tested equivalent physical cores, and 1 TB persistent SSD. A 64 GB host misses the recorded peak. A <a target="_blank" rel="noopener" href="https://docs.vagon.io/computer/features/using-on-tablet-and-mobile-devices">1 GB Android device</a> is an untested remote screen. Its <a target="_blank" rel="noopener" href="https://docs.openclaw.ai/platforms/android">gateway</a> and the desktop still need a host.</li>
+<li>Moving workers to <a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/overview?_rsc=1w3nc">Linux</a> leaves Windows UI Automation, MouseMux and the unchanged Windows desktop workflow behind. Desktop previews need separate validation. <a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/12622703-deploy-claude-desktop-for-windows">Local Cowork</a> needs virtualization support, and <a target="_blank" rel="noopener" href="https://learn.chatgpt.com/docs/remote-connections">foreground computer use</a> needs an available unlocked desktop. A working CLI, a running cloud account or a saved file cannot prove either capability.</li>
+<li>Costs use 730 h or 243⅓ h per month. Hourly rows assume the compute charge stops outside use with working data preserved. Storage, subscriptions and commitments continue. Eight hours a day cannot deliver continuous overnight operation. Prices exclude tax, fees, new support, transfer and user rights unless stated. Fixed models retain the same cost in both columns. The existing 425 GB plan is modeled at $88.52 per month plus posted usage before any credits. It gives €3,210.92 at continuous Ocean rates and €1,125.40 at 8 h/day. These estimates are not invoices or realized savings.</li>
+<li>17 Dec <a target="_blank" rel="noopener" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html">USD</a> 1.0711, <a target="_blank" rel="noopener" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-krw.en.html">KRW</a> 1440.18, <a target="_blank" rel="noopener" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-cny.en.html">CNY</a> 7.1818 and <a target="_blank" rel="noopener" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-inr.en.html">INR</a> 98.8640 per euro. Local-currency prices use those ECB reference rates. Earlier euro snapshots keep their historical conversion and date. Per-row links point to opened coverage, including plan or technical pages where an earlier price is clearly labelled. Stock, exact tariffs and payment are never inferred from a landing page.</li>
+<li><strong>Latency is round-trip ms.</strong> K means a 16 Dec <a target="_blank" rel="noopener" href="https://vpscast.com/latency/from/south-korea">South Korean country sample</a>. S marks a 14 Dec Seoul reference from the earlier comparison, including historical host or endpoint probes where specified. Neither is a service guarantee. The <strong>Shanghai and Beijing columns are unmeasured</strong>. The separate CN column uses a <a target="_blank" rel="noopener" href="https://vpscast.com/latency/from/china">16 Dec multi-city reference</a>, typically a median of at most three probes per route, never an individual city result. India uses Mumbai as an illustrative route when the actual city is open. “?” means unknown. A port or private network speed is not measured internet throughput.</li>
+</ul>
+<h3>One ranked table</h3>
+<div class=tw><table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Provider and plan</th>
+<th>Region or target</th>
+<th>Quality %</th>
+<th>Points 35/20/15/15/15</th>
+<th>EUR per month 24h</th>
+<th>EUR per month 8h</th>
+<th>Price basis</th>
+<th>CPU model</th>
+<th>CPU count</th>
+<th>RAM GB or GiB</th>
+<th>GPU</th>
+<th>Disk</th>
+<th>Public Mbps up / down</th>
+<th>Traffic cap</th>
+<th>RTT from Seoul ms</th>
+<th>RTT from Shanghai ms</th>
+<th>RTT from Beijing ms</th>
+<th>CN pooled ms</th>
+<th>Windows licence</th>
+<th>Overseas payment without Korean SMS</th>
+<th>Stack</th>
+<th>Decision or gap</th>
+<th>Sources</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">YourIT YS-20C256</a></td>
+<td>Seoul / Korea target</td>
+<td>91</td>
+<td>29/20/14/15/13</td>
+<td>188.87</td>
+<td>188.87</td>
+<td>₩180k base + ₩92k OS, vendor renewal confirmed 17 Dec</td>
+<td>2×Xeon E5-2600 v2–v4, exact chips open</td>
+<td>20 physical</td>
+<td>256</td>
+<td>None quoted</td>
+<td>2 TB redundant SSD, layout open</td>
+<td>30 / 30, 1G port</td>
+<td>Volume open, discuss excess first</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Server 2025 Standard in total</td>
+<td>Confirmed international Mastercard or UnionPay, auto-renew, no KR SMS</td>
+<td>W</td>
+<td>First trial. Confirm RDP use rights, OS build, stock, single-thread speed, virtualization and recovery</td>
+<td><a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">ref 1</a> · <a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/addservice/software">ref 2</a> · <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/%20%20%20%20%20%20windows-server/remote/remote-desktop-services/rds-client-access-license">ref 3</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td><a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/bundle-options.html">AWS WorkSpaces Personal GP.8xlarge</a></td>
+<td>Seoul / Korea target</td>
+<td>84</td>
+<td>28/19/14/10/13</td>
+<td>729.52</td>
+<td>729.52</td>
+<td>USD 781.386/mo · $696 AlwaysOn + 749 GB extra × $0.114, 16 Dec</td>
+<td>Virtual, model open</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>512 GB root + 512 GB user SSD target</td>
+<td>? / ?</td>
+<td>Session traffic included, internet extra</td>
+<td>3–50 S endpoint</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Server 2025 licence-included bundle</td>
+<td>International account possible, actual quota and billing open</td>
+<td>W</td>
+<td>Managed fallback. Remain AlwaysOn. Disconnect lock and nested virtualization need review</td>
+<td><a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/bundle-options.html">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/running-mode.html">ref 2</a> · <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/workspaces-limits.html">ref 3</a> · <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/nested-virtualization.html">ref 4</a> · <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/modify-workspaces.html">ref 5</a> · <a target="_blank" rel="noopener" href="https://aws.amazon.com/workspaces/desktop-as-a-service/pricing/">ref 6</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td><a target="_blank" rel="noopener" href="https://servers99.com/dedicated-server/asia/south-korea/seoul/" title="not checked - this site refuses automated checks from the VM">Servers99 Enterprise Titan</a></td>
+<td>Seoul / Korea target</td>
+<td>79</td>
+<td>26/18/14/11/10</td>
+<td>601.25</td>
+<td>601.25</td>
+<td>USD 644/mo · $599 + published $45 OS, confirm scope on 40 cores</td>
+<td>2×Xeon Gold 6148</td>
+<td>40 physical, 80t</td>
+<td>128</td>
+<td>None quoted</td>
+<td>2×960 GB NVMe, 960 GB mirrored if RAID1</td>
+<td>1,000 port, duplex open</td>
+<td>Unmetered listing</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>2025 Standard add-on modeled</td>
+<td>Prior identity review, overseas payment and renewal open</td>
+<td>W</td>
+<td>Current catalog alternative. Do not assume the earlier 9224 is in stock. Check usable disk and cancellation</td>
+<td><a target="_blank" rel="noopener" href="https://servers99.com/dedicated-server/asia/south-korea/seoul/" title="not checked - this site refuses automated checks from the VM">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.servers99.com/dedicated-server-operating-systems-pricing/" title="not checked - this site refuses automated checks from the VM">ref 2</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td><a target="_blank" rel="noopener" href="https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc?rdt_cid=5222528304934092238" title="not checked - this site refuses automated checks from the VM">MS-S1 MAX at premises</a></td>
+<td>Existing premises assumed in Seoul</td>
+<td>79</td>
+<td>30/19/13/14/3</td>
+<td>132.20</td>
+<td>125.97</td>
+<td>$3,959 PC + optional $199.99 Pro, 36 months, see assumptions</td>
+<td>Ryzen AI Max+ 395</td>
+<td>16 physical, 32t</td>
+<td>128 shared</td>
+<td>Radeon 8060S</td>
+<td>2 TB SSD</td>
+<td>Dual 10G LAN, ISP ? / ?</td>
+<td>Local ISP unknown</td>
+<td>LAN untested</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Budgeted Pro if missing</td>
+<td>US listing only, regional shipping and card open</td>
+<td>P</td>
+<td>Requires a secure staffed location, UPS, recovery help and working upstream. Price and sale status require confirmation</td>
+<td><a target="_blank" rel="noopener" href="https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc?rdt_cid=5222528304934092238" title="not checked - this site refuses automated checks from the VM">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html">ref 2</a> · <a target="_blank" rel="noopener" href="https://www.microsoft.com/en-us/d/windows-11-pro/dg7gmgf0d8h4">ref 3</a> · <a target="_blank" rel="noopener" href="https://learn.microsoft.com/windows-server/remote/remote-desktop-services/remotepc/remote-desktop-allow-access">ref 4</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td><a target="_blank" rel="noopener" href="https://contabo.com/en/vps/dedicated/">Contabo Cloud VDS XXL Windows</a></td>
+<td>Tokyo</td>
+<td>77</td>
+<td>25/15/14/13/10</td>
+<td>347.10</td>
+<td>347.10</td>
+<td>14 Dec model, Tokyo fee and Windows included</td>
+<td>Model open</td>
+<td>24v advertised</td>
+<td>96</td>
+<td>None quoted</td>
+<td>720 GB NVMe</td>
+<td>1,000 port, duplex open</td>
+<td>Fair-use limits</td>
+<td>33 K</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>57.9 to Tokyo</td>
+<td>Server 2025 Standard modeled</td>
+<td>Overseas account plausible, checkout open</td>
+<td>W</td>
+<td>Nearer option for mainland users in available probe set. Disk below target, confirm nested support</td>
+<td><a target="_blank" rel="noopener" href="https://contabo.com/en/vps/dedicated/">ref 1</a> · <a target="_blank" rel="noopener" href="https://vpscast.com/latency/from/china">ref 2</a> · <a target="_blank" rel="noopener" href="https://vpscast.com/latency/from/south-korea">ref 3</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td><a target="_blank" rel="noopener" href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/">OVHcloud Advance-4 v7</a></td>
+<td>Singapore</td>
+<td>77</td>
+<td>27/20/8/10/12</td>
+<td>648.87</td>
+<td>648.87</td>
+<td>14 Dec SGD path, €346.54 setup</td>
+<td>EPYC 4585PX</td>
+<td>16 physical, 32t</td>
+<td>128</td>
+<td>None quoted</td>
+<td>2×960 GB + 2×1.92 TB NVMe</td>
+<td>1,000 out / ? in</td>
+<td>25 TB outbound then throttle</td>
+<td>82–112 S OVH</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>63.5 to SG</td>
+<td>Server 2025 Standard modeled</td>
+<td>Email OTP, possible document review</td>
+<td>W</td>
+<td>Fast local storage. Distance penalizes daily interactive use. Verify actual SKU and availability</td>
+<td><a target="_blank" rel="noopener" href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.ovhcloud.com/en-sg/bare-metal/prices/?range=advance">ref 2</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td><a target="_blank" rel="noopener" href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/">OVHcloud Advance-4 v3</a></td>
+<td>Singapore</td>
+<td>75</td>
+<td>26/18/8/12/11</td>
+<td>455.28</td>
+<td>455.28</td>
+<td>14 Dec SGD path, about €294 setup</td>
+<td>EPYC 4584PX</td>
+<td>16 physical, 32t</td>
+<td>128</td>
+<td>None quoted</td>
+<td>2×960 GB NVMe, 960 GB if mirrored</td>
+<td>Confirm exact public rate</td>
+<td>Confirm v3 transfer</td>
+<td>82–112 S OVH</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>63.5 to SG</td>
+<td>Server Standard modeled</td>
+<td>Email OTP, possible document review</td>
+<td>W</td>
+<td>Older offer. Recheck stock and capacity before accepting commitment</td>
+<td><a target="_blank" rel="noopener" href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.ovhcloud.com/en-sg/bare-metal/prices/?range=advance">ref 2</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax102/">Hetzner AX102</a></td>
+<td>Falkenstein</td>
+<td>75</td>
+<td>27/20/3/13/12</td>
+<td>316.60</td>
+<td>316.60</td>
+<td>14 Dec €259 + €1.70 IPv4 + €55.90 OS, €129 setup</td>
+<td>Ryzen 9 7950X3D</td>
+<td>16 physical, 32t</td>
+<td>128</td>
+<td>No discrete GPU needed</td>
+<td>2×1.92 TB NVMe</td>
+<td>1,000 port, duplex open</td>
+<td>Unlimited standard port</td>
+<td>222–333 S host</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>156 to Frankfurt only</td>
+<td>Server Standard add-on</td>
+<td>International account, possible ID review</td>
+<td>W</td>
+<td>Good for background processing. Slow interactive route from Seoul</td>
+<td><a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax102/">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax102/?country=ot">ref 2</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://www.microsoft.com/en-us/windows-365/enterprise/all-pricing">Windows 365 Enterprise 32</a></td>
+<td>Seoul / Korea target</td>
+<td>75</td>
+<td>28/19/13/9/6</td>
+<td>620.86</td>
+<td>620.86</td>
+<td>USD 665/mo · US headline per user, Korea quote and prerequisite licences extra</td>
+<td>Virtual, model open</td>
+<td>32v</td>
+<td>128</td>
+<td>None quoted</td>
+<td>1 TB persistent</td>
+<td>? / ?</td>
+<td>Policy and transfer open</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Windows 11 Enterprise Cloud PC</td>
+<td>Business tenant and qualifying licences needed</td>
+<td>P</td>
+<td>Sales contact. Confirm Korea placement, local total and exact nested support</td>
+<td><a target="_blank" rel="noopener" href="https://www.microsoft.com/en-us/windows-365/enterprise/all-pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/windows-365/enterprise/requirements">ref 2</a> · <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/windows-365/enterprise/nested-virtualization">ref 3</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://azure.microsoft.com/en-us/pricing/details/virtual-desktop/">Microsoft Azure Virtual Desktop E16as v5</a></td>
+<td>Seoul / Korea target</td>
+<td>72</td>
+<td>26/15/14/8/9</td>
+<td>867.72</td>
+<td>373.37</td>
+<td>USD 135.17/mo + 1.088/h · 14 Dec P30 + base meter, user entitlement extra</td>
+<td>EPYC 7763v or 9004 series</td>
+<td>16v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TiB P30 SSD</td>
+<td>? / ?</td>
+<td>Egress extra</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Windows 11, eligible licence needed</td>
+<td>Overseas billing and tenant subject to verification</td>
+<td>P</td>
+<td>8h cost assumes scheduled deallocation. CPU tight. Check Trusted Launch and local virtualization</td>
+<td><a target="_blank" rel="noopener" href="https://azure.microsoft.com/en-us/pricing/details/virtual-desktop/">ref 1</a> · <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-desktop/licensing">ref 2</a> · <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/easv5-series">ref 3</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://docs.oracle.com/en-us/iaas/Content/Compute/References/computeshapes.htm">Oracle OCI E5 Flex 16</a></td>
+<td>Seoul / Korea target</td>
+<td>71</td>
+<td>24/19/14/5/9</td>
+<td>1544.52</td>
+<td>541.29</td>
+<td>USD 42.50/mo + 2.208/h · 14 Dec 16 OCPU × $0.122 + 128 × $0.002 hourly + disk</td>
+<td>AMD EPYC E5</td>
+<td>16 OCPU, 32v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TB balanced block</td>
+<td>16G virtual, WAN ? / ?</td>
+<td>10 TB outbound free per earlier review</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Windows included at $0.092 per OCPU-hour</td>
+<td>International card and mobile, acceptance open</td>
+<td>W</td>
+<td>8h assumes stopped compute and persistent disk. Quote extras and test app packaging</td>
+<td><a target="_blank" rel="noopener" href="https://docs.oracle.com/en-us/iaas/Content/Compute/References/computeshapes.htm">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.oracle.com/cloud/compute/pricing/">ref 2</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/ec2/instance-types/m7i/">AWS EC2 m7i.8xlarge</a></td>
+<td>Seoul / Korea target</td>
+<td>70</td>
+<td>25/19/14/2/10</td>
+<td>2439.47</td>
+<td>869.92</td>
+<td>USD 91.20/mo + 3.4544/h · 14 Dec Windows on demand + 1,000 GB gp3</td>
+<td>4th-gen Xeon Scalable</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TB gp3 SSD</td>
+<td>12.5G instance, WAN ? / ?</td>
+<td>Metered egress</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Server included</td>
+<td>Overseas account and quota open</td>
+<td>W</td>
+<td>Enough CPU, expensive continuously. Deallocation stops unattended work</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/ec2/instance-types/m7i/">ref 1</a> · <a target="_blank" rel="noopener" href="https://aws.amazon.com/workspaces/desktop-as-a-service/pricing/">ref 2</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv5-series">Microsoft Azure D32s v5</a></td>
+<td>Seoul / Korea target</td>
+<td>70</td>
+<td>25/19/14/2/10</td>
+<td>2416.18</td>
+<td>889.52</td>
+<td>USD 135.17/mo + 3.36/h · 14 Dec Windows consumption + P30</td>
+<td>Xeon family varies</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TiB P30 SSD</td>
+<td>? / ?</td>
+<td>Egress extra</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Windows meter included</td>
+<td>International account, payment open</td>
+<td>W</td>
+<td>Avoid commitment before validating remote desktop and nested support</td>
+<td><a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv5-series">ref 1</a> · <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices">ref 2</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/region-prices">Vagon Ocean Seoul</a></td>
+<td>Seoul / Korea target</td>
+<td>69</td>
+<td>25/17/14/0/13</td>
+<td>3210.92</td>
+<td>1125.40</td>
+<td>USD 88.52/mo + 4.59/h · Same disk plan model, separate region availability untested</td>
+<td>Intel up to 4 GHz, SKU open</td>
+<td>24 advertised</td>
+<td>192</td>
+<td>CPU tier</td>
+<td>425 GB model</td>
+<td>? / ?</td>
+<td>Allowance open</td>
+<td>2–42 S city only</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Managed Windows</td>
+<td>Existing payment path, new region open</td>
+<td>W</td>
+<td>Regional benchmark only. Switching region does not establish nested support</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/region-prices">ref 1</a> · <a target="_blank" rel="noopener" href="https://vagon.io/pricing">ref 2</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://servers99.com/dedicated-server/asia/south-korea/seoul/" title="not checked - this site refuses automated checks from the VM">Servers99 EPYC offer 41317-DC-215</a></td>
+<td>Seoul / Korea target</td>
+<td>69</td>
+<td>25/20/14/10/0</td>
+<td>559.24</td>
+<td>559.24</td>
+<td>USD 599/mo · 14 Dec $554 + $45, possible $80 setup</td>
+<td>EPYC 9224</td>
+<td>24 physical, 48t</td>
+<td>128</td>
+<td>None quoted</td>
+<td>2×1.92 TB NVMe</td>
+<td>1,000 port, duplex open</td>
+<td>15 TB earlier snapshot</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>2025 Standard modeled</td>
+<td>ID review, cart terms unconfirmed</td>
+<td>W</td>
+<td>Historical comparison only. Exact offer absent from today’s page. No stock credit</td>
+<td><a target="_blank" rel="noopener" href="https://servers99.com/dedicated-server/asia/south-korea/seoul/" title="not checked - this site refuses automated checks from the VM">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.servers99.com/dedicated-server-operating-systems-pricing/" title="not checked - this site refuses automated checks from the VM">ref 2</a></td>
+</tr>
+<tr>
+<td>16</td>
+<td><a target="_blank" rel="noopener" href="https://www.hostway.co.kr/server_parking/">Hostway 2U colocation + MS-S1 MAX</a></td>
+<td>Bundang, Korea</td>
+<td>68</td>
+<td>25/19/13/10/1</td>
+<td>218.96</td>
+<td>218.96</td>
+<td>PC amortization + ₩160k/mo shared 2U, power and mounting open</td>
+<td>Ryzen AI Max+ 395</td>
+<td>16 physical, 32t</td>
+<td>128 shared</td>
+<td>Radeon 8060S</td>
+<td>2 TB SSD</td>
+<td>10 shared, 50 burst, directions open</td>
+<td>3,100 GB monthly</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Pro budgeted, confirm hosting rights</td>
+<td>Local contract, no confirmed foreign route</td>
+<td>P</td>
+<td>Hostway rack fit, remote hands, uplink and remote access approval open. No assumed desktop acceptance</td>
+<td><a target="_blank" rel="noopener" href="https://www.hostway.co.kr/server_parking/">ref 1</a> · <a target="_blank" rel="noopener" href="https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc?rdt_cid=5222528304934092238" title="not checked - this site refuses automated checks from the VM">ref 2</a> · <a target="_blank" rel="noopener" href="https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html">ref 3</a> · <a target="_blank" rel="noopener" href="https://www.microsoft.com/en-us/d/windows-11-pro/dg7gmgf0d8h4">ref 4</a></td>
+</tr>
+<tr>
+<td>17</td>
+<td><a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">YourIT Linux</a></td>
+<td>Seoul / Korea target</td>
+<td>68</td>
+<td>9/20/14/15/10</td>
+<td>124.98</td>
+<td>124.98</td>
+<td>KRW 180000/mo · 17 Dec hardware-only renewal</td>
+<td>2×Xeon E5-2600 v2–v4</td>
+<td>20 physical</td>
+<td>256</td>
+<td>None quoted</td>
+<td>2 TB redundant SSD</td>
+<td>30 / 30</td>
+<td>Volume open</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>None included</td>
+<td>Foreign card and no KR SMS confirmed</td>
+<td>L</td>
+<td>Strong remote worker host. Separate Windows computer still needed for unchanged UI scripts</td>
+<td><a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">ref 1</a> · <a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/overview?_rsc=1w3nc">ref 2</a></td>
+</tr>
+<tr>
+<td>18</td>
+<td><a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/easv5-series">Microsoft Azure E16as v5</a></td>
+<td>Seoul / Korea target</td>
+<td>67</td>
+<td>23/15/14/5/10</td>
+<td>1369.33</td>
+<td>540.58</td>
+<td>USD 135.17/mo + 1.824/h · 14 Dec Windows consumption + P30</td>
+<td>EPYC 7763v or 9004 series</td>
+<td>16v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TiB P30 SSD</td>
+<td>? / ?</td>
+<td>Egress extra</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Windows meter included</td>
+<td>Overseas signup possible, payment open</td>
+<td>W</td>
+<td>Limited CPU cushion. Compare against AVD if eligible</td>
+<td><a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/easv5-series">ref 1</a> · <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices">ref 2</a></td>
+</tr>
+<tr>
+<td>19</td>
+<td><a target="_blank" rel="noopener" href="https://www.iwinv.kr/server/server">iwinv hpa_32.128-g1</a></td>
+<td>Seoul / Korea target</td>
+<td>67</td>
+<td>23/19/14/11/0</td>
+<td>567.26</td>
+<td>567.26</td>
+<td>KRW 816960/mo · 14 Dec ₩645,800 + 2 × ₩30,580 OS + ₩110,000 SSD</td>
+<td>Model open</td>
+<td>32v</td>
+<td>128</td>
+<td>None quoted</td>
+<td>200 GB NVMe + 1 TB SSD</td>
+<td>? / ?</td>
+<td>Confirm overage</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Server 2025 modeled</td>
+<td>KR phone identity likely, no verified route</td>
+<td>W</td>
+<td>Hold despite attractive geography. Confirm billing eligibility first</td>
+<td><a target="_blank" rel="noopener" href="https://www.iwinv.kr/server/server">ref 1</a></td>
+</tr>
+<tr>
+<td>20</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/ec2/instance-types/r7i/">AWS EC2 r7i.4xlarge</a></td>
+<td>Seoul / Korea target</td>
+<td>66</td>
+<td>23/15/14/4/10</td>
+<td>1456.95</td>
+<td>542.42</td>
+<td>USD 91.20/mo + 2.0128/h · 14 Dec Windows consumption + 1 TB gp3</td>
+<td>4th-gen Xeon Scalable</td>
+<td>16v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TB gp3 SSD</td>
+<td>Up to 12.5G instance, WAN ? / ?</td>
+<td>Metered egress</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Server included</td>
+<td>International account and quota open</td>
+<td>W</td>
+<td>CPU nearly saturated at the earlier sample. Test concurrency</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/ec2/instance-types/r7i/">ref 1</a></td>
+</tr>
+<tr>
+<td>21</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/region-prices">Vagon Ocean current Mumbai</a></td>
+<td>Mumbai</td>
+<td>65</td>
+<td>28/17/5/0/15</td>
+<td>3210.92</td>
+<td>1125.40</td>
+<td>USD 88.52/mo + 4.59/h · 425 GB seat model + posted regional usage, before credits</td>
+<td>Xeon Scalable z1d, up to 4 GHz</td>
+<td>24v</td>
+<td>192 offered, ~190 visible</td>
+<td>CPU tier</td>
+<td>425 GB persistent + 838 GB temporary</td>
+<td>Observed 2,683 / 7,121 to one Seoul endpoint</td>
+<td>Allowance open</td>
+<td>130–192 S endpoint</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Server 2025 observed</td>
+<td>Existing account</td>
+<td>W</td>
+<td>Retain until a verified replacement passes. Current local Cowork failed. Private test results are route samples</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/region-prices">ref 1</a> · <a target="_blank" rel="noopener" href="https://aws.amazon.com/ec2/instance-types/z1d//">ref 2</a> · <a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/12622703-deploy-claude-desktop-for-windows">ref 3</a></td>
+</tr>
+<tr>
+<td>22</td>
+<td><a target="_blank" rel="noopener" href="https://contabo.com/en/vps/dedicated/">Contabo VDS XXL Linux</a></td>
+<td>Tokyo</td>
+<td>61</td>
+<td>8/15/14/14/10</td>
+<td>297.00</td>
+<td>297.00</td>
+<td>14 Dec €189 + €108 location</td>
+<td>Model open</td>
+<td>24v advertised</td>
+<td>96</td>
+<td>None quoted</td>
+<td>720 GB NVMe</td>
+<td>1,000 port, duplex open</td>
+<td>Fair use</td>
+<td>33 K</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>57.9 to Tokyo</td>
+<td>None</td>
+<td>International checkout open</td>
+<td>L</td>
+<td>Near mainland users in country sample. Separate Windows host needed</td>
+<td><a target="_blank" rel="noopener" href="https://contabo.com/en/vps/dedicated/">ref 1</a> · <a target="_blank" rel="noopener" href="https://vpscast.com/latency/from/china">ref 2</a></td>
+</tr>
+<tr>
+<td>23</td>
+<td><a target="_blank" rel="noopener" href="https://www.ncloud.com/product/compute/server">NAVER Cloud High Memory g3</a></td>
+<td>Seoul / Korea target</td>
+<td>60</td>
+<td>22/15/14/9/0</td>
+<td>760.00</td>
+<td>312.31</td>
+<td>14 Dec monthly ₩974,240 or ₩1,354/h plus 1,030 GB × ₩0.16/h</td>
+<td>Model open</td>
+<td>16v</td>
+<td>128</td>
+<td>None quoted</td>
+<td>100 GB + 930 GB CB2 SSD</td>
+<td>? / ?</td>
+<td>Confirm egress</td>
+<td>2–42 S city</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Server 2025 modeled</td>
+<td>KR phone identity unresolved</td>
+<td>W</td>
+<td>Domestic registration and CPU headroom both need validation</td>
+<td><a target="_blank" rel="noopener" href="https://www.ncloud.com/product/compute/server">ref 1</a></td>
+</tr>
+<tr>
+<td>24</td>
+<td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/ecs/user-guide/general-purpose-instance-families">Alibaba Cloud ECS g9i.8xlarge HK</a></td>
+<td>Hong Kong</td>
+<td>57</td>
+<td>22/18/10/0/7</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>Need Windows, disk, EIP and region quote</td>
+<td>Xeon 6 P-cores</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TB SSD requested</td>
+<td>20–32G instance, WAN ? / ?</td>
+<td>EIP tariff open</td>
+<td>57 K</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>92 to HK</td>
+<td>Quote image fee</td>
+<td>International Visa / Mastercard options, account checks open</td>
+<td>Q</td>
+<td>Target only. Verify SKU in HK, payment, nested support and routes to staff</td>
+<td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/ecs/user-guide/general-purpose-instance-families">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/ecs/user-guide/regions-and-zones">ref 2</a> · <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/user-center/instruction-of-payment-management/">ref 3</a> · <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/ecs/billing-overview">ref 4</a></td>
+</tr>
+<tr>
+<td>25</td>
+<td><a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/213/11518">Tencent Cloud CVM S8.8XLARGE128 HK</a></td>
+<td>Hong Kong</td>
+<td>57</td>
+<td>22/18/10/0/7</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>Need compute, image, public traffic and 1 TB price</td>
+<td>Xeon Emerald Rapids</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TB SSD requested</td>
+<td>17–25G private, WAN ? / ?</td>
+<td>Public tariff open</td>
+<td>57 K</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>92 to HK</td>
+<td>Quote image fee</td>
+<td>International card route, account checks open</td>
+<td>Q</td>
+<td>Region is listed. Exact shape availability and public bandwidth need confirmation</td>
+<td><a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/213/11518">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/213/6091">ref 2</a> · <a target="_blank" rel="noopener" href="https://www-sg.tencentcloud.com/document/product/213/506">ref 3</a></td>
+</tr>
+<tr>
+<td>26</td>
+<td><a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/running-mode.html">AWS WorkSpaces AutoStop GP.8xlarge</a></td>
+<td>Seoul / Korea target</td>
+<td>57</td>
+<td>14/19/14/0/10</td>
+<td>3491.26</td>
+<td>1233.08</td>
+<td>$26 + storage + $4.97/h, 16 Dec</td>
+<td>Virtual, model open</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>512 + 512 GB SSD model</td>
+<td>? / ?</td>
+<td>Internet extra</td>
+<td>3–50 S endpoint</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>125 to Seoul</td>
+<td>Licence included</td>
+<td>International account, quota open</td>
+<td>T</td>
+<td>Short trial only. No hibernation. At 135 billed hours AlwaysOn is cheaper. Idle timeout adds cost</td>
+<td><a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/running-mode.html">ref 1</a> · <a target="_blank" rel="noopener" href="https://aws.amazon.com/workspaces/desktop-as-a-service/pricing/">ref 2</a> · <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/workspaces-limits.html">ref 3</a></td>
+</tr>
+<tr>
+<td>27</td>
+<td><a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax102/">Hetzner AX102 Linux</a></td>
+<td>Falkenstein</td>
+<td>56</td>
+<td>8/20/3/14/11</td>
+<td>259.00</td>
+<td>259.00</td>
+<td>14 Dec plus IP and setup if needed</td>
+<td>Ryzen 9 7950X3D</td>
+<td>16 physical, 32t</td>
+<td>128</td>
+<td>None needed</td>
+<td>2×1.92 TB NVMe</td>
+<td>1,000 port, duplex open</td>
+<td>Unlimited standard port</td>
+<td>222–333 S host</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>156 to Frankfurt only</td>
+<td>None</td>
+<td>International account review</td>
+<td>L</td>
+<td>Strong CPU worker with slow interactive route</td>
+<td><a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax102/">ref 1</a></td>
+</tr>
+<tr>
+<td>28</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Galaxy Mumbai</a></td>
+<td>Mumbai</td>
+<td>56</td>
+<td>22/19/5/0/10</td>
+<td>6209.71</td>
+<td>2125.00</td>
+<td>USD 88.52/mo + 8.99/h · Posted rate plus same seat model</td>
+<td>Model open</td>
+<td>48 advertised</td>
+<td>192</td>
+<td>4×T4 16 GB</td>
+<td>425 GB model</td>
+<td>? / ?</td>
+<td>Allowance open</td>
+<td>130–192 S endpoint</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Managed Windows</td>
+<td>Existing billing path</td>
+<td>W</td>
+<td>Only relevant if a measured multi-GPU job justifies the extra spend</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">ref 2</a></td>
+</tr>
+<tr>
+<td>29</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Lava Mumbai</a></td>
+<td>Mumbai</td>
+<td>54</td>
+<td>20/19/5/0/10</td>
+<td>9542.45</td>
+<td>3235.91</td>
+<td>USD 88.52/mo + 13.88/h · Mumbai rate plus same seat model</td>
+<td>Model open</td>
+<td>48 advertised</td>
+<td>192</td>
+<td>4×24 GB</td>
+<td>425 GB model</td>
+<td>? / ?</td>
+<td>Allowance open</td>
+<td>130–192 S endpoint</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Managed Windows</td>
+<td>Existing billing path</td>
+<td>W</td>
+<td>Far above need for hosted AI browser sessions</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">ref 2</a></td>
+</tr>
+<tr>
+<td>30</td>
+<td><a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/productdesc-ecs/en-us_topic_0086381982.html">Huawei Cloud aC9.8xlarge.4 HK</a></td>
+<td>Hong Kong</td>
+<td>54</td>
+<td>21/18/10/0/5</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>Quote instance, disk, Windows and public IP</td>
+<td>aC9 2.7–4.1 GHz, SKU open</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TB SSD requested</td>
+<td>40G max, 20G assured internal, WAN ? / ?</td>
+<td>Public tariff open</td>
+<td>57 K</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>92 to HK</td>
+<td>Request total</td>
+<td>Passport identity path, card route open</td>
+<td>Q</td>
+<td>HK target. Verify regional availability of the exact shape</td>
+<td><a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/productdesc-ecs/en-us_topic_0086381982.html">ref 1</a> · <a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/usermanual-account/en-us_topic_0119621533.html">ref 2</a></td>
+</tr>
+<tr>
+<td>31</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Sea Mumbai</a></td>
+<td>Mumbai</td>
+<td>52</td>
+<td>19/6/5/8/14</td>
+<td>1098.14</td>
+<td>421.14</td>
+<td>USD 88.52/mo + 1.49/h · Posted rate plus same seat model</td>
+<td>Intel up to 4 GHz</td>
+<td>8 advertised</td>
+<td>64</td>
+<td>None</td>
+<td>425 GB model</td>
+<td>? / ?</td>
+<td>Allowance open</td>
+<td>130–192 S endpoint</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Managed Windows</td>
+<td>Existing billing path</td>
+<td>T</td>
+<td>Capacity below observed peak. Test a reduced task set only</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">ref 2</a></td>
+</tr>
+<tr>
+<td>32</td>
+<td><a target="_blank" rel="noopener" href="https://indonesia.tencentcloud.com/document/product/1103/47794">Tencent Lighthouse Windows HK</a></td>
+<td>Hong Kong</td>
+<td>52</td>
+<td>16/7/10/13/6</td>
+<td>336.10</td>
+<td>336.10</td>
+<td>USD 360/mo · Published Windows bundle</td>
+<td>Model open</td>
+<td>16 advertised</td>
+<td>64</td>
+<td>None quoted</td>
+<td>540 GB SSD</td>
+<td>60 peak, duplex open</td>
+<td>10,240 GB</td>
+<td>57 K</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>92 to HK</td>
+<td>Windows Server bundle</td>
+<td>Card path on international site, verify account</td>
+<td>T</td>
+<td>Below peak RAM and disk target. A small regional worker only</td>
+<td><a target="_blank" rel="noopener" href="https://indonesia.tencentcloud.com/document/product/1103/47794">ref 1</a> · <a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/50103">ref 2</a> · <a target="_blank" rel="noopener" href="https://www-sg.tencentcloud.com/document/product/213/506">ref 3</a></td>
+</tr>
+<tr>
+<td>33</td>
+<td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/ecs/user-guide/general-purpose-instance-families">Alibaba Cloud ECS g9i.8xlarge mainland</a></td>
+<td>Mainland, Beijing and Shanghai targets</td>
+<td>50</td>
+<td>19/18/7/0/6</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>China region quote needed</td>
+<td>Xeon 6 P-cores</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TB SSD requested</td>
+<td>20–32G instance, WAN ? / ?</td>
+<td>EIP tariff open</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Quote image fee</td>
+<td>Foreign card options plus mainland identity verification</td>
+<td>Q</td>
+<td>Compare both regions for staff. Confirm compliant access to each required service first</td>
+<td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/ecs/user-guide/general-purpose-instance-families">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/ecs/user-guide/regions-and-zones">ref 2</a> · <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/account/verify-your-identity-individual-account">ref 3</a> · <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/user-center/instruction-of-payment-management/">ref 4</a></td>
+</tr>
+<tr>
+<td>34</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/213/101709">Tencent Cloud CVM SA5.8XLARGE128 mainland</a></td>
+<td>Mainland, Beijing and Shanghai targets</td>
+<td>49</td>
+<td>19/18/7/0/5</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>China region quote needed</td>
+<td>EPYC Bergamo</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TB SSD requested</td>
+<td>10–25G private, WAN ? / ?</td>
+<td>Public tariff open</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Quote image fee</td>
+<td>International card path, mainland eligibility open</td>
+<td>Q</td>
+<td>Check exact shape in each city and international service availability</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/213/101709">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/213/11518">ref 2</a> · <a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/213/6091">ref 3</a> · <a target="_blank" rel="noopener" href="https://www-sg.tencentcloud.com/document/product/213/506">ref 4</a></td>
+</tr>
+<tr>
+<td>35</td>
+<td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">E2E Networks E1WC-32.128GB</a></td>
+<td>India, city unconfirmed</td>
+<td>49</td>
+<td>20/16/4/5/4</td>
+<td>1124.95</td>
+<td>1124.95</td>
+<td>INR 111216.60/mo · Monthly domestic display, international USD display conflicts</td>
+<td>Model open</td>
+<td>32v</td>
+<td>128</td>
+<td>None quoted</td>
+<td>Size and type open</td>
+<td>? / ?</td>
+<td>Quota open</td>
+<td>130 K via Mumbai</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Windows plan, verify licence</td>
+<td>International phone list and billing review, card route unproven</td>
+<td>Q</td>
+<td>₹556.08 hourly exceeds posted monthly total even at 8h/day. Confirm currency and disk before ranking higher</td>
+<td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.e2enetworks.com/docs/myaccount/GettingStarted/International_customer_Signup/">ref 2</a></td>
+</tr>
+<tr>
+<td>36</td>
+<td><a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/productdesc-ecs/en-us_topic_0086381982.html">Huawei Cloud aC9.8xlarge.4 mainland</a></td>
+<td>Mainland, Beijing and Shanghai targets</td>
+<td>48</td>
+<td>19/18/7/0/4</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>Regional total and eligibility open</td>
+<td>aC9, 2.7–4.1 GHz</td>
+<td>32v</td>
+<td>128</td>
+<td>None</td>
+<td>1 TB SSD requested</td>
+<td>40G max, 20G assured internal, WAN ? / ?</td>
+<td>Public tariff open</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Request total</td>
+<td>Passport accepted for individual verification, pay route open</td>
+<td>Q</td>
+<td>Confirm target region, international service fit and named machine</td>
+<td><a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/productdesc-ecs/en-us_topic_0086381982.html">ref 1</a> · <a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/usermanual-account/en-us_topic_0119621533.html">ref 2</a></td>
+</tr>
+<tr>
+<td>37</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Star Mumbai</a></td>
+<td>Mumbai</td>
+<td>46</td>
+<td>19/8/5/1/13</td>
+<td>2120.46</td>
+<td>761.91</td>
+<td>USD 88.52/mo + 2.99/h · Posted rate plus same seat model</td>
+<td>Model open</td>
+<td>16 advertised</td>
+<td>64</td>
+<td>T4 16 GB</td>
+<td>425 GB model</td>
+<td>? / ?</td>
+<td>Allowance open</td>
+<td>130–192 S endpoint</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Managed Windows</td>
+<td>Existing billing path</td>
+<td>T</td>
+<td>GPU does not resolve system memory shortage</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">ref 2</a></td>
+</tr>
+<tr>
+<td>38</td>
+<td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">E2E Networks C3.128GB</a></td>
+<td>India, city unconfirmed</td>
+<td>46</td>
+<td>8/17/4/11/6</td>
+<td>547.61</td>
+<td>182.63</td>
+<td>₹54,139 monthly or ₹74.20/h. Stopped-state savings open</td>
+<td>≥2.8 GHz, model open</td>
+<td>32v</td>
+<td>128</td>
+<td>None quoted</td>
+<td>800 GB NVMe</td>
+<td>? / ?</td>
+<td>Quota open</td>
+<td>130 K via Mumbai</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Windows not assumed</td>
+<td>International mobile OTP for supported countries</td>
+<td>L</td>
+<td>Base compute below disk target. Confirm Indian tariff eligibility and storage persistence</td>
+<td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.e2enetworks.com/docs/myaccount/GettingStarted/International_customer_Signup/">ref 2</a></td>
+</tr>
+<tr>
+<td>39</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Blaze Mumbai</a></td>
+<td>Mumbai</td>
+<td>45</td>
+<td>19/8/5/0/13</td>
+<td>2897.41</td>
+<td>1020.90</td>
+<td>USD 88.52/mo + 4.13/h · Mumbai rate plus same seat model</td>
+<td>Model open</td>
+<td>16 advertised</td>
+<td>64</td>
+<td>24 GB</td>
+<td>425 GB model</td>
+<td>? / ?</td>
+<td>Allowance open</td>
+<td>130–192 S endpoint</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Managed Windows</td>
+<td>Existing billing path</td>
+<td>T</td>
+<td>Memory remains below observed peak despite GPU</td>
+<td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">ref 2</a></td>
+</tr>
+<tr>
+<td>40</td>
+<td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">UCloud AMD 快杰 16/64 HK</a></td>
+<td>Hong Kong</td>
+<td>45</td>
+<td>12/6/10/13/4</td>
+<td>265.11</td>
+<td>265.11</td>
+<td>CNY 1904/mo · Public CPU/RAM example, extras open</td>
+<td>EPYC 2nd gen</td>
+<td>16 advertised</td>
+<td>64</td>
+<td>None quoted</td>
+<td>Extra, quote</td>
+<td>? / ?</td>
+<td>Traffic extra or unknown</td>
+<td>57 K</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>92 to HK</td>
+<td>Unknown</td>
+<td>Overseas route open</td>
+<td>T</td>
+<td>Advertised example, current stock unverified. Too small for the full desktop</td>
+<td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">ref 1</a></td>
+</tr>
+<tr>
+<td>41</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/119345">Tencent Lighthouse domestic mainland</a></td>
+<td>Mainland, Beijing and Shanghai targets</td>
+<td>44</td>
+<td>13/6/7/14/4</td>
+<td>192.15</td>
+<td>192.15</td>
+<td>CNY 1380/mo · Domestic posted bundle schedule since 11 Jun 2025</td>
+<td>Model open</td>
+<td>16 advertised</td>
+<td>64</td>
+<td>None quoted</td>
+<td>450 GB SSD</td>
+<td>35 peak, duplex open</td>
+<td>8,000 GB</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Windows price applicability open</td>
+<td>Domestic account checks, verify eligibility beyond phone number</td>
+<td>T</td>
+<td>Insufficient peak capacity, confirm current price and distribution terms</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/119345">ref 1</a> · <a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/50103">ref 2</a></td>
+</tr>
+<tr>
+<td>42</td>
+<td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/en/product/swas/pricing?_p_lc=1">Alibaba Simple Application Server Windows HK</a></td>
+<td>Hong Kong</td>
+<td>43</td>
+<td>9/3/10/15/6</td>
+<td>102.70</td>
+<td>102.70</td>
+<td>USD 110/mo · Published bundle. Verify exact regional image and offer</td>
+<td>Model open</td>
+<td>4 advertised</td>
+<td>16</td>
+<td>None</td>
+<td>320 GB SSD</td>
+<td>30 peak, duplex open</td>
+<td>6 TB</td>
+<td>57 K</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>92 to HK</td>
+<td>Windows image price</td>
+<td>International card route, checkout untested</td>
+<td>T</td>
+<td>Regional worker only. HK overage listed at $0.153/GB</td>
+<td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/en/product/swas/pricing?_p_lc=1">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/user-center/instruction-of-payment-management/">ref 2</a></td>
+</tr>
+<tr>
+<td>43</td>
+<td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">UCloud AMD 快杰 16/64 mainland</a></td>
+<td>Mainland, Beijing and Shanghai targets</td>
+<td>42</td>
+<td>12/6/7/14/3</td>
+<td>211.65</td>
+<td>211.65</td>
+<td>CNY 1520/mo · Beijing and Shanghai CPU/RAM example, extras open</td>
+<td>EPYC 2nd gen</td>
+<td>16 advertised</td>
+<td>64</td>
+<td>None quoted</td>
+<td>Extra, quote</td>
+<td>? / ?</td>
+<td>Traffic extra or unknown</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Unknown</td>
+<td>Domestic route open</td>
+<td>T</td>
+<td>Price example only. Too small for peak RAM before Windows cost</td>
+<td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">ref 1</a></td>
+</tr>
+<tr>
+<td>44</td>
+<td><a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax42/">Hetzner AX42 Linux</a></td>
+<td>Falkenstein</td>
+<td>42</td>
+<td>7/7/3/15/10</td>
+<td>99.00</td>
+<td>99.00</td>
+<td>14 Dec baseline plus €49 setup</td>
+<td>Ryzen 7 PRO 8700GE</td>
+<td>8 physical</td>
+<td>64</td>
+<td>None needed</td>
+<td>2×512 GB NVMe</td>
+<td>1,000 port, duplex open</td>
+<td>Unlimited standard port</td>
+<td>222–333 S host</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>156 to Frankfurt only</td>
+<td>None</td>
+<td>Overseas account review</td>
+<td>L</td>
+<td>Low-cost secondary host only, insufficient RAM and Windows support</td>
+<td><a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax42/">ref 1</a></td>
+</tr>
+<tr>
+<td>45</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.baidu.com/product/bcc.html">Baidu AI Cloud BCC ga2 mainland</a></td>
+<td>Mainland, Beijing and Shanghai targets</td>
+<td>41</td>
+<td>17/14/7/0/3</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>From ¥183.2/mo for family only, target unpriced</td>
+<td>AMD family, exact CPU open</td>
+<td>32v target</td>
+<td>128 target</td>
+<td>None sought</td>
+<td>1 TB SSD requested</td>
+<td>? / ?</td>
+<td>Egress tariff open</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Quote needed</td>
+<td>Overseas and real-name route open</td>
+<td>Q</td>
+<td>1:4 family. Verify target and region. No HK configuration established</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.baidu.com/product/bcc.html">ref 1</a></td>
+</tr>
+<tr>
+<td>46</td>
+<td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">UCloud UHost 快杰 AMD mainland</a></td>
+<td>Mainland, Beijing and Shanghai targets</td>
+<td>41</td>
+<td>17/14/7/0/3</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>Request 32/128 plus OS, disk and egress</td>
+<td>EPYC 2nd gen page example</td>
+<td>32v target</td>
+<td>128 target</td>
+<td>None sought</td>
+<td>1 TB requested</td>
+<td>? / ?</td>
+<td>Traffic tariff open</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Quote needed</td>
+<td>Foreign card and verification open</td>
+<td>Q</td>
+<td>Published example stops at 16/64. Do not double its price for 32/128</td>
+<td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.ucloud.cn/site/product/uhost.html">ref 2</a></td>
+</tr>
+<tr>
+<td>47</td>
+<td><a target="_blank" rel="noopener" href="https://www.volcengine.com/product/ecs">Volcano Engine ECS g4al mainland</a></td>
+<td>Mainland, Beijing and Shanghai targets</td>
+<td>41</td>
+<td>17/14/7/0/3</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>Regional 32/128 total missing</td>
+<td>EPYC Turin up to 4.1 GHz</td>
+<td>32v target</td>
+<td>128 target</td>
+<td>None sought</td>
+<td>1 TB requested</td>
+<td>? / ?</td>
+<td>Traffic tariff open</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Quote needed</td>
+<td>Overseas route and verification open</td>
+<td>Q</td>
+<td>1:4 family. Confirm exact SKU locally. No HK offer established</td>
+<td><a target="_blank" rel="noopener" href="https://www.volcengine.com/product/ecs">ref 1</a></td>
+</tr>
+<tr>
+<td>48</td>
+<td><a target="_blank" rel="noopener" href="https://yotta.com/shakticloud/Pricing.html">Yotta Shakti Advance A40</a></td>
+<td>India, city unconfirmed</td>
+<td>39</td>
+<td>7/19/4/5/4</td>
+<td>1438.05</td>
+<td>479.35</td>
+<td>USD 2.11/h · On demand. One-month 0% advance $1.94/GPU-hour separate</td>
+<td>CPU model open</td>
+<td>32v</td>
+<td>128</td>
+<td>A40 48 GB</td>
+<td>1 TB type open</td>
+<td>50 per node, directions open</td>
+<td>Unlimited in/out per plan</td>
+<td>130 K via Mumbai</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>No desktop licence established</td>
+<td>Overseas billing and OTP open</td>
+<td>G</td>
+<td>Suitable for separate accelerated jobs. Skip GPU fees for the browser workload</td>
+<td><a target="_blank" rel="noopener" href="https://yotta.com/shakticloud/Pricing.html">ref 1</a></td>
+</tr>
+<tr>
+<td>49</td>
+<td><a target="_blank" rel="noopener" href="https://instances.infrawrench.com/runpod/pods/cpu3g-32-128">RunPod CPU cpu3g-32-128</a></td>
+<td>Select by offer</td>
+<td>38</td>
+<td>8/18/0/7/5</td>
+<td>937.73</td>
+<td>356.14</td>
+<td>USD 70/mo + 1.28/h · Compute + 1,000 GB storage model, temporary disk extra</td>
+<td>SKU host variable</td>
+<td>32v</td>
+<td>128</td>
+<td>CPU only</td>
+<td>1 TB network, temporary extra</td>
+<td>? / ?</td>
+<td>Provider terms</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>None</td>
+<td>Account, payment and capacity open</td>
+<td>L</td>
+<td>Useful for isolated browser or command-line work. Recheck location, stock and persistence</td>
+<td><a target="_blank" rel="noopener" href="https://instances.infrawrench.com/runpod/pods/cpu3g-32-128">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.runpod.io/pods/manage-pods">ref 2</a> · <a target="_blank" rel="noopener" href="https://docs.runpod.io/pods/pricing">ref 3</a></td>
+</tr>
+<tr>
+<td>50</td>
+<td><a target="_blank" rel="noopener" href="https://www.tatacommunications.com/cloud">Tata Communications Vayu Cloud</a></td>
+<td>India, city unconfirmed</td>
+<td>29</td>
+<td>12/13/4/0/0</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>India-only branded offering, require proposal</td>
+<td>Model open</td>
+<td>32v target</td>
+<td>128 target</td>
+<td>None sought</td>
+<td>1 TB requested</td>
+<td>? / ?</td>
+<td>Contract</td>
+<td>130 K via Mumbai</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Request Windows pricing</td>
+<td>India eligibility unresolved</td>
+<td>Q</td>
+<td>Former IZO. No foreign purchase path or like-for-like quote confirmed</td>
+<td><a target="_blank" rel="noopener" href="https://www.tatacommunications.com/cloud">ref 1</a></td>
+</tr>
+<tr>
+<td>51</td>
+<td><a target="_blank" rel="noopener" href="https://salad.com/pricing/">SaladCloud 4090 lowest</a></td>
+<td>Select by offer</td>
+<td>27</td>
+<td>3/6/0/14/4</td>
+<td>109.05</td>
+<td>36.35</td>
+<td>USD 0.16/h · Lowest priority, billed running seconds. High $0.44/h</td>
+<td>Host varies</td>
+<td>Bundled</td>
+<td>Confirm</td>
+<td>RTX 4090 24 GB</td>
+<td>Container, externalize state</td>
+<td>Node-dependent</td>
+<td>Check plan</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>None</td>
+<td>Funding terms open</td>
+<td>G</td>
+<td>Low-priority capacity can be interrupted. No interactive desktop assumed</td>
+<td><a target="_blank" rel="noopener" href="https://salad.com/pricing/">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.salad.com/">ref 2</a></td>
+</tr>
+<tr>
+<td>52</td>
+<td><a target="_blank" rel="noopener" href="https://www.runpod.io/pricing">RunPod RTX 4090</a></td>
+<td>Select by offer</td>
+<td>26</td>
+<td>4/6/0/10/6</td>
+<td>606.57</td>
+<td>202.19</td>
+<td>USD 0.89/h · Compute only, storage extra</td>
+<td>SKU variable</td>
+<td>6v</td>
+<td>41</td>
+<td>RTX 4090 24 GB</td>
+<td>Storage extra</td>
+<td>? / ?</td>
+<td>Check transfer</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>None assumed</td>
+<td>Billing and availability open</td>
+<td>G</td>
+<td>Does not fit peak RAM. Do not restart a prior idle job</td>
+<td><a target="_blank" rel="noopener" href="https://www.runpod.io/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.runpod.io/pods/manage-pods">ref 2</a></td>
+</tr>
+<tr>
+<td>53</td>
+<td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/en/product/swas/pricing?_p_lc=1">Alibaba Simple Application Server mainland</a></td>
+<td>Mainland, Beijing and Shanghai targets</td>
+<td>22</td>
+<td>8/3/7/0/4</td>
+<td>Quote</td>
+<td>Quote</td>
+<td>Obtain local bundle tariff, no HK price transfer</td>
+<td>Model open</td>
+<td>4 target</td>
+<td>16 target</td>
+<td>None</td>
+<td>320 GB target</td>
+<td>? / ?</td>
+<td>Local plan open</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>Confirm image</td>
+<td>Mainland ID check plus payment</td>
+<td>T</td>
+<td>Compare small worker only if authorized regional services are reachable</td>
+<td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/en/product/swas/pricing?_p_lc=1">ref 1</a> · <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/account/verify-your-identity-individual-account">ref 2</a></td>
+</tr>
+<tr>
+<td>54</td>
+<td><a target="_blank" rel="noopener" href="https://docs.vast.ai/guides/pricing?ref_id=623346">Vast.ai marketplace</a></td>
+<td>Select by offer</td>
+<td>16</td>
+<td>4/8/0/0/4</td>
+<td>Live bid</td>
+<td>Live bid</td>
+<td>Hourly bid plus disk and bandwidth</td>
+<td>Host varies</td>
+<td>Offer</td>
+<td>Offer</td>
+<td>Offer</td>
+<td>Host or volume</td>
+<td>Offer / offer</td>
+<td>Check both transfer charges</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>No Windows assumption</td>
+<td>Funding path open</td>
+<td>G</td>
+<td>Rent only a bounded non-sensitive batch. Check disk retention and supplier reliability</td>
+<td><a target="_blank" rel="noopener" href="https://docs.vast.ai/guides/pricing?ref_id=623346">ref 1</a></td>
+</tr>
+<tr>
+<td>55</td>
+<td><a target="_blank" rel="noopener" href="https://akash.network/docs/learn/core-concepts/providers-leases/">Akash marketplace</a></td>
+<td>Select by offer</td>
+<td>16</td>
+<td>4/8/0/0/4</td>
+<td>Live bid</td>
+<td>Live bid</td>
+<td>Lease bid, settlement and storage vary</td>
+<td>Provider varies</td>
+<td>Bid</td>
+<td>Bid</td>
+<td>Bid</td>
+<td>Quote persistent volume</td>
+<td>Offer / offer</td>
+<td>Provider terms</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>No Windows assumption</td>
+<td>Funding, wallet and lease terms open</td>
+<td>G</td>
+<td>Compute leases suit container services. Verify operator, persistence and trust</td>
+<td><a target="_blank" rel="noopener" href="https://akash.network/docs/learn/core-concepts/providers-leases/">ref 1</a></td>
+</tr>
+<tr>
+<td>56</td>
+<td><a target="_blank" rel="noopener" href="https://docs.io.net/">io.net</a></td>
+<td>Select by offer</td>
+<td>14</td>
+<td>3/8/0/0/3</td>
+<td>Live bid</td>
+<td>Live bid</td>
+<td>Cluster price depends on supply and duration</td>
+<td>Supplier varies</td>
+<td>Offer</td>
+<td>Offer</td>
+<td>Distributed GPU</td>
+<td>Cluster-specific</td>
+<td>Offer / offer</td>
+<td>Quote</td>
+<td>?</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>?</td>
+<td>No desktop assumed</td>
+<td>Account and payment route open</td>
+<td>G</td>
+<td>Model workloads only. No persistent remote Windows offer established</td>
+<td><a target="_blank" rel="noopener" href="https://docs.io.net/">ref 1</a></td>
+</tr>
+<tr>
+<td>57</td>
+<td><a target="_blank" rel="noopener" href="https://cocoon.org/architecture">Telegram Cocoon</a></td>
+<td>Job location open</td>
+<td>3</td>
+<td>0/0/0/0/3</td>
+<td>Per job</td>
+<td>Per job</td>
+<td>Inference cost by demand, no host-hour tariff</td>
+<td>Provider-managed</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Inference</td>
+<td>No desktop disk</td>
+<td>N/A</td>
+<td>Service terms</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>None</td>
+<td>TON settlement, eligibility open</td>
+<td>I</td>
+<td>Only an inference integration candidate. No VM, signed-in tabs or desktop</td>
+<td><a target="_blank" rel="noopener" href="https://cocoon.org/architecture">ref 1</a></td>
+</tr>
+<tr>
+<td>58</td>
+<td><a target="_blank" rel="noopener" href="https://rendernetwork.com/how-it-works">Render Network</a></td>
+<td>Job location open</td>
+<td>2</td>
+<td>0/0/0/0/2</td>
+<td>Per job</td>
+<td>Per job</td>
+<td>Render-job cost by usage</td>
+<td>Node-dependent</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Rendering</td>
+<td>Job assets only</td>
+<td>N/A</td>
+<td>Service terms</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>None</td>
+<td>Job credits or payment route open</td>
+<td>I</td>
+<td>Use only for render jobs with approved assets. Does not run the office stack</td>
+<td><a target="_blank" rel="noopener" href="https://rendernetwork.com/how-it-works">ref 1</a></td>
+</tr>
+<tr>
+<td>59</td>
+<td><a target="_blank" rel="noopener" href="https://docs.openclaw.ai/platforms/android">Existing Android phone</a></td>
+<td>Client only</td>
+<td>1</td>
+<td>0/0/0/0/1</td>
+<td>Host extra</td>
+<td>Host extra</td>
+<td>€0 incremental device + required host and data</td>
+<td>Phone SoC unknown</td>
+<td>Unknown</td>
+<td>1</td>
+<td>Mobile</td>
+<td>Local size unknown</td>
+<td>Carrier / Wi-Fi</td>
+<td>Data plan</td>
+<td>Host varies</td>
+<td>N/A</td>
+<td>N/A</td>
+<td>Host varies</td>
+<td>Client only</td>
+<td>Existing device</td>
+<td>C</td>
+<td>Remote control only if app/browser works. No 1 GB device test or host savings credited</td>
+<td><a target="_blank" rel="noopener" href="https://docs.openclaw.ai/platforms/android">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.vagon.io/computer/features/using-on-tablet-and-mobile-devices">ref 2</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Should staff in China use a different host?</h3>
+<p>A domestic host could reduce the time between an operator and the desktop. The desktop also has to reach every required AI service. Confirm each provider’s supported region and organization policy before moving the work. <a target="_blank" rel="noopener" href="https://learn.microsoft.com/de-at/azure/china/overview-connectivity-and-interoperability">Cross-border routes can be unpredictable</a>. The <a target="_blank" rel="noopener" href="https://vpscast.com/latency/from/china">aggregate observations</a> favored Tokyo at 57.9 ms and Singapore at 63.5 ms over Hong Kong at 92 ms and Seoul at 125 ms. A single region may be poor for one office. Try Tokyo as a comparison point if the staff operate from mainland China. Neither a mainland phone number nor a <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/account/verify-your-identity-individual-account">passport verification path</a> settles account eligibility or foreign payment.</p>
+<p>Before paying, compare the same authorized public endpoints from the actual Seoul, Shanghai and Beijing connections at peak and quiet times. Log the ISP, region, ten samples each, median, worst delay, disconnects and task completion. Measure actual desktop latency separately. <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/nis/user-guide/cloud-network-mutual-access-performance-observation">Cloud internal charts</a> only measure one segment. A competing complete 128 GB Windows quote has to beat <strong>¥1,356 per month</strong> on comparable pre-tax costs or demonstrate enough saved staff time to justify its premium. No mainland or Hong Kong 128 GB quote was established. The cheap small bundles are size checks only.</p>
+<h3>Buy or rent</h3>
+<p>The original GPU ownership screenshot quotes a one-third cost claim. It gives no comparable utilization, hardware life or energy bill for this workload. The earlier GPU pod was idle in the 14 Dec record. Do not buy a GPU farm for a browser workload.</p>
+<ul>
+<li>The <a target="_blank" rel="noopener" href="https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc?rdt_cid=5222528304934092238" title="not checked - this site refuses automated checks from the VM">128 GB mini-workstation</a> showed $3,959 and a sale-ended notice. Verify the offer, country, warranty, OS and power adapter. Allow another <a target="_blank" rel="noopener" href="https://www.microsoft.com/en-us/d/windows-11-pro/dg7gmgf0d8h4">$199.99 for Pro</a> if missing. The illustrative combined upfront amount is €3,882.91. The <a target="_blank" rel="noopener" href="https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html">processor</a> has 16 physical cores and integrated graphics. Allow for memory shared with graphics.</li>
+<li>Over 36 months with no resale, 80 W at €0.16/kWh and €15/month maintenance, ownership at an existing secure location works out to <strong>€132.20/month</strong> running continuously or €125.97 if powered off outside the 8-hour window. With no additional rent or ISP bill, the cash crossover against €188.87 rental is <strong>23.6 months</strong>. At €60/month extra site cost, the 36-month figure rises to €192.20. Taxes, downtime, repair travel, backup, UPS and incremental connection charges could reverse the ranking.</li>
+<li><a target="_blank" rel="noopener" href="https://www.hostway.co.kr/server_parking/">Hostway</a> lists ₩160,000/month for shared 2U service without an annual contract. Combining that with the 36-month asset cost gives <strong>€218.96/month before extras</strong>, already above the rental. Verify rack compatibility, permitted use, power, remote hands, Windows rights, KVM and the 10 Mbps shared tier. A 1U price is not a valid shortcut for this machine.</li>
+<li>For an occasional accelerated job, price the complete run including disk, retries and egress. A marketplace bid is not a reserved desktop. Do not place signed-in sessions, private notebooks, keys or production data on an unreviewed third-party worker.</li>
+</ul>
+<h3>Pilot and decision</h3>
+<ol>
+<li><strong>Before spending</strong>, obtain the exact CPU pair, usable disk, Desktop Experience image, BIOS virtualization and console recovery, named remote-user rights, monthly cap and final tax, renewal and exit totals. Verify eligibility for the <a target="_blank" rel="noopener" href="https://learn.microsoft.com/windows-server/get-started/install-options-server-core-desktop-experience">desktop</a> and <a target="_blank" rel="noopener" href="https://learn.microsoft.com/windows-server/remote/remote-desktop-services/remotepc/remote-desktop-allow-access">remote access</a>. Preserve the current host and existing backup ownership.</li>
+<li><strong>First hour after authorization</strong>, use dummy files and an approved test profile. Capture ten connection measurements at 1080p. Use the earlier thresholds of median ≤60 ms and maximum ≤120 ms with no dropout or freeze over two seconds. Load the actual mix of browsers, Codex, Claude, UI scripts and recording. Test the 30 Mbps uplink under concurrent work. Verify the same pinned Code conversation and a separate local Cowork file task.</li>
+<li><strong>Check persistence and disconnect</strong>, with a fresh scratch directory only. The prior disk thresholds are 100 MiB/s write, 150 MiB/s read and ≤10 ms p95 random reads. Disconnect for ten minutes during a 15-second background log and a timed visible action in a dummy editor. Require the same session, intact files, no log gap above 30 seconds and an action that finished while away. Keep locks and security settings intact. Repeat overnight and at peak load. Report background-only success separately.</li>
+<li><strong>Only migrate after all six checks and the overnight repeat.</strong> If the first host fails, the <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/bundle-options.html">managed fallback</a> uses a published <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/workspaces-limits.html">quota</a> of one GeneralPurpose.8xlarge per region, subject to the actual account. A 14-billed-hour base-disk smoke test models $26 + 14 × $4.97 = <strong>€89.24</strong>. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/running-mode.html">AutoStop</a> cannot hibernate this size. With a <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/modify-workspaces.html">512 + 512 GB</a> target, 749 additional GB cost $85.386/month. The continuous $696 base becomes <strong>€729.52/month</strong> before extras. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/nested-virtualization.html">Nested virtualization</a> can disable security features. Do not change them for this test. If the required security and unattended capabilities cannot coexist, keep the current setup and separate foreground duties from always-on background work.</li>
+</ol>
+<p><strong>Evidence boundary.</strong> Public technical and pricing pages were opened on 18 Dec 2026. Dated prior measurements, the 14 Dec comparison, 16 Dec regional tariff extract and 17 Dec vendor corrections are retained in the working record. This comparison does not establish checkout, live stock, physical phone performance, city-specific China latency or an operating replacement.</p></body></html>
