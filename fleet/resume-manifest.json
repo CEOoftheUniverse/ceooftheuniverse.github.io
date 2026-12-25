@@ -1,14 +1,14 @@
 {
     "schema":  "fleet-resume/1",
     "host":  "EC2AMAZ-TMCR7KB",
-    "generated":  "2026-12-25T16:21:49.9865251+00:00",
+    "generated":  "2026-12-25T16:25:42.7792435+00:00",
     "trigger":  "watchdog",
     "boot_time":  "2026-12-25T16:11:39.6839730+00:00",
     "components":  [
                        {
                            "name":  "gateway-18789",
                            "critical":  true,
-                           "status":  "down"
+                           "status":  "up"
                        },
                        {
                            "name":  "omnisphere-3005",
