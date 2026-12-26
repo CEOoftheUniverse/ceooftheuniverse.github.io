@@ -3,12 +3,12 @@
 <style>body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:1100px;margin:0 auto;padding:16px;line-height:1.5;color:#1d1d1f;background:#fafaf7}
 h1{font-size:26px}h2,h3{margin-top:26px}.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}table{border-collapse:collapse;font-size:13px;margin:10px 0}
 th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:left}th{background:#eef3ea;position:sticky;top:0}
-.note{background:#fff7e0;border:1px solid #f0d48a;border-radius:8px;padding:10px 12px;font-size:14px}a{color:#1a5fb4}</style></head><body>
+.note{background:#fff7e0;border:1px solid #f0d48a;border-radius:8px;padding:10px 12px;font-size:14px}a{color:#1a5fb4}#china-india{margin-top:34px}#china-india table{min-width:640px}#china-india .two table{min-width:0;width:100%}.lat{max-width:760px}.lr{display:grid;grid-template-columns:86px minmax(0,1fr) 64px;gap:2px 10px;align-items:center;margin:9px 0;font-size:15px}.lr i{display:block;height:18px;border-radius:4px;background:#2f6f4f}.lr b{text-align:right}.lr em{grid-column:2/4;font-style:normal;font-size:13px}.lr .no{color:#a3260b;font-weight:600}.lr .ok{color:#2f6f4f}.small{font-size:13px;color:#555}.flt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.flt button{font:inherit;min-height:44px;padding:8px 14px;border:1px solid #2f6f4f;border-radius:22px;background:#fff;color:#1d1d1f;cursor:pointer}.flt button[aria-pressed=true]{background:#2f6f4f;color:#fff}</style></head><body>
 <p class="note"><b>VM choice v2</b> (18 Dec 2026) - researched by Codex (GPT-6.3 Astra) from Mewie's request: one big table with every PC part and speed, Chinese- and Indian-located providers, rent vs buy and decentralised compute. <b>News:</b> YourIT answered the email you sent - price, renewals, no Korean mobile check and foreign cards confirmed - and its Seoul server is ranked #1. 84 of 87 outside links were opened and load; 3 sites refuse automated checks and are marked "not checked" on hover. The first comparison stays at <a href="./?v=20261217">VM replacement research v1</a>.</p>
-<h1>Which computer should run the automation?</h1>
+<h1>Which computer should run the automation?</h1><p><a href="#china-india"><strong>New, 27 December: Chinese and Indian servers</strong></a></p>
 <p><strong>18 December 2026 · 59 options · One recommendation</strong></p>
 <p><strong>Test <a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">YourIT YS-20C256</a> in Seoul first. Keep the existing <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">Vagon</a> machine until the replacement passes the checks below.</strong> The quoted recurring base with <a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/addservice/software">Windows Server</a> is <strong>₩272,000 before VAT (€188.87)</strong>. At an illustrative 10% VAT it is ₩299,200 (€207.75). The larger disk and RAM are a good match. The biggest risks are older CPU cores, provisioning a working desktop and a 30 Mbps uplink shared by every service on the machine. No replacement was ordered, no paid trial was run and no user data was moved. <strong>0 of 3 finalists have completed a test.</strong></p>
-<h3>What changed</h3>
+<section id="china-india"><h2>Chinese and Indian servers: what each is good for (27 December 2026)</h2><p><strong>Short answer:</strong> a Chinese server makes sense only as a small second computer for Chinese websites. Keep the main machine in Seoul, because Claude and ChatGPT list neither mainland China nor Hong Kong as supported (<a target="_blank" rel="noopener" href="https://www.anthropic.com/legal/supported-regions">Claude&#x27;s list</a>, <a target="_blank" rel="noopener" href="https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories">ChatGPT&#x27;s list</a>).</p><p><strong>Do not buy the small one yet.</strong> 11 of the 15 Chinese sites we tried from the current machine in Mumbai opened or asked only for a sign-in, and moving to Seoul roughly halves the wait. Rent one only if a site you need still fails from Seoul.</p><p><strong>India:</strong> one seller, Strad Solutions, matches the Seoul price with a newer processor, but it has no order page and the machine stays about 129 ms away from Seoul.</p><h3>How fast do Chinese websites answer from each city?</h3><div class=lat><div class=lr><span>Shanghai</span><i style="width:8%"></i><b>54 ms</b><em class="no">Claude and ChatGPT: not available</em></div><div class=lr><span>Hong Kong</span><i style="width:11%"></i><b>70 ms</b><em class="no">Claude and ChatGPT: not available</em></div><div class=lr><span>Beijing</span><i style="width:13%"></i><b>84 ms</b><em class="no">Claude and ChatGPT: not available</em></div><div class=lr><span>Tokyo</span><i style="width:35%"></i><b>229 ms</b><em class="ok">Claude and ChatGPT: available</em></div><div class=lr><span>Singapore</span><i style="width:37%"></i><b>245 ms</b><em class="ok">Claude and ChatGPT: available</em></div><div class=lr><span>Seoul</span><i style="width:48%"></i><b>315 ms</b><em class="ok">Claude and ChatGPT: available</em></div><div class=lr><span>Mumbai</span><i style="width:100%"></i><b>655 ms</b><em class="ok">Claude and ChatGPT: available</em></div></div><p class=small>Median time to load the first page of seven Chinese websites (Baidu, Doubao, Kimi, Taobao, Bilibili, Amap, Zhihu), measured on 26 December 2026 at 23:13 UTC from up to three test computers per city with <a target="_blank" rel="noopener" href="https://globalping.io/">Globalping</a>. One round only. It shows speed, not whether a login works.</p><h3>Which Chinese websites already open without a Chinese server?</h3><p>Tested once from the current machine in Mumbai on 26 December, in an automatic browser and without signing in.</p><div class="tw two"><table><thead><tr><th>Result</th><th>Websites</th></tr></thead><tbody><tr><td>Opened normally</td><td>Baidu, Kimi, Qwen, Taobao, Bilibili, Amap</td></tr><tr><td>Opened, but as another version</td><td>JD (global shop), Xiaohongshu (its international version, rednote)</td></tr><tr><td>Opened a sign-in page</td><td>Zhihu, Weibo, Doubao (it says the region is restricted: sign in first, or use Dola)</td></tr><tr><td>Asked for a human check</td><td>Dianping, Douyin</td></tr><tr><td>Not clear from this test</td><td>1688 (kept reloading), DeepSeek (refused the automatic browser)</td></tr></tbody></table></div><ul><li>A Chinese address is no guarantee either: Alibaba says that <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/wuying-workspace/user-guide/manage-internet-access">Tencent services and online shops may treat its cloud addresses as unusual</a> and restrict them.</li></ul><h3>Which small Chinese server, if you need one?</h3><p>The phone number decides. Quality % is our own estimate for someone with a non-Chinese passport and a Chinese mobile number: can you sign up, does the site see mainland China, is the price firm?</p><div class="tw"><table><thead><tr><th>Option</th><th>Where</th><th>Size</th><th>Price a month</th><th>Quality %</th><th>The catch</th></tr></thead><tbody><tr><td><a target="_blank" rel="noopener" href="https://www.huaweicloud.com/product/flexus-l.html">Huawei Flexus L</a>, China site</td><td>Mainland China</td><td>2 processors, 4 GB, 3 Mbps</td><td>CNY 623, paid once a year (about €87 a year)</td><td>58</td><td>Takes a Chinese mobile number and <a target="_blank" rel="noopener" href="https://support.huaweicloud.com/usermanual-account/zh-cn_topic_0066810647.html">lists foreign passports</a>, but the same page sends people who live outside China to the international site. Ask Huawei first. Windows costs extra, price not found. Payment by Alipay, WeChat or UnionPay.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/1103/47794">Tencent Lighthouse</a>, international site</td><td>Hong Kong</td><td>2 processors, 4 GB, 30 Mbps, Windows</td><td>USD 18 (about €17)</td><td>45</td><td>Needs a phone number <a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/378/80678">from the country where you register</a>. Websites see Hong Kong, not mainland China.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/wuying-workspace/subscription">Alibaba Wuying cloud computer</a>, international site</td><td>Shanghai, Hangzhou and others</td><td>4 processors, 8 GB, Windows</td><td>USD 24.98 for 120 hours (about €23), USD 62.48 without a limit (about €58)</td><td>40</td><td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/account/step-1-register-an-alibaba-cloud-account">Refuses Chinese mobile numbers</a>. Phone, passport and registration country must match. Extra review for mainland use.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://help.aliyun.com/zh/edsp/product-overview/personal-edition-billing">Alibaba Wuying Personal</a>, China site</td><td>Mainland China</td><td>4 processors, 8 GB, Windows</td><td>CNY 29.90 for 40 hours, renewing (about €4)</td><td>38</td><td>Needs an Alipay account already verified with a real name. The page does not say whether a passport is enough.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/en/product/swas/pricing?_p_lc=1">Alibaba Simple Application Server</a>, international site</td><td>Region not named in the price list</td><td>2 processors, 4 GB, Windows</td><td>USD 38 (about €36)</td><td>30</td><td>Refuses Chinese mobile numbers, and the price page has no date.</td></tr></tbody></table></div><ul><li><strong>Closed to a foreign passport:</strong> <a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/378/3629">Tencent&#x27;s China site</a>. China Telecom&#x27;s cloud computer takes <a target="_blank" rel="noopener" href="https://www.ctyun.cn/document/10000036/10013537">only a mainland ID card</a> on its ID-card route.</li><li><strong>No usable price found:</strong> China Mobile, ToDesk, JD and NetEase cloud computers.</li></ul><h3>Who beats Huawei at the size of your main machine?</h3><p>The same order everywhere: 32 processors, 128 GB of memory, a 1 TB disk, a 10 Mbps line and Windows, paid monthly, before tax. JD and Alibaba are cheaper than Huawei, but all three cost more than twice the Seoul offer.</p><p>Paid for a full year, the order changes in Shanghai: Huawei&#x27;s x3e machine alone is about €261 a month and Alibaba&#x27;s about €298.</p><div class="tw"><table><thead><tr><th>Company</th><th>Mainland China</th><th>Hong Kong</th><th>Quality %</th></tr></thead><tbody><tr><td><a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">YourIT, Seoul</a>, for comparison: 20 real cores, 256 GB, 2 TB, 30 Mbps</td><td>₩299,200 with tax (about €210), in Seoul</td><td></td><td>91</td></tr><tr><td><a target="_blank" rel="noopener" href="https://docs.jdcloud.com/cn/virtual-machines/price-overview">JD Cloud</a></td><td>CNY 3,902.78 (about €546), <a target="_blank" rel="noopener" href="https://docs.jdcloud.com/cn/virtual-machines/billing-rules-image">Windows free for now</a></td><td>Not offered</td><td>30</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/pricing-calculator">Alibaba Cloud</a>, u2a</td><td>USD 608.34 (about €569)</td><td>USD 1,801.93 (about €1,685)</td><td>30</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.huaweicloud.com/pricing.html">Huawei Cloud</a>, ac9s and x2e</td><td>CNY 4,536.10 (about €635)</td><td>CNY 13,225.15 (about €1,851)</td><td>30</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.ctyun.cn/document/10026730/10030876">Tianyi Cloud, China Telecom</a></td><td>CNY 3,456 (about €484) without disk, line or Windows</td><td>CNY 7,099.52 (about €994) without disk, line or Windows</td><td>20</td></tr></tbody></table></div><ul><li>These totals are our own sums of list prices read on 26 December. The Quality % is low because Claude and ChatGPT do not list these places. Foreign sign-up at JD and Tianyi is unconfirmed.</li><li><strong>A Hong Kong company with a machine in Tokyo:</strong> <a target="_blank" rel="noopener" href="https://www.dataplugs.com/en/servers/tyo-6230-40-128/">Dataplugs</a>, 128 GB and at least 20 cores from HKD 1,640 (about €196). <a target="_blank" rel="noopener" href="https://www.dataplugs.com/pdf/dedicated_server_pdf_2023_sc.pdf">Its 2023 brochure</a> adds HKD 150 for Windows, so about €214. Claude and ChatGPT list Japan. Confirm the Windows fee first.</li></ul><h3>India: checked again on 27 December</h3><p>India was in the big table from the start: E2E Networks, Yotta, Tata Communications and six Vagon machines in Mumbai. New today:</p><div class="tw"><table><thead><tr><th>Company</th><th>Machine</th><th>Price a month, before tax</th><th>Quality %</th><th>The catch</th></tr></thead><tbody><tr><td><a target="_blank" rel="noopener" href="https://stradsolutions.com/windows-dedicated-server-hosting/">Strad Solutions</a></td><td>Whole server: Ryzen 9950X, 16 cores, 128 GB, 2 × 1.92 TB</td><td>INR 20,649 (about €208)</td><td>62</td><td>The page says Windows licences are included, but you can only contact them. Get the price, tax and foreign sign-up in writing.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.leapswitch.com/dedicated-servers/india">Leapswitch</a></td><td>The same kind of server</td><td>INR 30,712 with Windows (about €309)</td><td>60</td><td>Checks a photo ID and a selfie, and gives <a target="_blank" rel="noopener" href="https://www.leapswitch.com/terms-of-service">no refunds</a>.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://zenocloud.io/windows-vps/">ZenoCloud</a> or <a target="_blank" rel="noopener" href="https://www.cloudpe.com/pricing/">CloudPe</a></td><td>Shared server: 32 processors, 128 GB, 1 TB, Windows</td><td>INR 28,986 plus disk (about €336 to €352 in total)</td><td>54</td><td>Rupee price. ZenoCloud bills foreigners in dollars, so ask for that price.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://acecloud.ai/pricing/windows/usd/mumbai/standard-instance/s3a/">AceCloud</a></td><td>Shared server: 32 processors, 128 GB, 1 TB, Windows</td><td>USD 679 to 749 (about €635 to €700)</td><td>40</td><td>Clearest sign-up for foreigners, but three times the Seoul price.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.milesweb.in/hosting/dedicated-servers/">MilesWeb</a></td><td>Whole server: 16 cores, 128 GB, 1.64 TB</td><td>INR 18,999 after the first term (about €191), Windows extra</td><td>38</td><td>The Windows price is not published.</td></tr></tbody></table></div><ul><li><strong>Correction:</strong> the E2E Networks Windows plan was listed at €1,124.95. That rupee price covers only 200 hours. A full month costs about €3,814, so the plan drops from rank 35 to 41.</li><li><strong>If you stay with Vagon for now:</strong> <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">its price list</a> shows the same hourly rate for Seoul and Mumbai.</li></ul><h3>Before you pay for a Chinese server</h3><ul><li>Google, Facebook, YouTube and X are <a target="_blank" rel="noopener" href="https://www.gov.uk/foreign-travel-advice/china/safety-and-security">blocked in mainland China</a>, so expect them to fail on a server there.</li><li>Chinese law says organisations must <a target="_blank" rel="noopener" href="https://www.cac.gov.cn/2021-06/11/c_1624994566919140.htm">cooperate when police or state security lawfully ask for data</a>. Keep personal files, main logins and passwords off that machine.</li><li>You need no Chinese website licence (ICP) if <a target="_blank" rel="noopener" href="https://help.aliyun.com/zh/icp-filing/basic-icp-service/product-overview/faq-about-icp-filing-applications-in-different-scenarios">no web address points to the server</a>.</li><li>Nothing was ordered, and no sign-up was tested.</li></ul></section><h3>What changed</h3>
 <ul>
 <li>In four replies on 17 December UTC, the supplier confirmed ₩180,000 for the hardware, including renewals while the subscription continues. It quoted ₩92,000 for the full 20-core Windows Server 2025 Standard licence. This supersedes the ₩84,000 estimate. With an eligible existing licence and separate activation, hardware alone is €124.98. Verify the legal use and any <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/%20%20%20%20%20%20windows-server/remote/remote-desktop-services/rds-client-access-license">remote-session licences</a> separately. The base licence does not establish remote user entitlements.</li>
 <li>Email verification and a country-coded phone number are accepted without Korean mobile verification. International Mastercard and UnionPay were explicitly confirmed. The second message corrected the first on automatic card renewal. Neither checkout nor cancellation terms were tested. The renewal statement is from dated correspondence. The public pages cover the machine and licence categories.</li>
@@ -26,7 +26,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <li><strong>Latency is round-trip ms.</strong> K means a 16 Dec <a target="_blank" rel="noopener" href="https://vpscast.com/latency/from/south-korea">South Korean country sample</a>. S marks a 14 Dec Seoul reference from the earlier comparison, including historical host or endpoint probes where specified. Neither is a service guarantee. The <strong>Shanghai and Beijing columns are unmeasured</strong>. The separate CN column uses a <a target="_blank" rel="noopener" href="https://vpscast.com/latency/from/china">16 Dec multi-city reference</a>, typically a median of at most three probes per route, never an individual city result. India uses Mumbai as an illustrative route when the actual city is open. “?” means unknown. A port or private network speed is not measured internet throughput.</li>
 </ul>
 <h3>One ranked table</h3>
-<div class=tw><table>
+<div class=flt id=flt role=group aria-label="Show servers by place"><button data-f="" aria-pressed=true>All</button><button data-f="mainland|hong kong">China and Hong Kong</button><button data-f="india|mumbai">India</button><button data-f="korea|seoul">Korea</button><button data-f="tokyo|singapore">Tokyo and Singapore</button></div><p class=small id=fltn role=status></p><div class=tw><table id=big>
 <thead>
 <tr>
 <th>Rank</th>
@@ -660,9 +660,9 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td>Hong Kong</td>
 <td>57</td>
 <td>22/18/10/0/7</td>
-<td>Quote</td>
-<td>Quote</td>
-<td>Need Windows, disk, EIP and region quote</td>
+<td>1994.71</td>
+<td>Not priced</td>
+<td><strong>Added 27 Dec:</strong> USD 1,973.59 Windows machine + 83.60 disk (1 TB) + 76.15 line (10 Mbps), before tax. Quality unchanged: Claude and ChatGPT do not list Hong Kong</td>
 <td>Xeon 6 P-cores</td>
 <td>32v</td>
 <td>128</td>
@@ -818,7 +818,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td>21/18/10/0/5</td>
 <td>Quote</td>
 <td>Quote</td>
-<td>Quote instance, disk, Windows and public IP</td>
+<td>Quote instance, disk, Windows and public IP. <strong>27 Dec:</strong> this size has no Windows price for Hong Kong in Huawei’s list; the similar x2e with Windows comes to about €1,851</td>
 <td>aC9 2.7–4.1 GHz, SKU open</td>
 <td>32v</td>
 <td>128</td>
@@ -894,9 +894,9 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>50</td>
 <td>19/18/7/0/6</td>
-<td>Quote</td>
-<td>Quote</td>
-<td>China region quote needed</td>
+<td>679.50</td>
+<td>Not priced</td>
+<td><strong>Added 27 Dec:</strong> USD 574.08 Windows machine + 76.50 disk (1 TB) + 76.15 line (10 Mbps), before tax. Quality unchanged: Claude and ChatGPT do not list mainland China</td>
 <td>Xeon 6 P-cores</td>
 <td>32v</td>
 <td>128</td>
@@ -942,39 +942,13 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 </tr>
 <tr>
 <td>35</td>
-<td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">E2E Networks E1WC-32.128GB</a></td>
-<td>India, city unconfirmed</td>
-<td>49</td>
-<td>20/16/4/5/4</td>
-<td>1124.95</td>
-<td>1124.95</td>
-<td>INR 111216.60/mo · Monthly domestic display, international USD display conflicts</td>
-<td>Model open</td>
-<td>32v</td>
-<td>128</td>
-<td>None quoted</td>
-<td>Size and type open</td>
-<td>? / ?</td>
-<td>Quota open</td>
-<td>130 K via Mumbai</td>
-<td>Unmeasured</td>
-<td>Unmeasured</td>
-<td>136 to Mumbai</td>
-<td>Windows plan, verify licence</td>
-<td>International phone list and billing review, card route unproven</td>
-<td>Q</td>
-<td>₹556.08 hourly exceeds posted monthly total even at 8h/day. Confirm currency and disk before ranking higher</td>
-<td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.e2enetworks.com/docs/myaccount/GettingStarted/International_customer_Signup/">ref 2</a></td>
-</tr>
-<tr>
-<td>36</td>
 <td><a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/productdesc-ecs/en-us_topic_0086381982.html">Huawei Cloud aC9.8xlarge.4 mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>48</td>
 <td>19/18/7/0/4</td>
-<td>Quote</td>
-<td>Quote</td>
-<td>Regional total and eligibility open</td>
+<td>691.40</td>
+<td>Not priced</td>
+<td><strong>Added 27 Dec:</strong> Shanghai, CNY 3,723.85 Windows machine + 700 disk (1 TB) + 515 line (10 Mbps), before tax. Quality unchanged: Claude and ChatGPT do not list mainland China</td>
 <td>aC9, 2.7–4.1 GHz</td>
 <td>32v</td>
 <td>128</td>
@@ -993,7 +967,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/productdesc-ecs/en-us_topic_0086381982.html">ref 1</a> · <a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/usermanual-account/en-us_topic_0119621533.html">ref 2</a></td>
 </tr>
 <tr>
-<td>37</td>
+<td>36</td>
 <td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Star Mumbai</a></td>
 <td>Mumbai</td>
 <td>46</td>
@@ -1019,7 +993,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">ref 2</a></td>
 </tr>
 <tr>
-<td>38</td>
+<td>37</td>
 <td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">E2E Networks C3.128GB</a></td>
 <td>India, city unconfirmed</td>
 <td>46</td>
@@ -1045,7 +1019,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.e2enetworks.com/docs/myaccount/GettingStarted/International_customer_Signup/">ref 2</a></td>
 </tr>
 <tr>
-<td>39</td>
+<td>38</td>
 <td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Blaze Mumbai</a></td>
 <td>Mumbai</td>
 <td>45</td>
@@ -1071,7 +1045,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">ref 2</a></td>
 </tr>
 <tr>
-<td>40</td>
+<td>39</td>
 <td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">UCloud AMD 快杰 16/64 HK</a></td>
 <td>Hong Kong</td>
 <td>45</td>
@@ -1097,7 +1071,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">ref 1</a></td>
 </tr>
 <tr>
-<td>41</td>
+<td>40</td>
 <td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/119345">Tencent Lighthouse domestic mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>44</td>
@@ -1121,6 +1095,32 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td>T</td>
 <td>Insufficient peak capacity, confirm current price and distribution terms</td>
 <td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/119345">ref 1</a> · <a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/50103">ref 2</a></td>
+</tr>
+<tr>
+<td>41</td>
+<td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">E2E Networks E1WC-32.128GB</a></td>
+<td>India, city unconfirmed</td>
+<td>44</td>
+<td>20/16/4/0/4</td>
+<td>3813.77</td>
+<td>1274.12</td>
+<td>USD 4,078.82/mo or USD 5.60/h. <strong>Corrected 27 Dec:</strong> the old €1,124.95 came from INR 111,216.60, which covers only 200 hours (200 × INR 556.08). Quality was 49, rank 35</td>
+<td>Model open</td>
+<td>32v</td>
+<td>128</td>
+<td>None quoted</td>
+<td>Size and type open</td>
+<td>? / ?</td>
+<td>Quota open</td>
+<td>130 K via Mumbai</td>
+<td>Unmeasured</td>
+<td>Unmeasured</td>
+<td>136 to Mumbai</td>
+<td>Windows plan, verify licence</td>
+<td>International phone list and billing review, card route unproven</td>
+<td>Q</td>
+<td>₹556.08 hourly exceeds posted monthly total even at 8h/day. Confirm currency and disk before ranking higher</td>
+<td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">ref 1</a> · <a target="_blank" rel="noopener" href="https://docs.e2enetworks.com/docs/myaccount/GettingStarted/International_customer_Signup/">ref 2</a></td>
 </tr>
 <tr>
 <td>42</td>
@@ -1610,4 +1610,4 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <li><strong>Check persistence and disconnect</strong>, with a fresh scratch directory only. The prior disk thresholds are 100 MiB/s write, 150 MiB/s read and ≤10 ms p95 random reads. Disconnect for ten minutes during a 15-second background log and a timed visible action in a dummy editor. Require the same session, intact files, no log gap above 30 seconds and an action that finished while away. Keep locks and security settings intact. Repeat overnight and at peak load. Report background-only success separately.</li>
 <li><strong>Only migrate after all six checks and the overnight repeat.</strong> If the first host fails, the <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/bundle-options.html">managed fallback</a> uses a published <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/workspaces-limits.html">quota</a> of one GeneralPurpose.8xlarge per region, subject to the actual account. A 14-billed-hour base-disk smoke test models $26 + 14 × $4.97 = <strong>€89.24</strong>. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/running-mode.html">AutoStop</a> cannot hibernate this size. With a <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/modify-workspaces.html">512 + 512 GB</a> target, 749 additional GB cost $85.386/month. The continuous $696 base becomes <strong>€729.52/month</strong> before extras. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/nested-virtualization.html">Nested virtualization</a> can disable security features. Do not change them for this test. If the required security and unattended capabilities cannot coexist, keep the current setup and separate foreground duties from always-on background work.</li>
 </ol>
-<p><strong>Evidence boundary.</strong> Public technical and pricing pages were opened on 18 Dec 2026. Dated prior measurements, the 14 Dec comparison, 16 Dec regional tariff extract and 17 Dec vendor corrections are retained in the working record. This comparison does not establish checkout, live stock, physical phone performance, city-specific China latency or an operating replacement.</p></body></html>
+<p><strong>Evidence boundary.</strong> Public technical and pricing pages were opened on 18 Dec 2026. Dated prior measurements, the 14 Dec comparison, 16 Dec regional tariff extract and 17 Dec vendor corrections are retained in the working record. This comparison does not establish checkout, live stock, physical phone performance, city-specific China latency or an operating replacement.</p><script>{const R=[...document.querySelectorAll('#big tbody tr')],B=[...document.querySelectorAll('#flt button')];const go=b=>{const re=new RegExp(b.dataset.f,'i');let n=0;R.forEach(r=>{const v=re.test(r.cells[2].textContent);r.hidden=!v;n+=v});B.forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('fltn').textContent=n+' of '+R.length+' options shown'};B.forEach(b=>b.onclick=()=>go(b));go(B[0])}</script></body></html>
