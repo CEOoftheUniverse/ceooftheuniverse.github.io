@@ -1,8 +1,8 @@
 {
     "schema":  "fleet-resume/1",
     "host":  "EC2AMAZ-TMCR7KB",
-    "generated":  "2026-12-26T16:23:10.2899379+00:00",
-    "trigger":  "boot",
+    "generated":  "2026-12-26T16:23:22.2366473+00:00",
+    "trigger":  "watchdog",
     "boot_time":  "2026-12-26T16:21:46.5000000+00:00",
     "components":  [
                        {
@@ -48,7 +48,7 @@
                   },
                   {
                       "name":  "Fleet-Boot",
-                      "state":  "Running"
+                      "state":  "Ready"
                   },
                   {
                       "name":  "Fleet-Watchdog",
@@ -60,7 +60,7 @@
                   },
                   {
                       "name":  "OmnispherePagesDataRefresh",
-                      "state":  "Running"
+                      "state":  "Ready"
                   },
                   {
                       "name":  "SystemWatchdog",
