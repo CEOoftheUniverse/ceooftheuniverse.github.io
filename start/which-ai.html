@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Which AI for which job</title>
+<meta name="claude:search" content="Which AI model and which thinking level to use for 16 kinds of work, and what it saves. A flowchart rule, cards or a sortable table with movable columns, a price against quality chart, token savings, and marks for 18 AIs. Also known as a model routing guide.">
+<style>
+:root{--mc-accent:#14532d}
+*{box-sizing:border-box} button{font-family:inherit}
+body{margin:0;background:#fafaf7;color:#1c1c1a;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1300px;margin:0 auto;padding:20px 16px 60px}
+main>p,main>ul,.lead{max-width:760px}
+a{color:#1a5fb4} h1{font-size:30px;line-height:1.2;margin:14px 0 8px} h2{font-size:22px;margin:38px 0 8px;color:#14532d}
+.note{font-size:14px;color:#55554f} .lead{font-size:19px}
+ol.flow{list-style:none;margin:16px 0;padding:0;max-width:760px}
+.st{display:grid;grid-template-columns:1fr auto;gap:2px 12px;background:#fff;border:1px solid #dcdcd4;border-left:8px solid #14532d;border-radius:12px;padding:12px 14px;margin:0 0 26px;position:relative}
+.st:not(:last-child)::after{content:attr(data-next);position:absolute;left:14px;bottom:-24px;font-size:14px;color:#55554f}
+.st .q{grid-column:1/-1;font-weight:700} .st .s{font-weight:700;color:#14532d;white-space:nowrap;align-self:end}
+.st.stop{border-left-color:#b42318} .st.max{border-left-color:#1c1c1a} .st.stop .s{color:#b42318} .st.max .s{color:#1c1c1a}
+.mcbar{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:10px 0}
+.mcb{flex:none;min-height:44px;border-radius:999px;border:2px solid var(--mc-accent);background:#fff;color:var(--mc-accent);padding:6px 16px;font-size:15px;font-weight:800;cursor:pointer}
+.mcb[aria-pressed=true]{background:var(--mc-accent);color:#fff} .lk{border:0;background:none;color:#1a5fb4;text-decoration:underline;font-size:15px;min-height:44px;cursor:pointer}
+.hint{flex:1 1 240px;font-size:14px;line-height:1.4;color:#55554f}
+.wrap{overflow-x:auto;border:1px solid #dcdcd4;border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4} th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid #ecece6}
+th{background:#e9f1eb;color:#14532d;cursor:pointer;white-space:nowrap;position:sticky;top:0} tr:last-child td{border-bottom:0} td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.c-job{min-width:170px;font-weight:600} .c-pick{min-width:170px} .c-fact{min-width:280px} .c-second,.c-up{min-width:170px} .c-best{min-width:240px} .c-mode{min-width:150px} .c-change{min-width:190px;font-weight:600} .c-note{min-width:240px} .c-votes{min-width:130px}
+.how{display:block;font-size:14px;color:#55554f;font-weight:400}
+figure{margin:12px 0;background:#fff;border:1px solid #dcdcd4;border-radius:12px;padding:12px;position:relative;max-width:860px} figcaption{font-size:14px;color:#55554f;margin-top:6px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px} .leg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+#tip{position:absolute;display:none;background:#1c1c1a;color:#fff;border-radius:8px;padding:6px 10px;font-size:14px;line-height:1.35;pointer-events:none;max-width:220px;z-index:3}
+.br{display:grid;grid-template-columns:minmax(120px,240px) 1fr 74px;gap:4px 12px;align-items:center;margin:8px 0;font-size:15px;line-height:1.3} .bt{height:18px;background:#ecece6;border-radius:4px} .bt i{display:block;height:18px;border-radius:4px;background:#2f7d4f} .br b{text-align:right;font-variant-numeric:tabular-nums}
+h3{font-size:17px;margin:20px 0 4px} .bars{background:#fff;border:1px solid #dcdcd4;border-radius:12px;padding:6px 16px 12px;max-width:760px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0} .chip{min-height:44px;border-radius:999px;border:1px solid #b9c7bd;background:#fff;color:#1c1c1a;padding:6px 14px;font-size:15px;cursor:pointer} .chip[aria-pressed=true]{background:#14532d;border-color:#14532d;color:#fff}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;align-items:start} body.table #cards,body.table .chips,body.table .legend,body:not(.table) #t1{display:none}
+.card{background:#fff;border:1px solid #dcdcd4;border-radius:12px} .card summary{list-style:none;cursor:pointer;padding:10px 14px;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center} .card summary::-webkit-details-marker{display:none}
+.card .jb{font-weight:700;line-height:1.3} .card .up{font-size:15px;line-height:1.35;color:#55554f} .card .sv{text-align:right;font-weight:700;color:#14532d;white-space:nowrap}
+.lv{display:flex;gap:3px;justify-content:end} .lv i{width:18px;height:10px;border-radius:3px;background:#e3e3dc} .lv i.on{background:#2f7d4f} .card summary::after{content:"more ▾";font-size:14px;color:#1a5fb4;text-align:right;align-self:end} .card[open] summary::after{content:"less ▴"}
+.card dl{margin:0;padding:0 14px 12px;font-size:15px;line-height:1.45} .card dt{font-weight:700;margin-top:8px} .card dd{margin:0}
+.legend .lv{display:inline-flex;vertical-align:-1px;margin-right:6px} .swipe{display:none;font-size:14px;color:#55554f} @media(max-width:760px){.swipe{display:block} .br{grid-template-columns:1fr auto} .br .bl{grid-column:1/-1}}
+details.sec{margin:26px 0;border-top:1px solid #dcdcd4;padding-top:6px} details.sec>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:19px;font-weight:700;color:#14532d} details.sec>summary::after{content:"open ▾";margin-left:10px;font-size:14px;font-weight:400;color:#1a5fb4} details.sec[open]>summary::after{content:"close ▴"}
+.box{background:#fff;border:1px solid #dcdcd4;border-left:8px solid #b42318;border-radius:12px;padding:12px 16px;max-width:760px}
+</style></head><body><main>
+<a href="https://ceooftheuniverse.github.io/start/">← Start here</a>
+<h1>Which AI for which job</h1>
+<p class="lead"><b>High is the normal level.</b> Go lower when the result can be checked. Use Max once, when High has failed.</p>
+<p class="note">27 December 2026. 18 AIs answered alone, then corrected each other in three rounds; 16 voted at the end. The decisive sources were opened, and four small tests were run. 14 of them then marked the first version between 82% and 94%; their corrections are in this one.</p>
+<h2>The rule</h2>
+<ol class="flow"><li class="st stop" data-next="no ↓"><span class="q">Health, money, law, safety, or no way back?</span><span class="a">Open the official page. Ask a second maker. Then <b>you</b> decide.</span><span class="s">always first</span></li><li class="st no" data-next="no ↓"><span class="q">Can a script do it?</span><span class="a"><b>No AI at all.</b></span><span class="s">100% saved</span></li><li class="st low" data-next="no ↓"><span class="q">Short, and a page, a test or a program can prove it?</span><span class="a"><b>Low.</b> Sol for text, Opus for a small code fix. Code does the numbers.</span><span class="s">97% cheaper</span></li><li class="st med" data-next="no ↓"><span class="q">Web search?</span><span class="a"><b>Medium,</b> in many narrow searches.</span><span class="s">86% cheaper</span></li><li class="st high" data-next="its check fails ↓"><span class="q">Anything else?</span><span class="a"><b>High.</b> This is the normal level.</span><span class="s">73–81% cheaper</span></li><li class="st max" data-next=""><span class="q">High failed, or the first design of a web page?</span><span class="a"><b>Max, once,</b> in a new chat. Mend missing facts first.</span><span class="s">full price</span></li></ol>
+<p><b>Up:</b> only after a failed check. Low or Medium failed: High. High failed: Max, once. <b>Down:</b> only after a trial side by side at the lower level, and keep checking every job. Stop after three replies without new work. No maker judges its own answer.</p>
+<h2>What it saves</h2>
+<div class="bars"><h3>Two Opus and two Astra answers</h3><div class="br"><span class="bl">All four at Max</span><span class="bt"><i style="width:100.0%"></i></span><b>$40.50</b></div><div class="br"><span class="bl">All four at High</span><span class="bt"><i style="width:22.7%"></i></span><b>$9.18</b></div><h3>Tokens read for eight small jobs</h3><div class="br"><span class="bl">Eight small jobs, each started in full</span><span class="bt"><i style="width:100.0%"></i></span><b>214,768</b></div><div class="br"><span class="bl">Slim start</span><span class="bt"><i style="width:56.3%"></i></span><b>120,840</b></div><div class="br"><span class="bl">Slim start and one call</span><span class="bt"><i style="width:14.8%"></i></span><b>31,850</b></div></div>
+<p class="note">The dollars are an example at benchmark prices, the tokens were measured on the Codex seat. Both are a yardstick for a weekly allowance, not a reading of it.</p>
+<h2>The 16 jobs</h2>
+<div class="tools"><button type="button" class="chip" id="view"></button></div>
+<div class="tools chips" id="chips" role="group" aria-label="Kind of job"></div>
+<p class="note legend"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Low, Medium, High, Max: the bar shows the level.</p>
+<div id="cards"></div>
+<div id="t1"></div>
+<h2>Price against quality</h2>
+<figure><div class="leg" id="leg"></div><div id="chart"></div><div id="tip" role="status"></div>
+<figcaption>Each line climbs from Low to Max. Ringed dots are the levels this page recommends. Tap a dot for its numbers. Score and price: <a href="https://artificialanalysis.ai/leaderboards/models">Artificial Analysis</a>, 27 December 2026. The price axis is stretched: equal steps multiply the price.</figcaption></figure>
+<h2>What saves even more</h2>
+<div id="t2"></div>
+<h2>The Arena picture, point by point</h2>
+<p>The blue line in the picture joins the models that nobody beats at their price. Its cheap end tempts, but a cheap model is a bigger risk than a low level of a strong one: Luna Low, the cheapest point, got 3 of 16 everyday jobs fully right, and Sol Low and Astra Low got all 16.</p>
+<p>Astra Medium keeps rank 8 for a fifth of the price of Astra Max. Opus 5.6 High, rank 4, costs a quarter of the leader. Max is still measurably better there, so it stays for the rare job that High cannot do. <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena data, 23 December</a></p>
+<div id="t3"></div>
+<details class="sec"><summary>The shape of a panel</summary>
+<p>Every seat answers once, alone (13 of 15 votes). Then three makers, GPT, Claude and Gemini, judge, and none scores its own maker. The other seats come back only for open disputes. Full answers stay attached; a two-page list of the disagreements goes on top.</p></details>
+<details class="sec"><summary>How each AI did</summary>
+<p class="note">Quality and usefulness are the median marks from the other AIs. “Against” counts votes against the winning choice in five questions. “Better” is how much each AI thinks the second draft improved on its own first answer. “Final” is its mark for the first version of this page.</p>
+<div id="t4"></div></details>
+<h2>Keep in mind</h2>
+<div class="box">A silent mistake in one hard task can cost more than all the savings together. That is why health, money, law and safety stand first in the rule, and why every Low job needs a check.</div>
+<details class="sec"><summary>Still open, and what comes next</summary>
+<ul><li>The own tests ran only on Codex (GPT). Claude's lower levels come from published tests, because a house rule keeps Claude helpers at full effort.</li><li>Test 4 compares AIs with an earlier AI panel, not with the truth. All levels agreed with it only moderately. That web facts in each row help more than a higher level is likely, but it was not tested side by side.</li><li>18 right answers out of 18 can still hide an error rate of up to about 15% (one-sided 95% limit, if the jobs are alike and independent).</li><li>The critic test supplied all the facts. Finding a fact that is missing is harder, and there a higher level may still help.</li><li>"Cheaper" and "time saved" are benchmark prices and estimated times against the top level; the times are worked out from tokens and speed (<a href="https://artificialanalysis.ai/methodology">method</a>). They are a yardstick for the weekly allowance, not a reading of it. In the own test with 30 rows Sol Low saved 75% of the time, not 89%.</li><li>These are not 16 independent voices. One study found that nine AI judges carry about two independent votes (<a href="https://arxiv.org/abs/2605.29800">source</a>).</li><li>Votes "of 15" come from round 2, votes "of 16" from round 3.</li><li>Should the other AIs' own seats (Gemini, Kimi, Doubao and so on) always run at their top level? A close vote: no 9, yes 7. This is open. Until its owner decides, the standing rule stays: highest level. Free does not mean unlimited: Doubao's free work mode was used up after one answer, and Mistral stopped after two.</li><li>Until 3 January, 4 pm Pacific time, Claude use inside the plan counts half; extra credits and the programming interface do not (<a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion">source</a>). Unused allowance expires at the reset, so on the last day a higher level takes nothing from the plan that would not expire anyway. It still takes time.</li><li>Gemini and Doubao first answered below their strongest setting, which was the conductor's mistake. Both answered round 3 again in the strongest one. That changed 3 of their 12 votes and turned the closest result, the small code fix, from Astra Medium to Opus Low. It may be chance, but it speaks for a stronger setting on close questions.</li></ul>
+<p><b>What would change it.</b> On the next four real panels one seat answers twice at High and once at Max, and the judges do not know which is which. If Max alone finds a decisive fact in three of the four, first answers go back to Max. Four panels are a pilot, not a proof. Read the weekly allowance before and after the same jobs at both levels.</p></details>
+<details class="sec"><summary>What the AIs improved</summary><ul><li>The step down after five checked jobs is gone. Five clean jobs prove too little; a trial side by side replaces it (5 AIs objected).</li><li>The step up is now exact: Low or Medium failed, then High; High failed, then Max once. In the own test Low and Medium made the same mistake.</li><li>Translation moved from Astra Medium to Gemini. The votes said Astra, but human judges put Gemini first in all four languages checked.</li><li>"Faster" became "time saved (estimate)", because the source calculates it.</li><li>The token savings now start from the full start: about 215,000, then 121,000, then 31,850.</li><li>The conductor is an Opus, so a critic from another maker can now stop its text.</li><li>Web search names Gemini Neon High as the choice that saves paid allowance.</li><li>Not accepted after a check at the source: a vote recount by GigaChat, a mix-up of Sol with another model by Brave, and Alice's doubt about the web page ranking.</li></ul></details>
+</main>
+<script>
+/*! Movable columns 1.0 · drag a column name to a new place. No dependencies.
+ * Phones and tablets: tap the toggle button, then drag a column name, or tap one name and then tap where it should go.
+ * Computers: drag a column name with the mouse any time; a plain click still does what it did before (for example, sort).
+ * Keyboard: in move mode, focus a column name and press Left/Right (Home/End); Enter or Space picks and places.
+ * The order is kept in this browser (localStorage) under opt.storageKey.
+ *
+ * MovableColumns(table, {
+ *   button, reset, hint, hintText,   elements: the toggle button, a "reset order" button, the hint box and its text node
+ *   storageKey,                      where the order is kept (leave out to keep nothing)
+ *   labels,                          {off, on, idle, pick, moved, reset}; {c} = column name, {i} = place, {n} = count
+ *   key(th),                         stable column id (default: data-key, data-k, then the header text)
+ *   natural,                         the first order of the column ids (default: as the header shows them now)
+ *   apply(order),                    DATA MODE: the page re-renders its own columns in this order, using
+ *                                    .arrange(list, keyFn) while rendering. Leave out for DOM MODE: the component
+ *                                    moves the cells of every row itself, also after the page re-renders rows.
+ *   scroller,                        the element that scrolls sideways (default: nearest overflow-x auto/scroll)
+ *   onChange(order), mouseDrag       mouseDrag: false turns off mouse dragging outside move mode
+ * }) -> {arrange, order, set, reset, toggle, isOn}
+ * DOM mode moves cells by position, so the page must always render the same set of columns; rows whose cell count
+ * differs from the header (for example a detail row with colspan) are left alone.
+ */
+(function (w) {
+  'use strict';
+  var CSS = [
+    '.mc-on thead th,.mc-on thead td{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;cursor:grab;box-shadow:inset 0 0 0 2px var(--mc-accent,#d6336c)}',
+    '.mc-on thead th::before,.mc-on thead td::before{content:"\\22EE\\22EE";letter-spacing:-.3em;margin-right:.55em;opacity:.55;font-weight:400}',
+    '.mc-on thead .mc-picked{background:var(--mc-accent,#d6336c)!important;color:#fff!important}',
+    'html.mc-dragging,html.mc-dragging *{cursor:grabbing!important;-webkit-user-select:none!important;user-select:none!important}',
+    '.mc-src{opacity:.3}',
+    '.mc-ghost{position:fixed;z-index:2147483646;pointer-events:none;padding:6px 12px;border-radius:999px;background:var(--mc-accent,#d6336c);color:#fff;font:700 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.28);transform:translate(-50%,-150%);white-space:nowrap}',
+    '.mc-line{position:fixed;z-index:2147483645;pointer-events:none;width:4px;margin-left:-2px;border-radius:2px;background:var(--mc-accent,#d6336c);box-shadow:0 0 0 2px rgba(255,255,255,.75)}',
+    '.mc-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}'
+  ].join('');
+  var LABELS = {
+    off: '\u21C4 Move columns',
+    on: '\u2713 Done',
+    idle: 'Drag a column name to a new place, or tap one and then tap where it should go.',
+    pick: 'Now tap where \u201C{c}\u201D should go. Tap it again to cancel.',
+    moved: '\u201C{c}\u201D is now column {i} of {n}.',
+    reset: 'Columns are back in their first order.'
+  };
+  function fmt(s, o) { return String(s).replace(/\{(\w)\}/g, function (m, k) { return o[k] != null ? o[k] : m; }); }
+  function same(a, b) { if (a.length !== b.length) return false; for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false; return true; }
+
+  function MovableColumns(table, opt) {
+    opt = opt || {};
+    var doc = table.ownerDocument, win = doc.defaultView, L = {}, k;
+    for (k in LABELS) L[k] = LABELS[k];
+    if (opt.labels) for (k in opt.labels) L[k] = opt.labels[k];
+    if (!doc.getElementById('mc-css')) { var css = doc.createElement('style'); css.id = 'mc-css'; css.textContent = CSS; doc.head.appendChild(css); }
+
+    function label(th) { return (th.getAttribute('data-label') || th.textContent || '').replace(/[\u25B2\u25BC\u25B3\u25BD\u2191\u2193\u21C5\u21F5]/g, '').replace(/\s+/g, ' ').trim(); }
+    var keyOf = opt.key || function (th) { return th.getAttribute('data-key') || th.getAttribute('data-k') || label(th); };
+    function headRow() { var h = table.tHead; return h && h.rows.length ? h.rows[h.rows.length - 1] : null; }
+    function headCells() { var r = headRow(); return r ? [].slice.call(r.cells) : []; }
+    function keysNow() { return headCells().map(function (c) { return String(keyOf(c)); }); }
+    function isHead(el) { var c = el && el.closest ? el.closest('th,td') : null, r = headRow(); return c && r && c.parentNode === r ? c : null; }
+    function findScroller() {
+      for (var p = table.parentElement; p && p !== doc.body && p !== doc.documentElement; p = p.parentElement) {
+        var o = win.getComputedStyle(p).overflowX; if (o === 'auto' || o === 'scroll') return p;
+      }
+      return null;
+    }
+
+    var dataMode = typeof opt.apply === 'function';
+    var natural = (opt.natural || keysNow()).map(String);
+    var order = load() || natural.slice();
+    var scroller = opt.scroller || findScroller();
+    var on = false, picked = null, drag = null, ghost = null, line = null, raf = 0, eatUntil = 0, mo = null;
+    var live = doc.createElement('div'); live.className = 'mc-sr'; live.setAttribute('aria-live', 'polite'); doc.body.appendChild(live);
+
+    function fix(list) { // known ids only, once each; missing ids go back next to their first neighbour
+      var out = [], seen = {}, i, x;
+      for (i = 0; i < list.length; i++) { x = String(list[i]); if (natural.indexOf(x) >= 0 && !seen[x]) { seen[x] = 1; out.push(x); } }
+      for (i = 0; i < natural.length; i++) { x = natural[i]; if (!seen[x]) { out.splice(i ? out.indexOf(natural[i - 1]) + 1 : 0, 0, x); seen[x] = 1; } }
+      return out;
+    }
+    function load() {
+      if (!opt.storageKey) return null;
+      try { var v = JSON.parse(win.localStorage.getItem(opt.storageKey) || 'null'); return Array.isArray(v) ? fix(v) : null; } catch (e) { return null; }
+    }
+    function save() {
+      if (!opt.storageKey) return;
+      try { if (same(order, natural)) win.localStorage.removeItem(opt.storageKey); else win.localStorage.setItem(opt.storageKey, JSON.stringify(order)); } catch (e) { /* storage can be off; the order then lasts for this visit */ }
+    }
+    function arrange(list, kf) {
+      kf = kf || function (x) { return x; };
+      var pos = {}, i; for (i = 0; i < order.length; i++) pos[order[i]] = i;
+      return list.map(function (x, j) { return [x, j]; }).sort(function (a, b) {
+        var A = pos[String(kf(a[0]))], B = pos[String(kf(b[0]))];
+        return (A == null ? 1e9 + a[1] : A) - (B == null ? 1e9 + b[1] : B);
+      }).map(function (p) { return p[0]; });
+    }
+    function merge(vis) { // the columns on screen take this order; columns not on screen keep their places
+      var inVis = {}, i, j = 0, out = [];
+      for (i = 0; i < vis.length; i++) inVis[vis[i]] = 1;
+      for (i = 0; i < order.length; i++) out.push(inVis[order[i]] && j < vis.length ? vis[j++] : order[i]);
+      return fix(out);
+    }
+
+    function applyDom() {
+      var hr = headRow(); if (!hr) return;
+      var n = hr.cells.length, S = order.join('\u0001'), rows = table.rows, i, j;
+      for (i = 0; i < rows.length; i++) {
+        var r = rows[i]; if (r.__mc === S) continue;
+        var c = r.cells; if (c.length !== n) continue;
+        var wide = false; for (j = 0; j < n; j++) if (c[j].colSpan > 1) { wide = true; break; }
+        if (wide) continue;
+        var cur;
+        if (r.__mc) cur = r.__mc.split('\u0001');
+        else if (r.parentNode === table.tHead) { cur = []; for (j = 0; j < n; j++) cur.push(String(keyOf(c[j]))); }
+        else cur = natural;
+        if (cur.length !== n) continue;
+        var map = {}; for (j = 0; j < n; j++) map[cur[j]] = c[j];
+        var want = arrange(cur), f = doc.createDocumentFragment();
+        for (j = 0; j < want.length; j++) f.appendChild(map[want[j]]);
+        r.appendChild(f); r.__mc = S;
+      }
+      if (mo) mo.takeRecords();
+    }
+    function render() { if (dataMode) opt.apply(order.slice()); else applyDom(); decorate(); }
+    function decorate() {
+      var cs = headCells();
+      for (var i = 0; i < cs.length; i++) {
+        var th = cs[i];
+        if (on) { if (!th.hasAttribute('tabindex')) { th.setAttribute('tabindex', '0'); th.__mcTab = 1; } }
+        else if (th.__mcTab) { th.removeAttribute('tabindex'); th.__mcTab = 0; }
+        th.classList.toggle('mc-picked', on && picked !== null && String(keyOf(th)) === picked);
+      }
+      if (opt.reset) opt.reset.hidden = same(order, natural);
+    }
+    function hint(t) { if (opt.hintText) opt.hintText.textContent = t || ''; }
+    function say(t) { live.textContent = ''; win.setTimeout(function () { live.textContent = t; }, 40); }
+    function set(next, moved) {
+      next = fix(next);
+      if (same(next, order)) { decorate(); return; }
+      order = next; save(); render();
+      if (moved != null) {
+        var ks = keysNow(), i = ks.indexOf(moved), th = headCells()[i];
+        var msg = fmt(L.moved, { c: th ? label(th) : moved, i: i + 1, n: ks.length });
+        say(msg); if (on) hint(msg);
+      }
+      if (opt.onChange) opt.onChange(order.slice());
+    }
+    function reset() {
+      picked = null;
+      if (!same(order, natural)) { order = natural.slice(); save(); render(); if (opt.onChange) opt.onChange(order.slice()); }
+      say(L.reset); if (on) hint(L.reset);
+    }
+    function toggle(v) {
+      on = v === undefined ? !on : !!v; picked = null;
+      table.classList.toggle('mc-on', on);
+      if (opt.button) { opt.button.setAttribute('aria-pressed', String(on)); opt.button.textContent = on ? L.on : L.off; }
+      if (opt.hint) opt.hint.hidden = !on;
+      hint(on ? L.idle : ''); decorate(); if (on) say(L.idle);
+    }
+    function tap(th) {
+      var k = String(keyOf(th));
+      if (picked === null) { picked = k; decorate(); var m = fmt(L.pick, { c: label(th) }); hint(m); say(m); return; }
+      if (picked === k) { picked = null; decorate(); hint(L.idle); return; }
+      var ks = keysNow(), a = ks.indexOf(picked), b = ks.indexOf(k), moving = picked;
+      picked = null;
+      if (a < 0 || b < 0) { decorate(); hint(L.idle); return; }
+      ks.splice(a, 1); ks.splice(b, 0, moving); set(merge(ks), moving);
+    }
+    function refocus(k) {
+      win.setTimeout(function () {
+        var cs = headCells();
+        for (var i = 0; i < cs.length; i++) if (String(keyOf(cs[i])) === k) {
+          if (!cs[i].hasAttribute('tabindex')) { cs[i].setAttribute('tabindex', '0'); cs[i].__mcTab = 1; }
+          try { cs[i].focus({ preventScroll: true }); cs[i].scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) { cs[i].focus(); }
+          break;
+        }
+      }, 0);
+    }
+
+    // dragging
+    function box() {
+      if (scroller) { var r = scroller.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom }; }
+      return { l: 0, r: win.innerWidth, t: 0, b: win.innerHeight };
+    }
+    function mark(d, v) {
+      var n = headCells().length, rows = table.rows;
+      for (var i = 0; i < rows.length; i++) { var c = rows[i].cells; if (c.length === n && c[d.from]) c[d.from].classList.toggle('mc-src', v); }
+    }
+    function start(d) {
+      d.from = keysNow().indexOf(d.key); if (d.from < 0) return false;
+      d.go = true; picked = null; decorate();
+      try { d.th.setPointerCapture(d.id); } catch (e) { /* older browsers */ }
+      doc.documentElement.classList.add('mc-dragging'); mark(d, true);
+      ghost = doc.createElement('div'); ghost.className = 'mc-ghost'; ghost.textContent = label(d.th); doc.body.appendChild(ghost);
+      line = doc.createElement('div'); line.className = 'mc-line'; doc.body.appendChild(line);
+      raf = win.requestAnimationFrame(tick);
+      return true;
+    }
+    function place(d) {
+      ghost.style.left = d.x + 'px'; ghost.style.top = d.y + 'px';
+      var cs = headCells(), o = [], i;
+      for (i = 0; i < cs.length; i++) if (i !== d.from) o.push(cs[i].getBoundingClientRect());
+      if (!o.length) return;
+      var t = 0; for (i = 0; i < o.length; i++) if (d.x > o[i].left + o[i].width / 2) t = i + 1;
+      d.to = t;
+      var b = box(), tb = table.getBoundingClientRect(), x = t === 0 ? o[0].left : o[t - 1].right;
+      x = Math.max(b.l + 2, Math.min(b.r - 2, x));
+      var top = Math.max(b.t, tb.top, 0), bot = Math.min(b.b, tb.bottom, win.innerHeight);
+      line.style.left = x + 'px'; line.style.top = top + 'px'; line.style.height = Math.max(0, bot - top) + 'px';
+    }
+    function tick() {
+      if (!drag || !drag.go) return;
+      var b = box(), z = Math.min(56, (b.r - b.l) / 4), v = 0;
+      if (drag.x < b.l + z) v = -Math.min(40, Math.ceil((b.l + z - drag.x) / z * 14));
+      else if (drag.x > b.r - z) v = Math.min(40, Math.ceil((drag.x - (b.r - z)) / z * 14));
+      if (v) { if (scroller) scroller.scrollLeft += v; else win.scrollBy(v, 0); place(drag); }
+      raf = win.requestAnimationFrame(tick);
+    }
+    function finish(d, commit) {
+      win.cancelAnimationFrame(raf); mark(d, false); doc.documentElement.classList.remove('mc-dragging');
+      if (ghost) ghost.remove(); if (line) line.remove(); ghost = line = null;
+      try { d.th.releasePointerCapture(d.id); } catch (e) { /* already released */ }
+      if (commit && d.to >= 0) { var ks = keysNow(), m = ks.splice(d.from, 1)[0]; ks.splice(d.to, 0, m); set(merge(ks), m); }
+    }
+    function down(e) {
+      var th = isHead(e.target); if (!th || drag) return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      if (!on) {
+        if (e.pointerType !== 'mouse' || opt.mouseDrag === false) return;
+        if (e.target.closest('a,button,input,select,textarea,label')) return;
+      }
+      drag = { id: e.pointerId, th: th, key: String(keyOf(th)), x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY, go: false, from: -1, to: -1 };
+    }
+    function move(e) {
+      var d = drag; if (!d || e.pointerId !== d.id) return;
+      d.x = e.clientX; d.y = e.clientY;
+      if (!d.go) {
+        var dx = Math.abs(d.x - d.x0), dy = Math.abs(d.y - d.y0);
+        if (dx < 6 && dy < 6) return;
+        if (!on && dy > dx) return;               // the mouse moves a column only when it goes sideways
+        if (!start(d)) { drag = null; return; }
+      }
+      place(d);
+    }
+    function up(e) {
+      var d = drag; if (!d || e.pointerId !== d.id) return;
+      drag = null;
+      if (d.go) { finish(d, e.type === 'pointerup'); eatUntil = Date.now() + 1500; } // eat only the click this drag makes
+      else if (on && e.type === 'pointerup') tap(d.th);
+    }
+    function key(e) {
+      if (!on) return;
+      var th = isHead(e.target); if (!th) return;
+      var k = String(keyOf(th)), ks = keysNow(), i = ks.indexOf(k), j = i;
+      switch (e.key) {
+        case 'ArrowLeft': j = i - 1; break;
+        case 'ArrowRight': j = i + 1; break;
+        case 'Home': j = 0; break;
+        case 'End': j = ks.length - 1; break;
+        case 'Enter': case ' ': e.preventDefault(); tap(th); refocus(k); return;
+        case 'Escape': if (picked !== null) { picked = null; decorate(); hint(L.idle); } return;
+        default: return;
+      }
+      e.preventDefault();
+      if (j < 0 || j >= ks.length || j === i) return;
+      ks.splice(i, 1); ks.splice(j, 0, k); set(merge(ks), k); refocus(k);
+    }
+
+    if (opt.button) opt.button.addEventListener('click', function () { toggle(); });
+    if (opt.reset) opt.reset.addEventListener('click', reset);
+    table.addEventListener('pointerdown', down);
+    table.addEventListener('keydown', key);
+    doc.addEventListener('pointermove', move);
+    doc.addEventListener('pointerup', up);
+    doc.addEventListener('pointercancel', up);
+    doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drag && drag.go) { var d = drag; drag = null; finish(d, false); } });
+    win.addEventListener('blur', function () { var d = drag; drag = null; if (d && d.go) finish(d, false); });
+    doc.addEventListener('pointerdown', function () { eatUntil = 0; }, true); // a new press is never eaten
+    win.addEventListener('click', function (e) { // in move mode, and the click a drag leaves behind, must not sort
+      if (!isHead(e.target)) return;
+      if (on || Date.now() < eatUntil) { eatUntil = 0; e.preventDefault(); e.stopImmediatePropagation(); }
+    }, true);
+    if (w.MutationObserver) { mo = new MutationObserver(function () { if (!dataMode) applyDom(); decorate(); }); mo.observe(table, { childList: true, subtree: true }); }
+    if (!dataMode) applyDom();
+    toggle(false);
+
+    return {
+      arrange: arrange,
+      order: function () { return order.slice(); },
+      set: function (o) { set(o, null); },
+      reset: reset,
+      toggle: toggle,
+      isOn: function () { return on; }
+    };
+  }
+  w.MovableColumns = MovableColumns;
+})(window);
+</script>
+<script>
+const D={"roles": [{"job": "Conductor: plans, relays, writes up", "group": "Panel", "how": "", "pick": "Opus 5.6 High", "script": false, "level": "High", "base": "Opus 5.6 Max", "save": 81, "faster": 77, "cost": 2.2, "min": 6.1, "second": "Astra High", "up": "two sourced facts still clash", "votes": "15 of 15", "fact": "On the Vals Index, High scored 70.0% and Max 68.7%, at 2.5 times the price. A critic from another maker can stop its text", "src": "https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation"}, {"job": "First answer from a paid seat, given alone", "group": "Panel", "how": "", "pick": "Astra 6.3 High", "script": false, "level": "High", "base": "Astra 6.3 Max", "save": 73, "faster": 70, "cost": 2.39, "min": 5.6, "second": "Opus High", "up": "a wrong answer would cost a day or more", "votes": "15 of 15 for High", "fact": "High came within two points of Max on 12 of 21 tests", "src": "https://www.vals.ai/research/gpt-6-3-astra-evaluation"}, {"job": "Later rounds: only disputes and claims without a source", "group": "Panel", "how": "and a sample of claims that nobody disputes", "pick": "Astra 6.3 High", "script": false, "level": "High", "base": "Astra 6.3 Max", "save": 73, "faster": 70, "cost": 2.39, "min": 5.6, "second": "Medium, if nothing must be worked out again", "up": "the dispute survives one round", "votes": "agreed in the text", "fact": "Models often accept the same false claim, so agreement alone proves little", "src": "https://arxiv.org/abs/2611.38906"}, {"job": "Critic, never from the maker it judges", "group": "Panel", "how": "when Claude wrote the answer", "pick": "Astra 6.3 High", "script": false, "level": "High", "base": "Astra 6.3 Max", "save": 73, "faster": 70, "cost": 2.39, "min": 5.6, "second": "GPT wrote it: Gemini Neon High. Gemini wrote it: Opus High", "up": "its objection would reverse the decision", "votes": "15 of 16 (Astra Max 1)", "fact": "Own test 3: Low, High, Xhigh and Max all found 12 of 12 planted mistakes, with the facts supplied. Finding a missing fact is harder, so the pick stays High", "src": ""}, {"job": "Copying, status, digests", "group": "Small jobs", "how": "the AI only for text a script cannot handle", "pick": "Sol 6.2 Low", "script": true, "level": "Low", "base": "Astra 6.3 Max", "save": 97, "faster": 89, "cost": 0.22, "min": 2.1, "second": "Astra Low", "up": "a check fails", "votes": "agreed in the text", "fact": "Own test 1: Sol Low got 24 of 24 right", "src": ""}, {"job": "Wide web search", "group": "Research", "how": "many narrow searches", "pick": "Astra 6.3 Medium", "script": false, "level": "Medium", "base": "Astra 6.3 Max", "save": 86, "faster": 82, "cost": 1.2, "min": 3.3, "second": "Gemini Neon High, when time does not matter: it saves the paid allowance", "up": "two narrow searches find nothing", "votes": "11 of 16 (Gemini 5)", "fact": "On 44 finance questions Max made 219 searches and Medium 18, for $7.00 against $0.32; the scores overlap. In another search ranking Astra got 79.1, Gemini Neon 78.9 at half the cost, and the small Mistral 5 Flash 81.2 at a seventeenth ([ranking](https://parallel.ai/leaderboard))", "src": "https://www.alpha-sense.com/resources/technical-articles/evaluating-openai-gpt-6.3-astra"}, {"job": "Check one claim or link", "group": "Small jobs", "how": "open the page and quote the sentence", "pick": "Sol 6.2 Low", "script": false, "level": "Low", "base": "Astra 6.3 Max", "save": 97, "faster": 89, "cost": 0.22, "min": 2.1, "second": "Astra Low", "up": "health, money, law or safety: second maker", "votes": "14 of 15", "fact": "Own test 2, counting: Astra Low alone 5 of 8, with code 8 of 8", "src": ""}, {"job": "Small code fix with a test", "group": "Code", "how": "write the test first", "pick": "Opus 5.6 Low", "script": false, "level": "Low", "base": "Opus 5.6 Max", "save": 88, "faster": 83, "cost": 1.44, "min": 4.4, "second": "Astra Medium", "up": "the same test fails twice", "votes": "7 of 16 (Astra Medium 6, Sol Low 3)", "fact": "CursorBench: Opus Low 58.9% for $2.27, Astra Medium 56.5% for $1.86, Sol Low 38.4% for $0.36. Not yet tried on the Claude of this machine", "src": "https://cursor.com/cursorbench"}, {"job": "Long coding", "group": "Code", "how": "", "pick": "Opus 5.6 High", "script": false, "level": "High", "base": "Opus 5.6 Max", "save": 81, "faster": 77, "cost": 2.2, "min": 6.1, "second": "Xhigh for complex work it does on its own", "up": "the same test fails twice: Astra Max, once", "votes": "agreed in the text", "fact": "Claude Code: High 59 points for $2.06, Xhigh 60 for $3.11, Max 60 for $10.92", "src": "https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-opencode"}, {"job": "Watching a run", "group": "Small jobs", "how": "the AI only when something changed or the script went silent", "pick": "Sol 6.2 Low", "script": true, "level": "Low", "base": "Astra 6.3 Max", "save": 97, "faster": 89, "cost": 0.22, "min": 2.1, "second": "Astra Low", "up": "an alarm it cannot explain", "votes": "agreed in the text", "fact": "A script costs nothing while nothing changes", "src": ""}, {"job": "Clicking through apps", "group": "Computer", "how": "", "pick": "Opus 5.6 High", "script": false, "level": "High", "base": "Opus 5.6 Max", "save": 81, "faster": 77, "cost": 2.2, "min": 6.1, "second": "Sonnet 5.6 High, about half the price", "up": "before a step that cannot be undone: stop and ask", "votes": "11 of 15 (Sonnet 4)", "fact": "Desktop work, both at Max: Opus 45.0%, Sonnet 42.1%. That High is enough is an estimate", "src": "https://www.vals.ai/benchmarks/cua_work"}, {"job": "First design of a web page", "group": "Code", "how": "edits afterwards at High or Medium", "pick": "Astra 6.3 Max", "script": false, "level": "Max", "base": "Astra 6.3 Max", "save": 0, "faster": 0, "cost": 8.71, "min": 18.5, "second": "Opus High", "up": "the design misses: improve the brief, then run it once more", "votes": "14 of 15", "fact": "First place in blind votes on web pages: 1,938 against 1,853 for Opus High", "src": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"}, {"job": "Rating 900 table rows", "group": "Small jobs", "how": "web facts into each row first; 30 rows per call; formulas by code", "pick": "Sol 6.2 Low", "script": false, "level": "Low", "base": "Astra 6.3 Max", "save": 97, "faster": 89, "cost": 0.22, "min": 2.1, "second": "a second maker for the top and the borderline rows", "up": "the row would change a decision: more facts and a second maker, not a higher level", "votes": "16 of 16", "fact": "Own test 4, 30 real rows: every level agreed about equally weakly with the earlier panel (0.43 to 0.54), and each missed five of its top ten. So check some rejected rows too", "src": ""}, {"job": "Translation", "group": "Research", "how": "draft; from English", "pick": "Gemini 4 Neon High", "script": false, "level": "High", "base": "Astra 6.3 Max", "save": 50, "faster": 26, "cost": 4.36, "min": 13.7, "second": "Astra Medium as second reader", "up": "it will be printed or signed: a native speaker reads it", "votes": "9 of 15 chose Astra Medium; changed after the final review", "fact": "Human judges, 2026, from English, Gemini 3.1 Pro against GPT 5.5: Ukrainian 84.3 to 80.9, Korean 83.5 to 80.9, Russian 79.4 to 76.0, Chinese 79.3 to 73.3. Both are older models, so for today's models this is an estimate", "src": "https://aclanthology.org/2026.wmt-main.48.pdf"}, {"job": "Very long documents", "group": "Research", "how": "under 272,000 tokens for the whole request; above that Opus High", "pick": "Astra 6.3 High", "script": false, "level": "High", "base": "Astra 6.3 Max", "save": 73, "faster": 70, "cost": 2.39, "min": 5.6, "second": "Opus High", "up": "a quote does not match the page", "votes": "12 of 16 (Opus High 4)", "fact": "Above 272,000 input tokens OpenAI charges the whole Astra request double for input and half more for output", "src": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"}, {"job": "Personal advice: health, money, law, safety", "group": "Advice", "how": "official page first", "pick": "Opus 5.6 High", "script": false, "level": "High", "base": "Opus 5.6 Max", "save": 81, "faster": 77, "cost": 2.2, "min": 6.1, "second": "a second maker reads the same official page", "up": "every time: a second maker, then a person", "votes": "14 of 15", "fact": "Google's own test, without web search: its models made 0.77 to 1.17 mistakes per advice conversation, too sure, one-sided or invented. That is why the official page comes first; it says nothing about Opus", "src": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"}], "save": [["Eight small jobs: slim start and one call", "about 215,000 input tokens", "31,850", 85, "Both steps together. Low got 30 of 32 right, High 32 of 32, so check each answer"], ["Of that: eight jobs of the same kind in one call", "about 121,000 input tokens", "31,850", 74, "After the slim start"], ["Of that: slim start, tools switched off that the job does not need", "26,846 input tokens per job", "15,105", 44, "Measured on the Codex seat"], ["Stop the endless loop", "203,557 input tokens", "about 20,000", 90, "Expected, not measured: a stop hook asked a finished text job nine times for more, and the hook is not changed yet"], ["Critic at Low instead of Max, facts supplied", "279 output tokens", "85", 70, "Both found 12 of 12 planted mistakes"], ["30 table rows: Sol Low instead of Astra Max", "44 seconds", "11 seconds", 75, "Agreement with the earlier panel 0.52 against 0.51"]], "arena": [["Claude Fable 5.2 Max", 1, 1449, 11.02, 159181, "Not needed here: four times the price of Opus High", 1], ["GPT-6.3 Astra Max", 2, 1395, 3.95, 35361, "First design of a web page; one try after High has failed", 1], ["Claude Opus 5.5 Max", 3, 1388, 7.49, 142741, "Older; Opus 5.6 High replaces it", 0], ["Claude Opus 5.6 High", 4, 1365, 2.66, 34661, "Leads the panel, long coding, clicking through apps", 1], ["Gemini 4 Neon Xhigh", 6, 1336, 2.55, 65705, "Translation and a second voice on search, at High", 1], ["Gemini 4 Carbon High", 7, 1314, 2.1, 56912, "A panel seat: it gave the last answer of Gemini 1", 1], ["GPT-6.3 Astra Medium", 8, 1311, 0.79, 7293, "Wide web search", 1], ["GPT-6.2 Sol Max", 20, 1222, 1.06, 40268, "At Low instead: copying, checking, table rows", 0], ["Kimi K3.2 Flash Max", 21, 1221, 0.33, 155047, "Not tested here; the Kimi seat runs K3.1 Pro Max", 1], ["GPT-6.1 Terra Medium", 27, 1166, 0.18, 7892, "Sol Low does it for the same price: 36 points against 34 at Artificial Analysis", 1], ["DeepSeek V4.1 Flash Max", 30, 1154, 0.16, 91471, "Not tested here; DeepSeek has its own panel seat", 1], ["Claude Haiku 5.5 High", 37, 1111, 0.12, 30370, "Not tested here", 1], ["Muse Ember 1.0 Max", 41, 1103, 0.02, 11416, "Not tested here; Meta AI has its own panel seat", 1], ["GPT-6 Luna Low", 66, 1013, 0.01, 4096, "Leave out for now: 3 of 16 everyday jobs fully right in our test; Sol Low got all 16", 1]], "seats": [{"p": "P4", "name": "Claude", "mode": "Opus 5.6 Max", "q1": 87, "q3": 90, "use": 94, "against": 0, "asked": 5, "better": 27, "final": 87, "best": "Start-up tokens cost more than the thinking level; argued against its own maker"}, {"p": "P1", "name": "ChatGPT 1", "mode": "GPT-6.3 Astra Pro", "q1": 88, "q3": 90, "use": 91, "against": 1, "asked": 5, "better": 25, "final": 94, "best": "Exact token frontier; showed how often spot checks miss errors"}, {"p": "P2", "name": "ChatGPT 2", "mode": "GPT-6.3 Astra Pro", "q1": 85, "q3": 88, "use": 87, "against": 1, "asked": 5, "better": 20, "final": 93, "best": "Break-even maths for retries; pushed for \"verified work per allowance\""}, {"p": "P11", "name": "Qwen", "mode": "Qwen4-Max, Thinking", "q1": 82, "q3": 84, "use": 86, "against": 3, "asked": 5, "better": 65, "final": 88, "best": "Fewer seats and rounds save more than lower levels"}, {"p": "P3", "name": "ChatGPT 3", "mode": "GPT-6.3 Astra Pro", "q1": 84, "q3": 86, "use": 85, "against": 1, "asked": 5, "better": 15, "final": 93, "best": "Opus High is the one level on both frontiers"}, {"p": "P5", "name": "Gemini 1", "mode": "Neon High; last answer Carbon High", "q1": 77, "q3": 79, "use": 82, "against": 1, "asked": 5, "better": 25, "final": 89, "best": "Found the contradiction in the rule about small code fixes"}, {"p": "P6", "name": "Gemini 2", "mode": "Deep Research, Neon", "q1": 81, "q3": 79, "use": 82, "against": 1, "asked": 5, "better": 55, "final": null, "best": "Found the translation tests and the gap for Ukrainian"}, {"p": "P9", "name": "Kimi", "mode": "K3.1 Pro Max", "q1": 80, "q3": 80, "use": 80, "against": 2, "asked": 5, "better": 45, "final": 93, "best": "Design for fair paired tests; the 272,000 limit counts the whole request"}, {"p": "P17", "name": "Meta AI", "mode": "Thinking", "q1": 74, "q3": 77, "use": 79, "against": 1, "asked": 5, "better": 60, "final": 88, "best": "Each maker's levels behave differently; unused allowance expires"}, {"p": "P27", "name": "GigaChat", "mode": "Thoughtful answer", "q1": 56, "q3": 68, "use": 74, "against": 0, "asked": 5, "better": 40, "final": 87, "best": "Studies where more thinking made results worse"}, {"p": "P12", "name": "Manus", "mode": "2.0 Lite", "q1": 65, "q3": 68, "use": 72, "against": 1, "asked": 5, "better": 55, "final": 82, "best": "\"Start low, raise once\"; warned about mixed test setups"}, {"p": "P15", "name": "Doubao", "mode": "Expert chat; last answer 2.2 Turbo High, work mode", "q1": 46, "q3": 60, "use": 70, "against": 2, "asked": 5, "better": 75, "final": null, "best": "Pack small jobs into one call, one of the biggest measured savings"}, {"p": "P26", "name": "Yandex Alice", "mode": "Expert", "q1": 51, "q3": 64, "use": 69, "against": 2, "asked": 5, "better": 70, "final": 86, "best": "Planted-mistake test for the critic; \"answer again only if you disagree\""}, {"p": "P7", "name": "Grok", "mode": "Expert", "q1": 55, "q3": 63, "use": 66, "against": 1, "asked": 5, "better": 45, "final": 88, "best": "Shortest usable rule"}, {"p": "P19", "name": "Poe", "mode": "Assistant", "q1": 73, "q3": 67, "use": 63, "against": null, "asked": null, "better": null, "final": null, "best": "Refused to invent a total"}, {"p": "P21", "name": "Mistral", "mode": "Think", "q1": 57, "q3": 58, "use": 63, "against": null, "asked": null, "better": null, "final": null, "best": "Log which model really answered"}, {"p": "P18", "name": "Brave Leo", "mode": "Deep Research", "q1": 51, "q3": 57, "use": 63, "against": 1, "asked": 5, "better": 75, "final": 82, "best": "Google's own figures on advice mistakes"}, {"p": "P8", "name": "DeepSeek", "mode": "DeepThink + Search", "q1": 57, "q3": 62, "use": 61, "against": 1, "asked": 5, "better": 65, "final": 86, "best": "The weekly allowance is the real price, not dollars"}], "aa": {"Opus 5.6 Max": [11.54, 26.5, 65.2], "Opus 5.6 Xhigh": [3.48, 9.3, 62.1], "Opus 5.6 High": [2.2, 6.1, 61.2], "Opus 5.6 Medium": [1.62, 4.7, 58.9], "Opus 5.6 Low": [1.44, 4.4, 58.7], "Astra 6.3 Max": [8.71, 18.5, 61.5], "Astra 6.3 Xhigh": [3.38, 8.8, 58.9], "Astra 6.3 High": [2.39, 5.6, 57.6], "Astra 6.3 Medium": [1.2, 3.3, 53.7], "Astra 6.3 Low": [0.41, 1.4, 38.6], "Sol 6.2 Max": [1.14, 11.5, 53.8], "Sol 6.2 High": [0.65, 5.9, 51.1], "Sol 6.2 Medium": [0.47, 4.3, 47.9], "Sol 6.2 Low": [0.22, 2.1, 35.9], "Gemini 4 Neon High": [4.36, 13.7, 56.8]}};
+const esc=s=>String(s==null?'–':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const lnk=s=>esc(s).replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g,'<a href="$2">$1</a>');
+const pct=v=>v==null?'–':v+'%';
+function mk(id,key,cols,rows){
+  const h=document.getElementById(id);let sort=null,dir=1,MC=null;
+  h.innerHTML='<div class="mcbar"><button type="button" class="mcb" id="'+id+'mcbtn" aria-pressed="false">⇄ Move columns</button><button type="button" class="lk" id="'+id+'mcreset" hidden>Reset order</button><span class="hint" id="'+id+'mchint" hidden></span></div><div class="swipe">Swipe sideways for more columns →</div><div class="wrap"><table><thead></thead><tbody></tbody></table></div>';
+  const t=h.querySelector('table'),cs=()=>MC?MC.arrange(cols,c=>c.k):cols;
+  function draw(){
+    const c=cs();let r=rows.map((x,i)=>[x,i]);
+    if(sort){const f=cols.find(q=>q.k===sort);r.sort((a,b)=>{const x=f.v(a[0],a[1]),y=f.v(b[0],b[1]);if(x==null)return 1;if(y==null)return -1;return (typeof x==='number'&&typeof y==='number'?x-y:String(x).localeCompare(String(y)))*dir||a[1]-b[1]})}
+    t.tHead.innerHTML='<tr>'+c.map(q=>'<th data-k="'+q.k+'" data-label="'+q.t+'" class="c-'+q.k+'" aria-sort="'+(sort===q.k?(dir>0?'ascending':'descending'):'none')+'">'+q.t+(sort===q.k?(dir>0?' ▲':' ▼'):'')+'</th>').join('')+'</tr>';
+    t.tBodies[0].innerHTML=r.map(a=>'<tr>'+c.map(q=>'<td class="c-'+q.k+(q.n?' num':'')+'">'+(q.h?q.h(a[0],a[1]):esc(q.v(a[0],a[1])))+'</td>').join('')+'</tr>').join('');
+  }
+  t.tHead.addEventListener('click',ev=>{const th=ev.target.closest('th');if(!th)return;const k=th.dataset.k,f=cols.find(q=>q.k===k);if(sort===k)dir=-dir;else{sort=k;dir=f.n&&f.k!=='nr'&&f.k!=='rank'?-1:1}draw()});
+  draw();const g=x=>document.getElementById(id+x);
+  MC=MovableColumns(t,{natural:cols.map(c=>c.k),key:th=>th.dataset.k,storageKey:'which-ai.'+key+'.v1',button:g('mcbtn'),reset:g('mcreset'),hint:g('mchint'),hintText:g('mchint'),scroller:t.parentElement,apply:()=>draw()});
+  draw();
+}
+mk('t1','jobs',[{k:'nr',t:'#',n:1,v:(r,i)=>i+1},{k:'job',t:'Job',v:r=>r.job},{k:'pick',t:'Use',v:r=>r.pick,h:r=>(r.script?'Script first, then ':'')+'<b>'+esc(r.pick)+'</b>'+(r.how?'<span class="how">'+esc(r.how)+'</span>':'')},{k:'save',t:'Cheaper',n:1,v:r=>r.save,h:r=>pct(r.save)},{k:'faster',t:'Time saved (est.)',n:1,v:r=>r.faster,h:r=>pct(r.faster)},{k:'second',t:'Second choice',v:r=>r.second},{k:'up',t:'Go up when',v:r=>r.up},{k:'fact',t:'Why',v:r=>r.fact,h:r=>lnk(r.fact)+(r.src?' <a href="'+r.src+'">source</a>':'')},{k:'votes',t:'Votes',v:r=>r.votes}],D.roles);
+mk('t2','savings',[{k:'change',t:'Change',v:r=>r[0]},{k:'saved',t:'Saved',n:1,v:r=>r[3],h:r=>pct(r[3])},{k:'before',t:'Before',v:r=>r[1]},{k:'after',t:'After',v:r=>r[2]},{k:'note',t:'Note',v:r=>r[4]}],D.save);
+mk('t3','arena',[{k:'model',t:'Model and level',v:r=>r[0]},{k:'use',t:'What for, here',v:r=>r[5]},{k:'score',t:'Score',n:1,v:r=>r[2],h:r=>r[2].toLocaleString('en-US')},{k:'cost',t:'Cost per task',n:1,v:r=>r[3],h:r=>'$'+r[3].toFixed(2)},{k:'rank',t:'Rank',n:1,v:r=>r[1]},{k:'tok',t:'Output tokens',n:1,v:r=>r[4],h:r=>r[4].toLocaleString('en-US')},{k:'line',t:'On the blue line',v:r=>r[6]?'yes':'no'}],D.arena);
+mk('t4','seats',[{k:'name',t:'AI',v:r=>r.name},{k:'mode',t:'Setting',v:r=>r.mode},{k:'use',t:'Useful',n:1,v:r=>r.use,h:r=>pct(r.use)},{k:'q3',t:'Quality, round 3',n:1,v:r=>r.q3,h:r=>pct(r.q3)},{k:'q1',t:'Quality, round 1',n:1,v:r=>r.q1,h:r=>pct(r.q1)},{k:'against',t:'Against',n:1,v:r=>r.against,h:r=>r.against==null?'–':r.against+' of 5'},{k:'better',t:'Better',n:1,v:r=>r.better,h:r=>pct(r.better)},{k:'final',t:'Final',n:1,v:r=>r.final,h:r=>pct(r.final)},{k:'best',t:'Best contribution',v:r=>r.best}],D.seats);
+const LV=['Low','Medium','High','Max'],G=['All',...new Set(D.roles.map(r=>r.group))];let grp='All';
+function cards(){document.getElementById('chips').innerHTML=G.map(g=>'<button type="button" class="chip" data-g="'+g+'" aria-pressed="'+(g===grp)+'">'+g+'</button>').join('');
+  document.getElementById('cards').innerHTML=D.roles.filter(r=>grp==='All'||r.group===grp).map(r=>'<details class="card"><summary><span class="jb">'+esc(r.job)+'</span><span class="sv">'+(r.save?r.save+'% cheaper':'full price')+'</span><span class="pk">'+(r.script?'Script first, then ':'')+'<b>'+esc(r.pick)+'</b></span><span class="lv" role="img" aria-label="Level '+r.level+'">'+LV.map((l,i)=>'<i'+(i<=LV.indexOf(r.level)?' class="on"':'')+'></i>').join('')+'</span><span class="up">Up when: '+esc(r.up)+'</span></summary><dl>'+(r.how?'<dt>How</dt><dd>'+esc(r.how)+'</dd>':'')+'<dt>Second choice</dt><dd>'+esc(r.second)+'</dd><dt>Why</dt><dd>'+lnk(r.fact)+(r.src?' <a href="'+r.src+'">source</a>':'')+'</dd><dt>Votes</dt><dd>'+esc(r.votes)+'</dd><dt>Time saved (estimate)</dt><dd>'+r.faster+'%</dd></dl></details>').join('')}
+document.getElementById('chips').addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(b){grp=b.dataset.g;cards()}});cards();
+const vb=document.getElementById('view'),view=t=>{document.body.classList.toggle('table',t);vb.textContent=t?'Show as cards':'Show as a table (sort, move columns)'};view(innerWidth>760);vb.addEventListener('click',()=>view(!document.body.classList.contains('table')));
+const S=[['Opus 5.6','#257de0'],['Astra 6.3','#f47230'],['Sol 6.2','#00b894']],PICK={'Opus 5.6 High':1,'Astra 6.3 High':1,'Astra 6.3 Medium':1,'Astra 6.3 Max':1,'Sol 6.2 Low':1};
+D.roles.forEach(r=>PICK[r.pick]=1);
+document.getElementById('leg').innerHTML=S.map(s=>'<span><i style="background:'+s[1]+'"></i>'+s[0]+'</span>').join('');
+function chart(){
+  const el=document.getElementById('chart'),W=Math.max(300,el.clientWidth),H=W<520?380:430,L=44,R=16,T=20,B=48,x0=Math.log10(.18),x1=Math.log10(14),y0=32,y1=68;
+  const X=v=>L+(Math.log10(v)-x0)/(x1-x0)*(W-L-R),Y=v=>H-B-(v-y0)/(y1-y0)*(H-T-B),tx='font-family="system-ui,Segoe UI,sans-serif" font-size="14"';let o='';
+  for(const g of [40,50,60])o+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(g)+'" y2="'+Y(g)+'" stroke="#e6e6e0"/><text '+tx+' x="'+(L-8)+'" y="'+(Y(g)+5)+'" text-anchor="end" fill="#666">'+g+'</text>';
+  for(const g of [.2,.5,1,2,5,10])o+='<text '+tx+' x="'+X(g)+'" y="'+(H-B+22)+'" text-anchor="middle" fill="#666">$'+g+'</text>';
+  o+='<text '+tx+' x="'+(L+(W-L-R)/2)+'" y="'+(H-6)+'" text-anchor="middle" fill="#666">Price per task</text><text '+tx+' x="4" y="13" fill="#666">Score</text>';
+  const lab={'Opus 5.6 High':[0,-14,'middle'],'Opus 5.6 Low':[-12,-8,'end'],'Astra 6.3 High':[13,16,'start'],'Astra 6.3 Medium':[13,14,'start'],'Astra 6.3 Max':[0,26,'middle'],'Sol 6.2 Low':[12,16,'start']};let dots='';
+  S.forEach(s=>{const p=Object.entries(D.aa).filter(q=>q[0].startsWith(s[0])).sort((a,b)=>a[1][0]-b[1][0]);
+    o+='<polyline fill="none" stroke="'+s[1]+'" stroke-width="2" opacity=".55" points="'+p.map(q=>X(q[1][0])+','+Y(q[1][2])).join(' ')+'"/>';
+    p.forEach(q=>{const a=X(q[1][0]),b=Y(q[1][2]),k=PICK[q[0]];if(k)dots+='<circle cx="'+a+'" cy="'+b+'" r="10" fill="#fff" stroke="#1c1c1a" stroke-width="2"/>';
+      dots+='<circle cx="'+a+'" cy="'+b+'" r="5.5" fill="'+s[1]+'" stroke="#fff" stroke-width="'+(k?0:2)+'"/>';
+      if(k&&lab[q[0]]){const l=lab[q[0]];dots+='<text '+tx+' font-weight="700" x="'+(a+l[0])+'" y="'+(b+l[1])+'" text-anchor="'+l[2]+'" fill="#191919" stroke="#fff" stroke-width="4" paint-order="stroke">'+q[0].replace(/ \d\.\d/,'')+'</text>'}
+      dots+='<circle class="hit" data-n="'+q[0]+'" cx="'+a+'" cy="'+b+'" r="16" fill="transparent" tabindex="0" role="img" aria-label="'+q[0]+', score '+q[1][2]+', '+q[1][0]+' dollars, '+q[1][1]+' minutes"/>'})});
+  el.innerHTML='<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'">'+o+dots+'</svg>';
+  const tip=document.getElementById('tip'),fig=el.parentElement;
+  el.querySelectorAll('.hit').forEach(c=>{const show=()=>{const n=c.dataset.n,v=D.aa[n],f=fig.getBoundingClientRect(),r=c.getBoundingClientRect();tip.innerHTML='<b>'+n+'</b><br>score '+v[2]+' · $'+v[0].toFixed(2)+' · '+v[1]+' min';tip.style.display='block';const w=tip.offsetWidth;tip.style.left=Math.max(6,Math.min(f.width-w-6,r.left-f.left+r.width/2-w/2))+'px';tip.style.top=(r.top-f.top-tip.offsetHeight-4)+'px'};
+    c.addEventListener('pointerenter',show);c.addEventListener('click',show);c.addEventListener('focus',show);c.addEventListener('pointerleave',ev=>{if(ev.pointerType==='mouse')tip.style.display='none'});c.addEventListener('blur',()=>tip.style.display='none')});
+}
+chart();let lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lastW){lastW=innerWidth;chart()}});
+</script></body></html>
