@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Quiet for ideas</title>
+<meta name="claude:search" content="What a noise level is, which kinds of noise cost ideas and which do not, whether silence is best, sound nobody can hear, phone apps that measure noise, and a tool to compare the quiet of homes.">
+<style>
+:root{--mc-accent:#14532d}
+*{box-sizing:border-box} button,input,select{font-family:inherit}
+body{margin:0;background:#fafaf7;color:#1c1c1a;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1300px;margin:0 auto;padding:20px 16px 60px}
+main>p,main>ul,main>ol,.lead{max-width:760px}
+a{color:#1a5fb4} h1{font-size:30px;line-height:1.2;margin:14px 0 8px} h2{font-size:22px;margin:38px 0 8px;color:#14532d} h3{font-size:17px;margin:20px 0 4px}
+.note{font-size:14px;color:#55554f} .lead{font-size:19px} li{margin:6px 0}
+.mcbar{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:10px 0}
+.mcb{flex:none;min-height:44px;border-radius:999px;border:2px solid var(--mc-accent);background:#fff;color:var(--mc-accent);padding:6px 16px;font-size:15px;font-weight:800;cursor:pointer}
+.mcb[aria-pressed=true]{background:var(--mc-accent);color:#fff} .lk{border:0;background:none;color:#1a5fb4;text-decoration:underline;font-size:15px;min-height:44px;cursor:pointer}
+.hint{flex:1 1 240px;font-size:14px;line-height:1.4;color:#55554f}
+.wrap{overflow-x:auto;border:1px solid #dcdcd4;border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4} th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid #ecece6}
+th{background:#e9f1eb;color:#14532d} tr:last-child td{border-bottom:0} td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.c-kind{min-width:170px;font-weight:600} .c-verdict{min-width:140px} .c-level{min-width:130px} .c-effect{min-width:300px} .c-proof{min-width:140px} .c-helps{min-width:190px} .c-source{min-width:130px}
+.tag{display:inline-block;border-radius:8px;padding:3px 9px;font-size:14px;font-weight:700;line-height:1.3} .tag.h{background:#fbe3df;color:#8c1d12} .tag.m{background:#fdf0d2;color:#6e4a00} .tag.n{background:#ecece6;color:#3b3b37} .tag.g{background:#dff0e3;color:#14532d}
+.bars,.box{background:#fff;border:1px solid #dcdcd4;border-radius:12px;padding:8px 16px 12px;max-width:760px}
+.br{display:grid;grid-template-columns:minmax(120px,260px) 1fr 62px;gap:4px 12px;align-items:center;margin:9px 0;font-size:15px;line-height:1.3} .bt{height:16px;background:#ecece6;border-radius:4px} .bt i{display:block;height:16px;border-radius:4px;background:#8a8a82} .bt i.z{background:#2f7d4f} .br b{text-align:right;font-variant-numeric:tabular-nums}
+.box label{display:block;font-weight:600;margin:12px 0 4px} .box input,.box select{width:100%;min-height:46px;font-size:17px;border:1px solid #b9b9b0;border-radius:10px;padding:8px 12px;background:#fff;color:#1c1c1a} .box input[type=range]{padding:0;accent-color:#14532d}
+.go{min-height:48px;border:0;border-radius:999px;background:#14532d;color:#fff;font-size:17px;font-weight:700;padding:10px 24px;margin:16px 0 4px;cursor:pointer}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px} .out{font-size:19px;font-weight:700;color:#14532d;margin:12px 0 2px}
+.home{display:grid;grid-template-columns:1fr auto;gap:2px 12px;background:#fff;border:1px solid #dcdcd4;border-left:8px solid #14532d;border-radius:12px;padding:12px 14px;margin:10px 0;max-width:760px} .home b{font-size:18px} .home .pt{font-size:20px;font-weight:800;color:#14532d;white-space:nowrap} .home p{grid-column:1/-1;margin:0;font-size:15px} .home button{grid-column:1/-1;justify-self:start}
+@media (max-width:700px){.br{grid-template-columns:1fr 62px} .br .bt{grid-column:1/-1;grid-row:2;height:12px} .bt i{height:12px} #kinds thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden} body:not(.tbl) #kinds,body:not(.tbl) #kinds tbody,body:not(.tbl) #kinds tr,body:not(.tbl) #kinds td{display:block;min-width:0} body:not(.tbl) #kinds tr{padding:12px 14px;border-bottom:1px solid #dcdcd4} body:not(.tbl) #kinds td{border:0;padding:3px 0} body:not(.tbl) #kinds .c-kind{font-size:17px} body:not(.tbl) #kinds td.c-level::before,body:not(.tbl) #kinds td.c-proof::before,body:not(.tbl) #kinds td.c-helps::before,body:not(.tbl) #kinds td.c-source::before{content:attr(data-l) ": ";color:#55554f} body.tbl #kinds thead{position:static;clip-path:none;width:auto;height:auto}}
+@media (min-width:701px){#view{display:none}}
+</style></head><body><main>
+<h1>Quiet for ideas</h1>
+<p class="lead"><b>The safest place for ideas is an ordinary quiet room where you cannot follow anybody’s words.</b> Total silence has not been shown to be better, and no study gives an exact best number.</p>
+<ul><li><b>Bedroom at night: under 30 dB.</b> <a href="https://www.who.int/europe/news-room/fact-sheets/item/noise" target="_blank" rel="noopener">World Health Organization</a>.</li><li><b>Desk: no words you can follow, no sudden sounds.</b> A soft, steady sound is fine.</li><li><b>Measure each home yourself.</b> An average for the city says little about one room.</li></ul>
+
+<h2>What a noise level is</h2>
+<p>It is the strength of sound, in decibels (dB). The scale works in leaps: 10 dB more means ten times the energy, and it sounds about twice as loud. dB(A) counts each pitch the way a human ear hears it.</p>
+<div class="bars" role="img" aria-label="Examples from 0 to 120 decibels"><div class="br"><span>Quietest sound a young ear can hear</span><div class="bt"><i class="" style="width:0.8%"></i></div><b>0 dB</b></div><div class="br"><span>Bedroom at night, as recommended</span><div class="bt"><i class="z" style="width:25.0%"></i></div><b>30 dB</b></div><div class="br"><span>Quiet suburb at night</span><div class="bt"><i class="" style="width:33.3%"></i></div><b>40 dB</b></div><div class="br"><span>Classroom</span><div class="bt"><i class="" style="width:41.7%"></i></div><b>50 dB</b></div><div class="br"><span>Talking at one metre</span><div class="bt"><i class="" style="width:50.0%"></i></div><b>60 dB</b></div><div class="br"><span>Car passing at 15 metres</span><div class="bt"><i class="" style="width:58.3%"></i></div><b>70 dB</b></div><div class="br"><span>Heavy city traffic</span><div class="bt"><i class="" style="width:66.7%"></i></div><b>80 dB</b></div><div class="br"><span>Pain</span><div class="bt"><i class="" style="width:100.0%"></i></div><b>120 dB</b></div></div>
+<p class="note">Green: the goal for a bedroom. Examples from the <a href="https://www.noiseinfo.or.kr/" target="_blank" rel="noopener">Korean noise information system</a>; the bedroom value also from the <a href="https://www.who.int/europe/news-room/fact-sheets/item/noise" target="_blank" rel="noopener">World Health Organization</a>.</p>
+
+<h2>Which noise costs ideas</h2>
+<p>The kind matters more than the number. The same loudness hurts when it carries words or keeps changing, and hardly matters when it is steady.</p>
+<div class="mcbar" id="view"><button type="button" class="mcb" id="vb" aria-pressed="false">Show as a table</button></div>
+<div class="mcbar"><button id="mcb1" type="button" class="mcb" aria-pressed="false">⇄ Move columns</button><button id="mcr1" type="button" class="lk" hidden>Reset order</button><span id="mch1" class="hint" hidden></span></div><div class="wrap"><table id="kinds"><thead><tr><th class="c-kind" data-k="kind">Kind of noise</th><th class="c-verdict" data-k="verdict">For ideas</th><th class="c-level" data-k="level">Level</th><th class="c-effect" data-k="effect">What was measured</th><th class="c-proof" data-k="proof">Proof</th><th class="c-helps" data-k="helps">What helps</th><th class="c-source" data-k="source">Source</th></tr></thead><tbody><tr><td class="c-kind" data-l="Kind of noise">Words you can follow</td><td class="c-verdict" data-l="For ideas"><span class="tag h">Costs most</span></td><td class="c-level" data-l="Level">any level you can understand</td><td class="c-effect" data-l="What was measured">Word puzzles that need a creative link: 41% solved in quiet, 34% with meaningless speech, 28% with meaningful speech.</td><td class="c-proof" data-l="Proof">Good, small lab tests</td><td class="c-helps" data-l="What helps">Closed door, solid wall, or a steady sound that covers the words</td><td class="c-source" data-l="Source"><a href="https://knowledge.lancashire.ac.uk/id/eprint/37089/" target="_blank" rel="noopener">Marsh 2021</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">Changing sounds: doors, dogs, steps above, motorbikes</td><td class="c-verdict" data-l="For ideas"><span class="tag h">Costs a lot</span></td><td class="c-level" data-l="Level">short peaks above the background</td><td class="c-effect" data-l="What was measured">Tones that keep changing: 27% of the puzzles solved, against 37% with one repeated tone. The change does the harm, so a low average can still disturb.</td><td class="c-proof" data-l="Proof">Good, small lab tests</td><td class="c-helps" data-l="What helps">A room away from the street and the stairs; listen for peaks, too</td><td class="c-source" data-l="Source"><a href="https://knowledge.lancashire.ac.uk/id/eprint/37089/" target="_blank" rel="noopener">Marsh 2021</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">Background music</td><td class="c-verdict" data-l="For ideas"><span class="tag m">Costs on word puzzles</span></td><td class="c-level" data-l="Level">ordinary listening level</td><td class="c-effect" data-l="What was measured">Three tests: fewer creative word puzzles solved with music than in quiet, also for people who like to study with music. Another study found more varied ideas after happy music.</td><td class="c-proof" data-l="Proof">Mixed</td><td class="c-helps" data-l="What helps">Music for the walk before, quiet for the work</td><td class="c-source" data-l="Source"><a href="https://knowledge.lancashire.ac.uk/id/eprint/25989/" target="_blank" rel="noopener">Threadgold 2019</a> · <a href="https://doi.org/10.1371/journal.pone.0182210" target="_blank" rel="noopener">Ritter 2017</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">Loud machines</td><td class="c-verdict" data-l="For ideas"><span class="tag m">Costs, and unnoticed</span></td><td class="c-level" data-l="Level">69 → 76 dB at work</td><td class="c-effect" data-l="What was measured">Output of sewing workers fell by 3%, and they did not notice why. Both levels are far louder than a home.</td><td class="c-proof" data-l="Proof">Strong for factory work, unknown for ideas</td><td class="c-helps" data-l="What helps">Another room</td><td class="c-source" data-l="Source"><a href="https://www.aeaweb.org/articles?id=10.1257/app.20220532" target="_blank" rel="noopener">Dean 2024</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">Traffic, trains, aircraft at night</td><td class="c-verdict" data-l="For ideas"><span class="tag m">Costs sleep</span></td><td class="c-level" data-l="Level">over 40–45 dB outside at night</td><td class="c-effect" data-l="What was measured">More people sleep badly with every 10 dB. The slowing on the next day was tiny (4 thousandths of a second). Ideas were not tested.</td><td class="c-proof" data-l="Proof">Strong for sleep, none for ideas</td><td class="c-helps" data-l="What helps">Bedroom on the quiet side, closed window</td><td class="c-source" data-l="Source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9272916/" target="_blank" rel="noopener">Smith 2022</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3001788/" target="_blank" rel="noopener">Basner 2011</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">Loud main roads in a city</td><td class="c-verdict" data-l="For ideas"><span class="tag m">Unclear</span></td><td class="c-level" data-l="Level">55–61 dB</td><td class="c-effect" data-l="What was measured">A study of Chinese cities found the most patents where main roads measured 55–61 dB, and fewer above that. The road is not where inventors sit.</td><td class="c-proof" data-l="Proof">Weak</td><td class="c-helps" data-l="What helps">Judge the room, not the city average</td><td class="c-source" data-l="Source"><a href="https://ideas.repec.org/a/gam/jsusta/v14y2022i19p12943-d938179.html" target="_blank" rel="noopener">Chen and Xu 2022</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">Café murmur</td><td class="c-verdict" data-l="For ideas"><span class="tag n">Perhaps more ideas</span></td><td class="c-level" data-l="Level">about 65–70 dB</td><td class="c-effect" data-l="What was measured">A famous study found 70 dB better than 50. Later tests: a few more ideas, but not more original ones (42 students), and no help with word puzzles. 85 dB hurt.</td><td class="c-proof" data-l="Proof">Weak, no exact repeat found</td><td class="c-helps" data-l="What helps">A café for collecting ideas, a quiet room for choosing them</td><td class="c-source" data-l="Source"><a href="https://ideas.repec.org/a/oup/jconrs/doi10.1086-665048.html" target="_blank" rel="noopener">Mehta 2012</a> · Mones 2022 · <a href="https://knowledge.lancashire.ac.uk/id/eprint/25989/" target="_blank" rel="noopener">Threadgold 2019</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">Steady fan or white noise</td><td class="c-verdict" data-l="For ideas"><span class="tag n">Neutral, perhaps helps</span></td><td class="c-level" data-l="Level">about 45 dB</td><td class="c-effect" data-l="What was measured">65% of puzzles solved with soft white noise, 51% with ordinary office sound at 42 dB, 54% with loud white noise, which also raised stress.</td><td class="c-proof" data-l="Proof">One small study (39 people)</td><td class="c-helps" data-l="What helps">Useful to cover voices; keep it soft</td><td class="c-source" data-l="Source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9418159/" target="_blank" rel="noopener">Awada 2022</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">Birds, water, wind</td><td class="c-verdict" data-l="For ideas"><span class="tag g">Calms</span></td><td class="c-level" data-l="Level">soft</td><td class="c-effect" data-l="What was measured">Less stress and annoyance. A gain in ideas has not been shown.</td><td class="c-proof" data-l="Proof">Good for mood, none for ideas</td><td class="c-helps" data-l="What helps">Open the window to the garden, not to the street</td><td class="c-source" data-l="Source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8040792/" target="_blank" rel="noopener">Buxton 2021</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">Deep sound below hearing (infrasound)</td><td class="c-verdict" data-l="For ideas"><span class="tag n">No harm seen, long term open</span></td><td class="c-level" data-l="Level">80–90 dB, not heard</td><td class="c-effect" data-l="What was measured">Three days at about 90 dB changed nothing measurable (37 people). A month at night changed no test result, but scans showed slightly less grey matter in two areas; the authors cannot say what it means.</td><td class="c-proof" data-l="Proof">Small studies</td><td class="c-helps" data-l="What helps">No reason to pay more for a home</td><td class="c-source" data-l="Source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10032045/" target="_blank" rel="noopener">Marshall 2023</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7862356/" target="_blank" rel="noopener">Ascone 2021</a></td></tr><tr><td class="c-kind" data-l="Kind of noise">High sound above hearing (ultrasound)</td><td class="c-verdict" data-l="For ideas"><span class="tag n">No harm seen, long term open</span></td><td class="c-level" data-l="Level">about 84 dB, not heard</td><td class="c-effect" data-l="What was measured">Twenty minutes brought no symptoms. Very high tones that can still be heard, as from animal repellers, were unpleasant.</td><td class="c-proof" data-l="Proof">Small, short studies</td><td class="c-helps" data-l="What helps">Switch off repellers and whining chargers</td><td class="c-source" data-l="Source">Fletcher 2018 (I and II)</td></tr><tr><td class="c-kind" data-l="Kind of noise">Near-total silence</td><td class="c-verdict" data-l="For ideas"><span class="tag n">Not shown to be best</span></td><td class="c-level" data-l="Level">below about 20 dB</td><td class="c-effect" data-l="What was measured">After four minutes in a silent dark room, 57 of 77 people heard sounds that were not there, mostly soft ones. Nobody has compared it with ordinary quiet for ideas.</td><td class="c-proof" data-l="Proof">No test of ideas</td><td class="c-helps" data-l="What helps">Ordinary quiet is enough</td><td class="c-source" data-l="Source"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9549870/" target="_blank" rel="noopener">Denys 2022</a></td></tr></tbody></table></div>
+<p class="note">Most of these tests used word puzzles in which one word links three others, for minutes, with 30 to 50 people. They say little about inventing something over months. People also differ: in one study, more flexible thinkers gained more ideas in noise.</p>
+
+<h2>Sound nobody can hear</h2>
+<p>It exists, and instruments can measure it. Short studies found no harm to sleep or thinking. What years of it do is still open, so it is no reason to refuse a good home. A phone cannot measure it reliably: its microphone is built for voices.</p>
+<p>Two tools can: <a href="https://www.openacousticdevices.info/audiomoth" target="_blank" rel="noopener">AudioMoth</a>, a small recorder for ultrasound, and <a href="https://www.redvox.io/" target="_blank" rel="noopener">RedVox</a> for deep infrasound.</p>
+
+<h2>From the street into the room</h2>
+<p>Take the level outside and choose the window. The difference comes from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5800248/" target="_blank" rel="noopener">Swiss window measurements</a>: 10 dB quieter with the window open, 16 tilted, 28 closed. These are middle values; an old window lets in more.</p>
+<div class="box"><label for="o">Outside: <span id="ov">50</span> dB</label><input id="o" type="range" min="35" max="80" value="50"><label for="w">Window</label><select id="w"><option value="28">closed</option><option value="16">tilted</option><option value="10">open</option></select><p class="out" id="io" aria-live="polite"></p></div>
+
+<h2>Measure a home with a phone</h2>
+<ol><li><b>Install one app.</b> iPhone: <a href="https://apps.apple.com/us/app/niosh-sound-level-meter/id1096545820" target="_blank" rel="noopener">NIOSH Sound Level Meter</a>, free, made by the US institute for safety at work. Android: <a href="https://play.google.com/store/apps/details?id=org.noise_planet.noisecapture" target="_blank" rel="noopener">NoiseCapture</a>, free, made by French researchers.</li>
+<li><b>Measure at the bed and at the desk</b>, 10 minutes each: by day, in the evening, and after 23:00. Write down the average (LAeq) and the loudest moment (Lmax).</li>
+<li><b>Do it with the window closed and open.</b></li>
+<li><b>Then listen for one minute.</b> Can you follow words? Do steps, doors, dogs or motorbikes stand out? This matters more than the number.</li>
+<li><b>Look for a hidden hum.</b> <a href="https://apps.apple.com/us/app/spectrumview/id472662922" target="_blank" rel="noopener">SpectrumView</a> (iPhone) and <a href="https://play.google.com/store/apps/details?id=org.intoorbit.spectrum" target="_blank" rel="noopener">Spectroid</a> (Android) draw each pitch as a line. A steady line near 50, 60, 100 or 120 is often a fridge, pump or transformer.</li>
+<li><b>Use the same phone for every home.</b> The iPhone app above is about 2 dB off; other phones can be much further off. Comparing with one phone cancels most of it.</li></ol>
+<h3>More apps</h3>
+<ul><li><b><a href="https://apps.apple.com/us/app/decibel-x-db-sound-level-meter/id448155923" target="_blank" rel="noopener">Decibel X</a></b><br>Simple and popular on the iPhone; some functions cost money.</li><li><b><a href="https://www.soundprint.co/" target="_blank" rel="noopener">SoundPrint</a></b><br>Finds quiet cafés and restaurants, measured by visitors.</li><li><b><a href="https://www.opensourcesoundscapes.org/hush-city/" target="_blank" rel="noopener">Hush City</a></b><br>A map of quiet places, collected by people who like them.</li></ul>
+
+<h2>Compare homes</h2>
+<p>Enter each home after the visit. The list stays in this browser only.</p>
+<div class="box"><label for="hn">Home</label><input id="hn" type="text" maxlength="60" placeholder="Name or street" autocomplete="off"><div class="two"><div><label for="hb">Bed, night, dB</label><input id="hb" type="number" inputmode="decimal" min="10" max="110"></div><div><label for="hd">Desk, day, dB</label><input id="hd" type="number" inputmode="decimal" min="10" max="110"></div></div>
+<label for="hk">What stands out</label><select id="hk"><option value="30">nothing, or birds, water, wind</option><option value="22">steady traffic or a fan</option><option value="8">single sounds: doors, dogs, steps, motorbikes, aircraft</option><option value="0">words or music from other people</option></select><button type="button" class="go" id="add">Add this home</button><p id="msg" class="note" aria-live="polite"></p></div>
+<div id="homes"></div>
+<p class="note">Points kept of 100, my own weights: bed at night 40 (all at 30 dB or less, none from 50), desk by day 30 (all at 40 or less, none from 65), kind of noise 30.</p>
+
+<h2>Four Korean cities</h2>
+<p>Official measurements on ordinary streets with homes, average of 2025, in dB(A). The official goal there is 55 by day and 45 at night.</p>
+<div class="mcbar"><button id="mcb2" type="button" class="mcb" aria-pressed="false">⇄ Move columns</button><button id="mcr2" type="button" class="lk" hidden>Reset order</button><span id="mch2" class="hint" hidden></span></div><div class="wrap"><table id="korea"><thead><tr><th class="c-city" data-k="city">City</th><th class="c-d" data-k="d">Homes, day</th><th class="c-n" data-k="n">Homes, night</th><th class="c-nc" data-k="nc">Night, window closed</th><th class="c-nt" data-k="nt">Night, tilted</th><th class="c-rd" data-k="rd">Beside a road, day</th><th class="c-rn" data-k="rn">Beside a road, night</th></tr></thead><tbody><tr><td class="c-city num"><b>Seogwipo</b></td><td class="c-d num">51.2</td><td class="c-n num">46.3</td><td class="c-nc num">about 18</td><td class="c-nt num">about 30</td><td class="c-rd num">65.4</td><td class="c-rn num">58.6</td></tr><tr><td class="c-city num"><b>Jeju City</b></td><td class="c-d num">53.2</td><td class="c-n num">44.5</td><td class="c-nc num">about 17</td><td class="c-nt num">about 29</td><td class="c-rd num">65.5</td><td class="c-rn num">59.8</td></tr><tr><td class="c-city num"><b>Busan</b></td><td class="c-d num">56.0</td><td class="c-n num">49.4</td><td class="c-nc num">about 21</td><td class="c-nt num">about 33</td><td class="c-rd num">66.5</td><td class="c-rn num">61.0</td></tr><tr><td class="c-city num"><b>Seoul</b></td><td class="c-d num">56.9</td><td class="c-n num">51.1</td><td class="c-nc num">about 23</td><td class="c-nt num">about 35</td><td class="c-rd num">68.6</td><td class="c-rn num">65.3</td></tr></tbody></table></div>
+<p class="note">Source: <a href="https://www.noiseinfo.or.kr/" target="_blank" rel="noopener">Korean noise information system</a>. The two window columns are calculated with the Swiss middle values. So even in Seoul a closed window brings an ordinary bedroom under 30 dB; beside a main road, or with a tilted window, it often does not. For 96 places worldwide, see <a href="https://ceooftheuniverse.github.io/atlas/?v=20261228n#noise" target="_blank" rel="noopener">the places atlas</a>.</p>
+
+<h2>What to doubt</h2>
+<ul><li>No study follows people at home for years and counts their ideas. All links from noise to innovation are indirect.</li><li>The outdoor goals of the <a href="https://www.who.int/publications/i/item/9789289053563" target="_blank" rel="noopener">WHO guidelines 2018</a> (roads below 53 dB over the day and 45 at night) protect health; they say nothing about ideas.</li><li>Read at the source: Marsh, Threadgold, Awada, Mones, Denys, Ascone. Only the summary: Dean, Mehta, Chen and Xu, Fletcher. This page was written with an AI, and a second AI looked for the strongest contrary study to each main claim; several sentences were changed after that.</li></ul>
+<p class="note">Made on 28 December 2026.</p>
+</main><script>
+/*! Movable columns 1.0 · drag a column name to a new place. No dependencies.
+ * Phones and tablets: tap the toggle button, then drag a column name, or tap one name and then tap where it should go.
+ * Computers: drag a column name with the mouse any time; a plain click still does what it did before (for example, sort).
+ * Keyboard: in move mode, focus a column name and press Left/Right (Home/End); Enter or Space picks and places.
+ * The order is kept in this browser (localStorage) under opt.storageKey.
+ *
+ * MovableColumns(table, {
+ *   button, reset, hint, hintText,   elements: the toggle button, a "reset order" button, the hint box and its text node
+ *   storageKey,                      where the order is kept (leave out to keep nothing)
+ *   labels,                          {off, on, idle, pick, moved, reset}; {c} = column name, {i} = place, {n} = count
+ *   key(th),                         stable column id (default: data-key, data-k, then the header text)
+ *   natural,                         the first order of the column ids (default: as the header shows them now)
+ *   apply(order),                    DATA MODE: the page re-renders its own columns in this order, using
+ *                                    .arrange(list, keyFn) while rendering. Leave out for DOM MODE: the component
+ *                                    moves the cells of every row itself, also after the page re-renders rows.
+ *   scroller,                        the element that scrolls sideways (default: nearest overflow-x auto/scroll)
+ *   onChange(order), mouseDrag       mouseDrag: false turns off mouse dragging outside move mode
+ * }) -> {arrange, order, set, reset, toggle, isOn}
+ * DOM mode moves cells by position, so the page must always render the same set of columns; rows whose cell count
+ * differs from the header (for example a detail row with colspan) are left alone.
+ */
+(function (w) {
+  'use strict';
+  var CSS = [
+    '.mc-on thead th,.mc-on thead td{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;cursor:grab;box-shadow:inset 0 0 0 2px var(--mc-accent,#d6336c)}',
+    '.mc-on thead th::before,.mc-on thead td::before{content:"\\22EE\\22EE";letter-spacing:-.3em;margin-right:.55em;opacity:.55;font-weight:400}',
+    '.mc-on thead .mc-picked{background:var(--mc-accent,#d6336c)!important;color:#fff!important}',
+    'html.mc-dragging,html.mc-dragging *{cursor:grabbing!important;-webkit-user-select:none!important;user-select:none!important}',
+    '.mc-src{opacity:.3}',
+    '.mc-ghost{position:fixed;z-index:2147483646;pointer-events:none;padding:6px 12px;border-radius:999px;background:var(--mc-accent,#d6336c);color:#fff;font:700 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.28);transform:translate(-50%,-150%);white-space:nowrap}',
+    '.mc-line{position:fixed;z-index:2147483645;pointer-events:none;width:4px;margin-left:-2px;border-radius:2px;background:var(--mc-accent,#d6336c);box-shadow:0 0 0 2px rgba(255,255,255,.75)}',
+    '.mc-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}'
+  ].join('');
+  var LABELS = {
+    off: '\u21C4 Move columns',
+    on: '\u2713 Done',
+    idle: 'Drag a column name to a new place, or tap one and then tap where it should go.',
+    pick: 'Now tap where \u201C{c}\u201D should go. Tap it again to cancel.',
+    moved: '\u201C{c}\u201D is now column {i} of {n}.',
+    reset: 'Columns are back in their first order.'
+  };
+  function fmt(s, o) { return String(s).replace(/\{(\w)\}/g, function (m, k) { return o[k] != null ? o[k] : m; }); }
+  function same(a, b) { if (a.length !== b.length) return false; for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false; return true; }
+
+  function MovableColumns(table, opt) {
+    opt = opt || {};
+    var doc = table.ownerDocument, win = doc.defaultView, L = {}, k;
+    for (k in LABELS) L[k] = LABELS[k];
+    if (opt.labels) for (k in opt.labels) L[k] = opt.labels[k];
+    if (!doc.getElementById('mc-css')) { var css = doc.createElement('style'); css.id = 'mc-css'; css.textContent = CSS; doc.head.appendChild(css); }
+
+    function label(th) { return (th.getAttribute('data-label') || th.textContent || '').replace(/[\u25B2\u25BC\u25B3\u25BD\u2191\u2193\u21C5\u21F5]/g, '').replace(/\s+/g, ' ').trim(); }
+    var keyOf = opt.key || function (th) { return th.getAttribute('data-key') || th.getAttribute('data-k') || label(th); };
+    function headRow() { var h = table.tHead; return h && h.rows.length ? h.rows[h.rows.length - 1] : null; }
+    function headCells() { var r = headRow(); return r ? [].slice.call(r.cells) : []; }
+    function keysNow() { return headCells().map(function (c) { return String(keyOf(c)); }); }
+    function isHead(el) { var c = el && el.closest ? el.closest('th,td') : null, r = headRow(); return c && r && c.parentNode === r ? c : null; }
+    function findScroller() {
+      for (var p = table.parentElement; p && p !== doc.body && p !== doc.documentElement; p = p.parentElement) {
+        var o = win.getComputedStyle(p).overflowX; if (o === 'auto' || o === 'scroll') return p;
+      }
+      return null;
+    }
+
+    var dataMode = typeof opt.apply === 'function';
+    var natural = (opt.natural || keysNow()).map(String);
+    var order = load() || natural.slice();
+    var scroller = opt.scroller || findScroller();
+    var on = false, picked = null, drag = null, ghost = null, line = null, raf = 0, eatUntil = 0, mo = null;
+    var live = doc.createElement('div'); live.className = 'mc-sr'; live.setAttribute('aria-live', 'polite'); doc.body.appendChild(live);
+
+    function fix(list) { // known ids only, once each; missing ids go back next to their first neighbour
+      var out = [], seen = {}, i, x;
+      for (i = 0; i < list.length; i++) { x = String(list[i]); if (natural.indexOf(x) >= 0 && !seen[x]) { seen[x] = 1; out.push(x); } }
+      for (i = 0; i < natural.length; i++) { x = natural[i]; if (!seen[x]) { out.splice(i ? out.indexOf(natural[i - 1]) + 1 : 0, 0, x); seen[x] = 1; } }
+      return out;
+    }
+    function load() {
+      if (!opt.storageKey) return null;
+      try { var v = JSON.parse(win.localStorage.getItem(opt.storageKey) || 'null'); return Array.isArray(v) ? fix(v) : null; } catch (e) { return null; }
+    }
+    function save() {
+      if (!opt.storageKey) return;
+      try { if (same(order, natural)) win.localStorage.removeItem(opt.storageKey); else win.localStorage.setItem(opt.storageKey, JSON.stringify(order)); } catch (e) { /* storage can be off; the order then lasts for this visit */ }
+    }
+    function arrange(list, kf) {
+      kf = kf || function (x) { return x; };
+      var pos = {}, i; for (i = 0; i < order.length; i++) pos[order[i]] = i;
+      return list.map(function (x, j) { return [x, j]; }).sort(function (a, b) {
+        var A = pos[String(kf(a[0]))], B = pos[String(kf(b[0]))];
+        return (A == null ? 1e9 + a[1] : A) - (B == null ? 1e9 + b[1] : B);
+      }).map(function (p) { return p[0]; });
+    }
+    function merge(vis) { // the columns on screen take this order; columns not on screen keep their places
+      var inVis = {}, i, j = 0, out = [];
+      for (i = 0; i < vis.length; i++) inVis[vis[i]] = 1;
+      for (i = 0; i < order.length; i++) out.push(inVis[order[i]] && j < vis.length ? vis[j++] : order[i]);
+      return fix(out);
+    }
+
+    function applyDom() {
+      var hr = headRow(); if (!hr) return;
+      var n = hr.cells.length, S = order.join('\u0001'), rows = table.rows, i, j;
+      for (i = 0; i < rows.length; i++) {
+        var r = rows[i]; if (r.__mc === S) continue;
+        var c = r.cells; if (c.length !== n) continue;
+        var wide = false; for (j = 0; j < n; j++) if (c[j].colSpan > 1) { wide = true; break; }
+        if (wide) continue;
+        var cur;
+        if (r.__mc) cur = r.__mc.split('\u0001');
+        else if (r.parentNode === table.tHead) { cur = []; for (j = 0; j < n; j++) cur.push(String(keyOf(c[j]))); }
+        else cur = natural;
+        if (cur.length !== n) continue;
+        var map = {}; for (j = 0; j < n; j++) map[cur[j]] = c[j];
+        var want = arrange(cur), f = doc.createDocumentFragment();
+        for (j = 0; j < want.length; j++) f.appendChild(map[want[j]]);
+        r.appendChild(f); r.__mc = S;
+      }
+      if (mo) mo.takeRecords();
+    }
+    function render() { if (dataMode) opt.apply(order.slice()); else applyDom(); decorate(); }
+    function decorate() {
+      var cs = headCells();
+      for (var i = 0; i < cs.length; i++) {
+        var th = cs[i];
+        if (on) { if (!th.hasAttribute('tabindex')) { th.setAttribute('tabindex', '0'); th.__mcTab = 1; } }
+        else if (th.__mcTab) { th.removeAttribute('tabindex'); th.__mcTab = 0; }
+        th.classList.toggle('mc-picked', on && picked !== null && String(keyOf(th)) === picked);
+      }
+      if (opt.reset) opt.reset.hidden = same(order, natural);
+    }
+    function hint(t) { if (opt.hintText) opt.hintText.textContent = t || ''; }
+    function say(t) { live.textContent = ''; win.setTimeout(function () { live.textContent = t; }, 40); }
+    function set(next, moved) {
+      next = fix(next);
+      if (same(next, order)) { decorate(); return; }
+      order = next; save(); render();
+      if (moved != null) {
+        var ks = keysNow(), i = ks.indexOf(moved), th = headCells()[i];
+        var msg = fmt(L.moved, { c: th ? label(th) : moved, i: i + 1, n: ks.length });
+        say(msg); if (on) hint(msg);
+      }
+      if (opt.onChange) opt.onChange(order.slice());
+    }
+    function reset() {
+      picked = null;
+      if (!same(order, natural)) { order = natural.slice(); save(); render(); if (opt.onChange) opt.onChange(order.slice()); }
+      say(L.reset); if (on) hint(L.reset);
+    }
+    function toggle(v) {
+      on = v === undefined ? !on : !!v; picked = null;
+      table.classList.toggle('mc-on', on);
+      if (opt.button) { opt.button.setAttribute('aria-pressed', String(on)); opt.button.textContent = on ? L.on : L.off; }
+      if (opt.hint) opt.hint.hidden = !on;
+      hint(on ? L.idle : ''); decorate(); if (on) say(L.idle);
+    }
+    function tap(th) {
+      var k = String(keyOf(th));
+      if (picked === null) { picked = k; decorate(); var m = fmt(L.pick, { c: label(th) }); hint(m); say(m); return; }
+      if (picked === k) { picked = null; decorate(); hint(L.idle); return; }
+      var ks = keysNow(), a = ks.indexOf(picked), b = ks.indexOf(k), moving = picked;
+      picked = null;
+      if (a < 0 || b < 0) { decorate(); hint(L.idle); return; }
+      ks.splice(a, 1); ks.splice(b, 0, moving); set(merge(ks), moving);
+    }
+    function refocus(k) {
+      win.setTimeout(function () {
+        var cs = headCells();
+        for (var i = 0; i < cs.length; i++) if (String(keyOf(cs[i])) === k) {
+          if (!cs[i].hasAttribute('tabindex')) { cs[i].setAttribute('tabindex', '0'); cs[i].__mcTab = 1; }
+          try { cs[i].focus({ preventScroll: true }); cs[i].scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) { cs[i].focus(); }
+          break;
+        }
+      }, 0);
+    }
+
+    // dragging
+    function box() {
+      if (scroller) { var r = scroller.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom }; }
+      return { l: 0, r: win.innerWidth, t: 0, b: win.innerHeight };
+    }
+    function mark(d, v) {
+      var n = headCells().length, rows = table.rows;
+      for (var i = 0; i < rows.length; i++) { var c = rows[i].cells; if (c.length === n && c[d.from]) c[d.from].classList.toggle('mc-src', v); }
+    }
+    function start(d) {
+      d.from = keysNow().indexOf(d.key); if (d.from < 0) return false;
+      d.go = true; picked = null; decorate();
+      try { d.th.setPointerCapture(d.id); } catch (e) { /* older browsers */ }
+      doc.documentElement.classList.add('mc-dragging'); mark(d, true);
+      ghost = doc.createElement('div'); ghost.className = 'mc-ghost'; ghost.textContent = label(d.th); doc.body.appendChild(ghost);
+      line = doc.createElement('div'); line.className = 'mc-line'; doc.body.appendChild(line);
+      raf = win.requestAnimationFrame(tick);
+      return true;
+    }
+    function place(d) {
+      ghost.style.left = d.x + 'px'; ghost.style.top = d.y + 'px';
+      var cs = headCells(), o = [], i;
+      for (i = 0; i < cs.length; i++) if (i !== d.from) o.push(cs[i].getBoundingClientRect());
+      if (!o.length) return;
+      var t = 0; for (i = 0; i < o.length; i++) if (d.x > o[i].left + o[i].width / 2) t = i + 1;
+      d.to = t;
+      var b = box(), tb = table.getBoundingClientRect(), x = t === 0 ? o[0].left : o[t - 1].right;
+      x = Math.max(b.l + 2, Math.min(b.r - 2, x));
+      var top = Math.max(b.t, tb.top, 0), bot = Math.min(b.b, tb.bottom, win.innerHeight);
+      line.style.left = x + 'px'; line.style.top = top + 'px'; line.style.height = Math.max(0, bot - top) + 'px';
+    }
+    function tick() {
+      if (!drag || !drag.go) return;
+      var b = box(), z = Math.min(56, (b.r - b.l) / 4), v = 0;
+      if (drag.x < b.l + z) v = -Math.min(40, Math.ceil((b.l + z - drag.x) / z * 14));
+      else if (drag.x > b.r - z) v = Math.min(40, Math.ceil((drag.x - (b.r - z)) / z * 14));
+      if (v) { if (scroller) scroller.scrollLeft += v; else win.scrollBy(v, 0); place(drag); }
+      raf = win.requestAnimationFrame(tick);
+    }
+    function finish(d, commit) {
+      win.cancelAnimationFrame(raf); mark(d, false); doc.documentElement.classList.remove('mc-dragging');
+      if (ghost) ghost.remove(); if (line) line.remove(); ghost = line = null;
+      try { d.th.releasePointerCapture(d.id); } catch (e) { /* already released */ }
+      if (commit && d.to >= 0) { var ks = keysNow(), m = ks.splice(d.from, 1)[0]; ks.splice(d.to, 0, m); set(merge(ks), m); }
+    }
+    function down(e) {
+      var th = isHead(e.target); if (!th || drag) return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      if (!on) {
+        if (e.pointerType !== 'mouse' || opt.mouseDrag === false) return;
+        if (e.target.closest('a,button,input,select,textarea,label')) return;
+      }
+      drag = { id: e.pointerId, th: th, key: String(keyOf(th)), x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY, go: false, from: -1, to: -1 };
+    }
+    function move(e) {
+      var d = drag; if (!d || e.pointerId !== d.id) return;
+      d.x = e.clientX; d.y = e.clientY;
+      if (!d.go) {
+        var dx = Math.abs(d.x - d.x0), dy = Math.abs(d.y - d.y0);
+        if (dx < 6 && dy < 6) return;
+        if (!on && dy > dx) return;               // the mouse moves a column only when it goes sideways
+        if (!start(d)) { drag = null; return; }
+      }
+      place(d);
+    }
+    function up(e) {
+      var d = drag; if (!d || e.pointerId !== d.id) return;
+      drag = null;
+      if (d.go) { finish(d, e.type === 'pointerup'); eatUntil = Date.now() + 1500; } // eat only the click this drag makes
+      else if (on && e.type === 'pointerup') tap(d.th);
+    }
+    function key(e) {
+      if (!on) return;
+      var th = isHead(e.target); if (!th) return;
+      var k = String(keyOf(th)), ks = keysNow(), i = ks.indexOf(k), j = i;
+      switch (e.key) {
+        case 'ArrowLeft': j = i - 1; break;
+        case 'ArrowRight': j = i + 1; break;
+        case 'Home': j = 0; break;
+        case 'End': j = ks.length - 1; break;
+        case 'Enter': case ' ': e.preventDefault(); tap(th); refocus(k); return;
+        case 'Escape': if (picked !== null) { picked = null; decorate(); hint(L.idle); } return;
+        default: return;
+      }
+      e.preventDefault();
+      if (j < 0 || j >= ks.length || j === i) return;
+      ks.splice(i, 1); ks.splice(j, 0, k); set(merge(ks), k); refocus(k);
+    }
+
+    if (opt.button) opt.button.addEventListener('click', function () { toggle(); });
+    if (opt.reset) opt.reset.addEventListener('click', reset);
+    table.addEventListener('pointerdown', down);
+    table.addEventListener('keydown', key);
+    doc.addEventListener('pointermove', move);
+    doc.addEventListener('pointerup', up);
+    doc.addEventListener('pointercancel', up);
+    doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drag && drag.go) { var d = drag; drag = null; finish(d, false); } });
+    win.addEventListener('blur', function () { var d = drag; drag = null; if (d && d.go) finish(d, false); });
+    doc.addEventListener('pointerdown', function () { eatUntil = 0; }, true); // a new press is never eaten
+    win.addEventListener('click', function (e) { // in move mode, and the click a drag leaves behind, must not sort
+      if (!isHead(e.target)) return;
+      if (on || Date.now() < eatUntil) { eatUntil = 0; e.preventDefault(); e.stopImmediatePropagation(); }
+    }, true);
+    if (w.MutationObserver) { mo = new MutationObserver(function () { if (!dataMode) applyDom(); decorate(); }); mo.observe(table, { childList: true, subtree: true }); }
+    if (!dataMode) applyDom();
+    toggle(false);
+
+    return {
+      arrange: arrange,
+      order: function () { return order.slice(); },
+      set: function (o) { set(o, null); },
+      reset: reset,
+      toggle: toggle,
+      isOn: function () { return on; }
+    };
+  }
+  w.MovableColumns = MovableColumns;
+})(window);
+</script><script>
+(()=>{const $=i=>document.getElementById(i);
+const io=()=>{const o=+$('o').value,d=+$('w').value,x=o-d;$('ov').textContent=o;$('io').textContent='Inside: about '+Math.max(x,0)+' dB. '+(x<30?'Good for sleep.':x<=35?'Close to the goal of 30.':'Louder than the goal of 30 at night.')};
+$('o').addEventListener('input',io);$('w').addEventListener('change',io);io();
+const KEY='quiet.homes.v1';let H=[];try{H=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+const part=(x,a,b,m)=>Math.round(m*Math.min(1,Math.max(0,(b-x)/(b-a)))),pts=h=>[part(h.b,30,50,40),part(h.d,40,65,30),h.k];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(H))}catch(e){}};
+const draw=()=>{const box=$('homes');box.textContent='';H.map((h,i)=>[h,i,pts(h)]).sort((a,b)=>b[2].reduce((x,y)=>x+y)-a[2].reduce((x,y)=>x+y)).forEach(([h,i,p])=>{const e=document.createElement('div');e.className='home';const n=document.createElement('b');n.textContent=h.n;const s=document.createElement('span');s.className='pt';s.textContent=p.reduce((x,y)=>x+y)+' of 100';const t=document.createElement('p');t.textContent='Bed '+h.b+' dB: '+p[0]+' of 40 · desk '+h.d+' dB: '+p[1]+' of 30 · '+h.t+': '+p[2]+' of 30';const r=document.createElement('button');r.type='button';r.className='lk';r.textContent='Remove';r.addEventListener('click',()=>{H.splice(i,1);save();draw()});e.append(n,s,t,r);box.append(e)})};
+$('add').addEventListener('click',()=>{const n=$('hn').value.trim(),b=parseFloat($('hb').value),d=parseFloat($('hd').value);if(!n||!(b>=10&&b<=110)||!(d>=10&&d<=110)){$('msg').textContent='Please give a name and two numbers between 10 and 110.';return}const k=$('hk');H.push({n,b,d,k:+k.value,t:k.options[k.selectedIndex].text});save();draw();$('msg').textContent=n+' is in the list below.';['hn','hb','hd'].forEach(i=>$(i).value='')});draw();
+[['kinds',1],['korea',2]].forEach(([t,i])=>MovableColumns($(t),{storageKey:'quiet.'+t+'.v1',button:$('mcb'+i),reset:$('mcr'+i),hint:$('mch'+i),hintText:$('mch'+i),scroller:$(t).parentElement}));
+$('vb').addEventListener('click',()=>{const v=document.body.classList.toggle('tbl');$('vb').setAttribute('aria-pressed',v);$('vb').textContent=v?'Show as cards':'Show as a table'});
+$('mcb1').addEventListener('click',()=>{if(matchMedia('(max-width:700px)').matches&&$('mcb1').getAttribute('aria-pressed')==='true'&&!document.body.classList.contains('tbl'))$('vb').click()});
+})();
+</script></body></html>
