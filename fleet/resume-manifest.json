@@ -1,8 +1,8 @@
 {
     "schema":  "fleet-resume/1",
     "host":  "EC2AMAZ-TMCR7KB",
-    "generated":  "2026-12-28T10:28:35.7918541+00:00",
-    "trigger":  "boot",
+    "generated":  "2026-12-28T10:28:47.7824948+00:00",
+    "trigger":  "watchdog",
     "boot_time":  "2026-12-28T10:27:14.5000000+00:00",
     "components":  [
                        {
