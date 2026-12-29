@@ -485,27 +485,63 @@
 "skip": [
 {
 "n": "Machine with pink noise",
-"w": "It took away dream sleep, and adding it to traffic noise made sleep worse."
+"w": "It took away dream sleep, and adding it to traffic noise made sleep worse.",
+"src": [
+{
+"u": "https://doi.org/10.1093/sleep/zsag001",
+"t": "Sleep 2026"
+}
+]
 },
 {
 "n": "Air cleaner that makes ions",
-"w": "The lungs did better, but the rhythm of the heart changed for the worse."
+"w": "The lungs did better, but the rhythm of the heart changed for the worse.",
+"src": [
+{
+"u": "https://doi.org/10.1016/j.envpol.2019.113054",
+"t": "Environ Pollut 2019"
+}
+]
 },
 {
 "n": "Mite covers against asthma",
-"w": "54 trials: no effect at all."
+"w": "54 trials: no effect at all.",
+"src": [
+{
+"u": "https://doi.org/10.1002/14651858.CD001187.pub3",
+"t": "Cochrane Database Syst Rev 2008"
+}
+]
 },
 {
 "n": "Plants or dried moss as an air filter",
-"w": "10 to 1,000 plants per square metre would be needed."
+"w": "10 to 1,000 plants per square metre would be needed.",
+"src": [
+{
+"u": "https://doi.org/10.1038/s41370-019-0175-9",
+"t": "J Expo Sci Environ Epidemiol 2020"
+}
+]
 },
 {
 "n": "Incense at home",
-"w": "Older adults who burned it every week did worse in thinking tests over three years."
+"w": "Older adults who burned it every week did worse in thinking tests over three years.",
+"src": [
+{
+"u": "https://doi.org/10.1038/s41598-020-63568-6",
+"t": "Sci Rep 2020"
+}
+]
 },
 {
 "n": "Oil diffuser at the desk",
-"w": "Faster, but more impulsive answers and a weaker memory."
+"w": "Faster, but more impulsive answers and a weaker memory.",
+"src": [
+{
+"u": "https://doi.org/10.1111/ina.12919",
+"t": "Indoor Air 2022"
+}
+]
 }
 ],
 "houses": [
