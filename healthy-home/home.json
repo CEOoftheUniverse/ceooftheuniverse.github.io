@@ -82,44 +82,24 @@
 "k": 78
 },
 {
-"n": "The sea instead of a sound machine",
-"e": "🌊",
-"d": "Sound",
-"r": "free",
-"q": 75,
-"s": [
-28,
-18,
-19,
-10
-],
-"o": "Window open by day where you hear it, or a walk to real water.",
-"p": "18 studies together: natural sounds lower stress and annoyance. <span class=\"src\"><a href=\"https://doi.org/10.1073/pnas.2013097118\" target=\"_blank\" rel=\"noopener\">Proc Natl Acad Sci U S A 2021</a></span>",
-"b": "Many of the studies are short and small.",
-"t": "",
-"l": "",
-"y": 0,
-"k": 0
-},
-{
 "n": "Desk at the window, green in view",
 "e": "🌿",
 "d": "Light",
 "r": "free",
 "q": 73,
 "s": [
-23,
-22,
+27,
+18,
 18,
 10
 ],
 "o": "Move the table so that daylight comes from the side.",
-"p": "Office workers with windows slept longer and felt fitter than those without. Patients who saw trees left hospital sooner than those who saw a wall. <span class=\"src\"><a href=\"https://doi.org/10.5664/jcsm.3780\" target=\"_blank\" rel=\"noopener\">J Clin Sleep Med 2014</a> · <a href=\"https://doi.org/10.1126/science.6143402\" target=\"_blank\" rel=\"noopener\">Science 1984</a></span>",
-"b": "Both studies are small, and people were not placed by chance.",
+"p": "30 office workers with more daylight and a view slept 37 minutes longer and did 42% better in thinking tests. 28 studies together: a view of nature does people good. <span class=\"src\"><a href=\"https://doi.org/10.3390/ijerph17093219\" target=\"_blank\" rel=\"noopener\">Int J Environ Res Public Health 2020</a> · <a href=\"https://doi.org/10.1093/biosci/biaf089\" target=\"_blank\" rel=\"noopener\">Bioscience 2025</a></span>",
+"b": "Those who already slept well gained less. The famous hospital result, trees against a wall, did not repeat clearly in a larger study of intensive care.",
 "t": "",
 "l": "",
 "y": 0,
-"k": 0
+"k": 73
 },
 {
 "n": "Dim, warm light in the last three hours",
@@ -142,24 +122,24 @@
 "k": 83
 },
 {
-"n": "Cooking without flame, hood on",
-"e": "🍳",
-"d": "Air",
-"r": "ask",
+"n": "The sea instead of a sound machine",
+"e": "🌊",
+"d": "Sound",
+"r": "free",
 "q": 70,
 "s": [
-34,
-18,
-12,
-6
+26,
+15,
+19,
+10
 ],
-"o": "Ask for an induction plate. Use the back ring and switch the hood on before the pan.",
-"p": "In American homes a gas cooker adds, on average, 75% of the nitrogen dioxide that the WHO advises as the most for a year. A good hood caught over 80% when frying on the back ring. <span class=\"src\"><a href=\"https://doi.org/10.1126/sciadv.adm8680\" target=\"_blank\" rel=\"noopener\">Sci Adv 2024</a> · <a href=\"https://doi.org/10.1111/ina.12118\" target=\"_blank\" rel=\"noopener\">Indoor Air 2015</a></span>",
-"b": "The hood catches much less on the front ring: 16 to 70%.",
+"o": "Window open by day where you hear it, or a walk to real water.",
+"p": "18 studies together: natural sounds lower stress and annoyance. Compared with quiet, heart rate and blood pressure fell. <span class=\"src\"><a href=\"https://doi.org/10.1073/pnas.2013097118\" target=\"_blank\" rel=\"noopener\">Proc Natl Acad Sci U S A 2021</a> · <a href=\"https://doi.org/10.1080/10253890.2024.2402519\" target=\"_blank\" rel=\"noopener\">Stress 2024</a></span>",
+"b": "People did not feel clearly less stressed than in simple quiet. At the sea itself nobody has tested it.",
 "t": "",
 "l": "",
-"y": null,
-"k": 0
+"y": 0,
+"k": 75
 },
 {
 "n": "Sleep mask",
@@ -202,6 +182,26 @@
 "k": 78
 },
 {
+"n": "Cooking without flame, hood on",
+"e": "🍳",
+"d": "Air",
+"r": "ask",
+"q": 68,
+"s": [
+34,
+16,
+12,
+6
+],
+"o": "Ask for an induction plate. If there is only gas: hood on, back ring, window open.",
+"p": "In American homes a gas cooker adds, on average, 46% of the nitrogen dioxide that the WHO advises as the most for a year. Where an electric one replaced it, half of the gas in the kitchen was gone after three months. <span class=\"src\"><a href=\"https://doi.org/10.1111/ina.12085\" target=\"_blank\" rel=\"noopener\">Indoor Air 2014</a> · <a href=\"https://doi.org/10.1111/ina.12118\" target=\"_blank\" rel=\"noopener\">Indoor Air 2015</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12670381/\" target=\"_blank\" rel=\"noopener\">new model for all US homes</a></span>",
+"b": "A new hood alone brought no clear drop in those homes. It catches 16 to 70% on the front ring and over 80% on the back ring.",
+"t": "",
+"l": "",
+"y": null,
+"k": 70
+},
+{
 "n": "Music in the evening, voices only",
 "e": "🎶",
 "d": "Sound",
@@ -220,46 +220,6 @@
 "l": "",
 "y": 0,
 "k": 80
-},
-{
-"n": "Meter for fresh air",
-"e": "📟",
-"d": "Air",
-"r": "bring",
-"q": 66,
-"s": [
-22,
-16,
-20,
-8
-],
-"o": "Put it beside the bed. Above 1,000, open the window or the door.",
-"p": "In one study people decided worse from 1,000 ppm CO₂ on. The meter shows when to open the window. <span class=\"src\"><a href=\"https://doi.org/10.1289/ehp.1104789\" target=\"_blank\" rel=\"noopener\">Environ Health Perspect 2012</a></span>",
-"b": "A later study with astronaut-like people did not confirm it. The meter itself heals nothing.",
-"t": "IKEA ALPSTUGA: CO₂, fine dust, warmth, damp",
-"l": "https://www.ikea.com/jp/en/p/alpstuga-air-quality-sensor-smart-80654604/",
-"y": 3999,
-"k": 0
-},
-{
-"n": "Curtains that block all light",
-"e": "🌙",
-"d": "Sleep",
-"r": "own",
-"q": 63,
-"s": [
-27,
-20,
-9,
-7
-],
-"o": "In a rented room the mask does the same for less.",
-"p": "One night with a lit room (100 lux) raised the pulse and made the body handle sugar worse the next morning. <span class=\"src\"><a href=\"https://doi.org/10.1073/pnas.2113290119\" target=\"_blank\" rel=\"noopener\">Proc Natl Acad Sci U S A 2022</a></span>",
-"b": "One night in a laboratory.",
-"t": "IKEA ROSENMANDEL, 135 × 250 cm, a pair",
-"l": "https://www.ikea.com/jp/en/p/rosenmandel-block-out-curtains-1-pair-grey-with-heading-tape-40536245/",
-"y": 4999,
-"k": 0
 },
 {
 "n": "Window open at night",
@@ -302,144 +262,164 @@
 "k": 76
 },
 {
+"n": "Meter for fresh air",
+"e": "📟",
+"d": "Air",
+"r": "bring",
+"q": 60,
+"s": [
+20,
+12,
+20,
+8
+],
+"o": "Put it at least half a metre away from people. When the number keeps climbing, air the room.",
+"p": "Stale room air at 3,000 ppm gave 25 people headaches, made them tired and slowed their thinking. The meter shows when the air gets stale. <span class=\"src\"><a href=\"https://doi.org/10.1289/ehp.1104789\" target=\"_blank\" rel=\"noopener\">Environ Health Perspect 2012</a> · <a href=\"https://backend.orbit.dtu.dk/ws/portalfiles/portal/120746760/ina12284.pdf\" target=\"_blank\" rel=\"noopener\">25 people, pure CO₂ and stale air</a> · <a href=\"https://www.hse.gov.uk/Ventilation/using-co2-monitors.htm\" target=\"_blank\" rel=\"noopener\">where to put it (HSE)</a></span>",
+"b": "It is the stale air, not the CO₂: pure CO₂ at the same number did no harm. So 1,000 ppm is no sharp limit. For the curious; the meter itself heals nothing.",
+"t": "IKEA ALPSTUGA: CO₂, fine dust, warmth, damp",
+"l": "https://www.ikea.com/jp/en/p/alpstuga-air-quality-sensor-smart-80654604/",
+"y": 3999,
+"k": 66
+},
+{
 "n": "Furniture with little glue",
 "e": "🪑",
 "d": "Air",
 "r": "own",
-"q": 59,
+"q": 55,
 "s": [
 27,
-17,
+13,
 7,
 8
 ],
-"o": "Look for F☆☆☆☆, Japan’s best mark. Let new things stand in the open for some days.",
-"p": "For every 10 µg/m³ more formaldehyde, asthma in children was 10% more frequent. <span class=\"src\"><a href=\"https://doi.org/10.1111/ina.12657\" target=\"_blank\" rel=\"noopener\">Indoor Air 2020</a></span>",
-"b": "Observed, not a trial.",
+"o": "Look for F☆☆☆☆, Japan’s best mark, or for solid wood and second-hand pieces that are years old.",
+"p": "For every 10 µg/m³ more formaldehyde, the odds of asthma in children were 10 to 20% higher. <span class=\"src\"><a href=\"https://doi.org/10.1111/ina.12657\" target=\"_blank\" rel=\"noopener\">Indoor Air 2020</a> · <a href=\"https://doi.org/10.1371/journal.pone.0248258\" target=\"_blank\" rel=\"noopener\">PLoS One 2021</a></span>",
+"b": "Observed, not a trial. A few days of airing are not enough: some new boards gave off gas for months.",
 "t": "",
 "l": "",
 "y": null,
-"k": 0
+"k": 59
 },
 {
-"n": "Scent of real things",
-"e": "🍊",
-"d": "Air",
-"r": "bring",
-"q": 59,
+"n": "Curtains that block all light",
+"e": "🌙",
+"d": "Sleep",
+"r": "own",
+"q": 52,
 "s": [
-18,
+22,
 14,
-18,
-9
+9,
+7
 ],
-"o": "Orange peel, fresh herbs or flowers beside the bed, a new one each night.",
-"p": "Six trials with 302 people who trained their nose: slightly better memory and mood. <span class=\"src\"><a href=\"https://doi.org/10.1111/psyg.70093\" target=\"_blank\" rel=\"noopener\">Psychogeriatrics 2025</a></span>",
-"b": "The famous “226% better memory” comes from a trial with only 43 people. A diffuser at the desk made students answer faster and worse.",
-"t": "",
-"l": "",
-"y": 0,
-"k": 0
+"o": "Look first how dark the room already is. In a rented room try the mask for less.",
+"p": "One night with a lit room (100 lux) raised the pulse and made the body handle sugar worse the next morning. <span class=\"src\"><a href=\"https://doi.org/10.1073/pnas.2113290119\" target=\"_blank\" rel=\"noopener\">Proc Natl Acad Sci U S A 2022</a> · <a href=\"https://doi.org/10.1016/j.sleep.2021.05.038\" target=\"_blank\" rel=\"noopener\">Sleep Med 2021</a></span>",
+"b": "100 lux is a lamp left on. With weak light under 5 lux, 20 men slept as long as in full darkness and their sugar stayed the same.",
+"t": "IKEA ROSENMANDEL, 135 × 250 cm, a pair",
+"l": "https://www.ikea.com/jp/en/p/rosenmandel-block-out-curtains-1-pair-grey-with-heading-tape-40536245/",
+"y": 4999,
+"k": 63
 },
 {
 "n": "Medium-firm mattress",
 "e": "🛏️",
 "d": "Sleep",
 "r": "ask",
-"q": 55,
+"q": 51,
 "s": [
-27,
-18,
+26,
+15,
 7,
 3
 ],
-"o": "Lie on it for ten minutes before you pay for a month.",
-"p": "39 studies: medium-firm gives the best sleep and the straightest back. <span class=\"src\"><a href=\"https://doi.org/10.1186/s10195-021-00616-5\" target=\"_blank\" rel=\"noopener\">J Orthop Traumatol 2021</a></span>",
-"b": "The studies differ, and bodies do too.",
+"o": "Sleep on it for some nights before you pay for a month, or ask for the right to give it back.",
+"p": "39 studies: medium-firm gives the best sleep and the straightest back. <span class=\"src\"><a href=\"https://doi.org/10.1186/s10195-021-00616-5\" target=\"_blank\" rel=\"noopener\">J Orthop Traumatol 2021</a> · <a href=\"https://www.rti.org/sites/default/files/resources/rr-0016-1108-hogan.pdf\" target=\"_blank\" rel=\"noopener\">the shop test, 128 people</a></span>",
+"b": "Ten minutes in the shop tell you nothing: 128 people chose there no better than by chance.",
 "t": "",
 "l": "",
 "y": null,
-"k": 0
-},
-{
-"n": "Ventilation that brings the warmth back",
-"e": "🏠",
-"d": "Air",
-"r": "own",
-"q": 53,
-"s": [
-28,
-24,
-0,
-1
-],
-"o": "Ask for it when you build or buy: at least 30 m³ of fresh air an hour for each person.",
-"p": "A trial in the homes of children with asthma: more fresh air, and formaldehyde stayed under the limit. <span class=\"src\"><a href=\"https://doi.org/10.1111/ina.12181\" target=\"_blank\" rel=\"noopener\">Indoor Air 2015</a> · <a href=\"https://kyodonewsprwire.jp/release/202503276423\" target=\"_blank\" rel=\"noopener\">30 m³ for each person (Sekisui House)</a></span>",
-"b": "Only for your own house. Filters need changing.",
-"t": "",
-"l": "",
-"y": null,
-"k": 0
-},
-{
-"n": "Two or three real plants",
-"e": "🪴",
-"d": "Plants",
-"r": "ask",
-"q": 52,
-"s": [
-23,
-14,
-7,
-8
-],
-"o": "For the eyes and the hands, near the desk.",
-"p": "People in rooms with plants had a slightly lower blood pressure (2.5 points) and did better at school tests. <span class=\"src\"><a href=\"https://doi.org/10.3390/ijerph19127454\" target=\"_blank\" rel=\"noopener\">Int J Environ Res Public Health 2022</a></span>",
-"b": "They do not clean the air: you would need 10 to 1,000 plants on every square metre.",
-"t": "",
-"l": "",
-"y": null,
-"k": 0
-},
-{
-"n": "Filter for drinking water",
-"e": "🚰",
-"d": "Water",
-"r": "ask",
-"q": 49,
-"s": [
-19,
-12,
-12,
-6
-],
-"o": "Ask your water supplier for the last PFAS reading first.",
-"p": "Japan’s limit is 50 ng/L since April 2026. Some filters take it out, others hardly do. <span class=\"src\"><a href=\"https://doi.org/10.1016/j.scitotenv.2024.176764\" target=\"_blank\" rel=\"noopener\">Sci Total Environ 2024</a> · <a href=\"https://www.env.go.jp/content/000334172.pdf\" target=\"_blank\" rel=\"noopener\">the limit since April 2026 (environment ministry)</a></span>",
-"b": "An old filter can make the water worse.",
-"t": "Toray explains which cartridges are tested",
-"l": "https://www.torayvino.com/aqualike/contents/2407_pfas-measures.html",
-"y": null,
-"k": 0
+"k": 55
 },
 {
 "n": "Desk for standing and sitting",
 "e": "🧍",
 "d": "Movement",
 "r": "own",
-"q": 47,
+"q": 48,
 "s": [
-28,
+29,
 12,
 4,
 3
 ],
-"o": "Useful only with a reminder to change.",
-"p": "23 trials with 1,428 office workers: they sat clearly less. <span class=\"src\"><a href=\"https://doi.org/10.1186/s12966-023-01467-5\" target=\"_blank\" rel=\"noopener\">Int J Behav Nutr Phys Act 2023</a></span>",
-"b": "Less sitting was shown, better health was not. The walk is free.",
+"o": "Works by itself; a reminder to change makes it work better.",
+"p": "23 trials with 1,428 office workers: they sat clearly less. <span class=\"src\"><a href=\"https://doi.org/10.1186/s12966-023-01467-5\" target=\"_blank\" rel=\"noopener\">Int J Behav Nutr Phys Act 2023</a> · <a href=\"https://doi.org/10.1161/CIRCULATIONAHA.123.068564\" target=\"_blank\" rel=\"noopener\">Circulation 2024</a></span>",
+"b": "Less sitting was shown, better health was not: 271 people sat an hour less each day, and their blood pressure stayed the same. The walk is free.",
 "t": "IKEA TROTTEN, electric, 120 × 70 cm",
 "l": "https://www.ikea.com/jp/en/p/trotten-desk-sit-stand-electric-white-s99621878/",
 "y": 34990,
-"k": 0
+"k": 47
+},
+{
+"n": "Scent of real things",
+"e": "🍊",
+"d": "Air",
+"r": "bring",
+"q": 46,
+"s": [
+12,
+7,
+18,
+9
+],
+"o": "Orange peel, fresh herbs or flowers beside the bed. Do it for joy.",
+"p": "Six trials with 302 people who trained their nose every day: slightly better memory. <span class=\"src\"><a href=\"https://doi.org/10.1111/psyg.70093\" target=\"_blank\" rel=\"noopener\">Psychogeriatrics 2025</a> · <a href=\"https://doi.org/10.1002/alr.70290\" target=\"_blank\" rel=\"noopener\">Int Forum Allergy Rhinol 2026</a></span>",
+"b": "A peel beside the bed is no training; nobody has tested that. A second review found no clear gain in mood. A diffuser at the desk made students answer faster and worse.",
+"t": "",
+"l": "",
+"y": 0,
+"k": 59
+},
+{
+"n": "Ventilation that brings the warmth back",
+"e": "🏠",
+"d": "Air",
+"r": "own",
+"q": 45,
+"s": [
+26,
+18,
+0,
+1
+],
+"o": "Ask for it when you build or buy, together with the plan for changing its filters.",
+"p": "A trial in the homes of 83 children with asthma: fewer of them wheezed, and formaldehyde stayed under the limit. <span class=\"src\"><a href=\"https://doi.org/10.1111/ina.12181\" target=\"_blank\" rel=\"noopener\">Indoor Air 2015</a> · <a href=\"https://kyodonewsprwire.jp/release/202503276423\" target=\"_blank\" rel=\"noopener\">30 m³ for each person (Sekisui House)</a></span>",
+"b": "The number of days with symptoms did not clearly fall. Only for your own house.",
+"t": "",
+"l": "",
+"y": null,
+"k": 53
+},
+{
+"n": "Filter for drinking water",
+"e": "🚰",
+"d": "Water",
+"r": "ask",
+"q": 43,
+"s": [
+20,
+5,
+12,
+6
+],
+"o": "Ask your water supplier for the last PFAS reading first. If it is close to zero already, a filter changes little.",
+"p": "Japan’s limit is 50 ng/L since April 2026. Filters differ a lot: of the two kinds with the limit, one jug took out 97%, another about half. <span class=\"src\"><a href=\"https://doi.org/10.1016/j.scitotenv.2024.176764\" target=\"_blank\" rel=\"noopener\">Sci Total Environ 2024</a> · <a href=\"https://www.env.go.jp/content/000334172.pdf\" target=\"_blank\" rel=\"noopener\">the limit since April 2026 (environment ministry)</a> · <a href=\"https://www.frontiersin.org/journals/environmental-chemistry/articles/10.3389/fenvc.2024.1376079/full\" target=\"_blank\" rel=\"noopener\">jugs tested</a></span>",
+"b": "An old filter can make the water worse.",
+"t": "Toray explains which cartridges are tested",
+"l": "https://www.torayvino.com/aqualike/contents/2407_pfas-measures.html",
+"y": null,
+"k": 49
 },
 {
 "n": "Second window inside the first",
@@ -462,24 +442,44 @@
 "k": 43
 },
 {
+"n": "Two or three real plants",
+"e": "🪴",
+"d": "Plants",
+"r": "ask",
+"q": 42,
+"s": [
+17,
+10,
+7,
+8
+],
+"o": "For the eyes and the hands, near the desk.",
+"p": "In two small studies pupils had better grades in rooms with plants. <span class=\"src\"><a href=\"https://doi.org/10.3390/ijerph19127454\" target=\"_blank\" rel=\"noopener\">Int J Environ Res Public Health 2022</a></span>",
+"b": "Attention did not change. They do not clean the air: you would need 10 to 1,000 plants on every square metre. Corrected: “2.5 points lower blood pressure” stood here; that number was a statistical unit, not a blood pressure.",
+"t": "",
+"l": "",
+"y": null,
+"k": 52
+},
+{
 "n": "Living moss wall",
 "e": "🟢",
 "d": "Plants",
 "r": "own",
-"q": 27,
+"q": 10,
 "s": [
-12,
-13,
+5,
+3,
 0,
 2
 ],
 "o": "Lovely to look at. Keep it as a wish for your own house.",
-"p": "In a closed glass box of 27 litres, living moss removed all formaldehyde in three and a half hours. <span class=\"src\"><a href=\"https://discovery.ucl.ac.uk/id/eprint/10225084/\" target=\"_blank\" rel=\"noopener\">UCL 2026</a></span>",
-"b": "A room is a thousand times larger. Dried, preserved moss is no longer alive; it only softens the echo.",
+"p": "In a closed glass box of 27 litres, living moss removed the formaldehyde within three and a half to four and a half hours. <span class=\"src\"><a href=\"https://discovery.ucl.ac.uk/id/eprint/10225084/\" target=\"_blank\" rel=\"noopener\">UCL 2026</a> · <a href=\"https://www.mdpi.com/2071-1050/15/21/15625\" target=\"_blank\" rel=\"noopener\">the panels with mould</a></span>",
+"b": "A room is a thousand times larger, and nobody has tested one with people in it. In another study living moss panels got heavy mould in their first weeks. Dried moss is no longer alive; it only softens the echo.",
 "t": "",
 "l": "",
 "y": null,
-"k": 0
+"k": 27
 }
 ],
 "skip": [
@@ -568,7 +568,7 @@
 }
 ],
 "bag": {
-"yen": 4219,
-"eur": 24
+"yen": 220,
+"eur": 1
 }
 }
