@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1,684 food apps compared</title>
+<meta name="claude:search" content="Every food, calorie, recipe and shopping app found in Apple's stores in 51 languages: logo, install link, what it does, which features its store text names, ratings, and what happened when ten of them were opened by hand.">
+<style>
+:root{--mc-accent:#b3265e;--ink:#3a2733;--soft:#6d5563;--line:#f1d9e2;--mint:#1c6b55}
+*{box-sizing:border-box} button,input,select{font:inherit;color:inherit}
+body{margin:0;background:#fff7f4;color:var(--ink);font:17px/1.5 ui-rounded,"SF Pro Rounded","Hiragino Maru Gothic ProN",Nunito,"Segoe UI",system-ui,sans-serif}
+main{max-width:1320px;margin:0 auto;padding:16px 16px 70px}
+.top{display:flex;gap:16px;align-items:center;margin:6px 0 4px} .top svg{flex:none;width:84px;height:84px} h1{font-size:30px;line-height:1.15;margin:0} h2{font-size:22px;margin:34px 0 8px}
+.lead{font-size:18px;max-width:760px;margin:10px 0 0} .note{font-size:14px;color:var(--soft);max-width:760px} a{color:#a01f53}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 0} .facts div{background:#fff;border-radius:20px;padding:14px 16px;box-shadow:0 2px 10px #b3265e14} .facts b{display:block;font-size:28px;line-height:1.1;color:var(--mc-accent)} .facts span{font-size:15px;line-height:1.35;display:block}
+.bars{list-style:none;margin:10px 0 0;padding:0;columns:2;column-gap:20px} .bars li{break-inside:avoid;margin:0 0 6px}
+.bars button{width:100%;min-height:44px;display:grid;grid-template-columns:minmax(120px,210px) 1fr 52px 50px;gap:10px;align-items:center;border:2px solid transparent;border-radius:14px;background:#fff;padding:5px 12px;text-align:left;cursor:pointer} .bars button[aria-pressed=true]{border-color:var(--mc-accent);background:#ffe9f0}
+.bl{line-height:1.2;font-size:15px} .bt{height:12px;border-radius:99px;background:#f7e6ec} .bt i{display:block;height:12px;border-radius:99px;background:#e0638f} .bars b{text-align:right;font-variant-numeric:tabular-nums} .bars small{color:var(--soft);font-size:14px;text-align:right}
+.tests{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px} .tests li{background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 2px 10px #b3265e14} .tests span{display:block;font-size:15px;line-height:1.4;margin-top:2px}
+.bar{position:sticky;top:0;z-index:6;background:#fff7f4;padding:10px 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center} .bar input,.bar select{min-height:46px;border:2px solid var(--line);border-radius:99px;background:#fff;padding:6px 16px} .bar input{flex:1 1 230px;min-width:0} .bar select{max-width:230px}
+#say{font-size:15px;margin:2px 0 8px;min-height:22px} .lk{border:0;background:none;color:#a01f53;text-decoration:underline;min-height:44px;cursor:pointer}
+.mcbar{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:0 0 8px} .mcb{flex:none;min-height:44px;border-radius:999px;border:2px solid var(--mc-accent);background:#fff;color:var(--mc-accent);padding:6px 16px;font-size:15px;font-weight:800;cursor:pointer} .mcb[aria-pressed=true]{background:var(--mc-accent);color:#fff} #mchint{flex:1 1 240px;font-size:14px;line-height:1.4;color:var(--soft)}
+.wrap{overflow-x:auto;border-radius:20px;background:#fff;box-shadow:0 2px 12px #b3265e14} table{border-collapse:separate;border-spacing:0;width:100%;font-size:15px;line-height:1.35} th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)} th{background:#ffe4ec;font-size:14px;cursor:pointer;white-space:nowrap}
+th[aria-sort=ascending]::after{content:" ▲";font-size:11px} th[aria-sort=descending]::after{content:" ▼";font-size:11px}
+.c-no{width:52px;text-align:right;color:var(--soft);font-variant-numeric:tabular-nums} .c-app{min-width:230px} .c-get{min-width:178px} .c-does{min-width:210px} .c-special{min-width:210px} .c-feat{min-width:260px} .c-votes,.c-star,.c-langs{text-align:right;font-variant-numeric:tabular-nums} .c-land{min-width:120px} .c-hand{min-width:220px}
+.ap{display:flex;gap:10px;align-items:flex-start} .lg{flex:none;width:48px;height:48px;border-radius:12px;background-size:480px 480px;box-shadow:0 0 0 1px var(--line)} .ap b{display:block;line-height:1.25;overflow-wrap:anywhere} .ap small{color:var(--soft);font-size:13px;overflow-wrap:anywhere}
+.g{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;margin:0 4px 4px 0;border-radius:99px;background:var(--mint);color:#fff;font-weight:700;text-decoration:none} .g:hover,.g:focus-visible{background:#124a3a} .t{display:inline-block;border-radius:99px;background:#fdeef3;padding:2px 9px;margin:0 4px 4px 0;font-size:13px} .t.on{background:var(--mc-accent);color:#fff}
+#more{display:block;margin:16px auto 0;min-height:50px;border:0;border-radius:99px;background:var(--mc-accent);color:#fff;font-weight:800;padding:0 28px;cursor:pointer} :focus-visible{outline:3px solid #1c6b55;outline-offset:2px}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))} .bars{columns:1} h1{font-size:25px} .top svg{width:64px;height:64px} .bars button{grid-template-columns:minmax(0,1.3fr) minmax(40px,1fr) 46px 46px;gap:8px} .c-app{min-width:190px} .bar select{flex:1 1 130px;max-width:none}}
+@media(prefers-reduced-motion:no-preference){.top svg .w{animation:w 2.4s ease-in-out infinite;transform-origin:42px 70px} @keyframes w{50%{transform:rotate(3deg)}}}
+</style></head><body><main>
+<div class="top"><svg viewBox="0 0 84 84" role="img" aria-label="A small smiling dumpling"><g class="w"><path d="M8 54c0-22 15-38 34-38s34 16 34 38c0 13-15 18-34 18S8 67 8 54z" fill="#fff" stroke="#3a2733" stroke-width="3"/><path d="M23 27c3 5 5 8 5 13M35 18c2 6 2 10 1 15M49 18c-2 6-2 10-1 15M61 27c-3 5-5 8-5 13" fill="none" stroke="#e9b7c8" stroke-width="3" stroke-linecap="round"/><circle cx="31" cy="51" r="3.6" fill="#3a2733"/><circle cx="53" cy="51" r="3.6" fill="#3a2733"/><path d="M37 56c2 4 8 4 10 0" fill="none" stroke="#3a2733" stroke-width="3" stroke-linecap="round"/><ellipse cx="23" cy="58" rx="5" ry="3" fill="#f7a9c0"/><ellipse cx="61" cy="58" rx="5" ry="3" fill="#f7a9c0"/></g></svg>
+<h1>1,684 food apps, one table</h1></div>
+<p class="lead"><b>917 of them say that AI reads a photo of your plate, so a photo alone is nothing special any more.</b> Rare is what comes after it: 173 explain their number or show it as a range, and 185 ask about joy, taste or how you feel. 64 do the photo and the joy together.</p>
+<div class="facts"><div><b>1,057</b><span>use AI or a photo</span></div><div><b>8.3%</b><span>say that you need no account (139 apps)</span></div><div><b>24%</b><span>have friends or a community (396 apps)</span></div><div><b>1</b><span>name all four: plate photo, explained score, joy and community</span></div></div>
+
+<h2>What their store texts promise</h2>
+<p class="note">Tap a line to see only those apps. Tap a second one to see the apps that name both.</p>
+<ul class="bars" id="bars"><li><button type="button" data-f="P"><span class="bl">AI reads a plate photo</span><span class="bt"><i style="width:100.0%"></i></span><b>917</b><small>54%</small></button></li><li><button type="button" data-f="R"><span class="bl">recipes or meal plan</span><span class="bt"><i style="width:85.4%"></i></span><b>783</b><small>46%</small></button></li><li><button type="button" data-f="B"><span class="bl">barcode</span><span class="bt"><i style="width:73.1%"></i></span><b>670</b><small>40%</small></button></li><li><button type="button" data-f="S"><span class="bl">shopping help</span><span class="bt"><i style="width:49.3%"></i></span><b>452</b><small>27%</small></button></li><li><button type="button" data-f="E"><span class="bl">exercise or steps</span><span class="bt"><i style="width:48.5%"></i></span><b>445</b><small>26%</small></button></li><li><button type="button" data-f="F"><span class="bl">friends or community</span><span class="bt"><i style="width:43.2%"></i></span><b>396</b><small>24%</small></button></li><li><button type="button" data-f="G"><span class="bl">diabetes, allergy or illness</span><span class="bt"><i style="width:38.7%"></i></span><b>355</b><small>21%</small></button></li><li><button type="button" data-f="W"><span class="bl">water</span><span class="bt"><i style="width:35.2%"></i></span><b>323</b><small>19%</small></button></li><li><button type="button" data-f="V"><span class="bl">voice</span><span class="bt"><i style="width:33.8%"></i></span><b>310</b><small>18%</small></button></li><li><button type="button" data-f="L"><span class="bl">reads a label</span><span class="bt"><i style="width:30.5%"></i></span><b>280</b><small>17%</small></button></li><li><button type="button" data-f="T"><span class="bl">typed text, AI counts</span><span class="bt"><i style="width:29.0%"></i></span><b>266</b><small>16%</small></button></li><li><button type="button" data-f="M"><span class="bl">menu or restaurant</span><span class="bt"><i style="width:28.8%"></i></span><b>264</b><small>16%</small></button></li><li><button type="button" data-f="N"><span class="bl">vitamins and minerals</span><span class="bt"><i style="width:21.7%"></i></span><b>199</b><small>12%</small></button></li><li><button type="button" data-f="J"><span class="bl">joy, taste or mood</span><span class="bt"><i style="width:20.2%"></i></span><b>185</b><small>11%</small></button></li><li><button type="button" data-f="X"><span class="bl">score explained</span><span class="bt"><i style="width:18.9%"></i></span><b>173</b><small>10%</small></button></li><li><button type="button" data-f="K"><span class="bl">works offline or stays on the phone</span><span class="bt"><i style="width:18.8%"></i></span><b>172</b><small>10%</small></button></li><li><button type="button" data-f="I"><span class="bl">fasting timer</span><span class="bt"><i style="width:18.6%"></i></span><b>171</b><small>10%</small></button></li><li><button type="button" data-f="Z"><span class="bl">no advertising</span><span class="bt"><i style="width:17.0%"></i></span><b>156</b><small>9.3%</small></button></li><li><button type="button" data-f="O"><span class="bl">no account needed</span><span class="bt"><i style="width:15.2%"></i></span><b>139</b><small>8.3%</small></button></li><li><button type="button" data-f="H"><span class="bl">AI coach to ask</span><span class="bt"><i style="width:14.5%"></i></span><b>133</b><small>7.9%</small></button></li><li><button type="button" data-f="Q"><span class="bl">keeps meal photos</span><span class="bt"><i style="width:8.6%"></i></span><b>79</b><small>4.7%</small></button></li></ul>
+
+<h2>Ten apps opened by hand</h2>
+<p>One bar of chocolate, two answers: Bitepal gave it 40 points and Nourish 66. Its label says 385 kcal, 38 g sugar and 15 g saturated fat, a whole day’s worth. The screens we saw did not mention that.</p>
+<ul class="tests"><li><b>Fud AI</b><span>asks for goal, height and weight before it helps.</span></li><li><b>Kalori</b><span>asks many questions first.</span></li><li><b>Cal AI</b><span>asks many questions first; height has to be entered.</span></li><li><b>食卡卡</b><span>asks questions first.</span></li><li><b>MyFitnessPal</b><span>paid trial opened before the first photo was read.</span></li><li><b>Bitepal</b><span>waiting screen &#x27;Personalizing your plan&#x27;; read 385 kcal right from a chocolate label; score 40; macros, protein, fibre, tips and awards locked.</span></li><li><b>薄荷健康 (Boohee)</b><span>phone number and SMS code first, or WeChat, Douyin, Weibo, Apple; then asks for the number again (can be skipped).</span></li><li><b>CalScan</b> (probably)<span>asks for gender as a start question.</span></li><li><b>Nourish</b><span>plan screen, then a full screen &#x27;Analyzing your food&#x27; that blocks the app; score 66 for the same chocolate; feed, follow, levels, helper to ask; commenting only after inviting one friend.</span></li><li><b>Calorie Diary (Dimo, Thailand)</b><span>age, height, weight and goal weight have to be typed before it works; cute design, the owner&#x27;s model for the look.</span></li></ul>
+
+<h2 id="table">The table</h2>
+<div class="bar"><input id="q" type="search" placeholder="Search a name, a maker or a word" aria-label="Search"><select id="lang" aria-label="Language of the search"><option value="">All languages</option></select><select id="kind" aria-label="Kind of app"><option value="AB">Food apps</option><option value="A">With AI or photo</option><option value="B">Without AI or photo</option><option value="C">Sport and health with a food part</option></select></div>
+<p id="say" role="status"></p>
+<div class="mcbar"><button id="mcbtn" type="button" class="mcb" aria-pressed="false">⇄ Move columns</button><button id="mcreset" type="button" class="lk" hidden>Reset order</button><span id="mchint" hidden></span></div>
+<div class="wrap" tabindex="0" role="region" aria-label="Table of food apps"><table id="t"><thead></thead><tbody></tbody></table></div>
+<button id="more" type="button">Show 50 more</button>
+
+<h2>How this was made</h2>
+<p class="note">On 28 and 29 December 2026, 200 searches in Apple’s stores in 51 languages, together with earlier lists, found 6,729 apps. From these, the 2,080 that looked closest to food were read: an AI read the start of each store text and noted what the app does, then a word search in many languages went through the complete text and added the features named further down. A feature counts when the maker’s own text names it; only the apps marked “opened by hand” were tried. To check the reading, 45 random apps were compared with their store texts on 29 December: the kind of app was right for 44, two features were missing (the word search was added after that) and five were doubtful. 2,887 more are being read right now and will join the table.</p>
+<p class="note">An app can do more than its text names. Ratings are the sum over the stores where the app was found; “strongest in” is the store with the most ratings. 123 finds had nothing to do with food and were left out. 273 sport and health apps with a food part are in the last choice of the menu above the table.</p>
+<p class="note">Android buttons (509 apps) appear only when Google Play has the same app under the same package name with the same name or maker; an app without the button may still exist there under another name. Each search shows at most the first 50 finds, in the American and British stores the first 200, so small apps can be missing. Logos belong to their makers and are used only to name the app.</p>
+</main>
+<script src="apps.js"></script>
+<script>/*! Movable columns 1.0 · drag a column name to a new place. No dependencies.
+ * Phones and tablets: tap the toggle button, then drag a column name, or tap one name and then tap where it should go.
+ * Computers: drag a column name with the mouse any time; a plain click still does what it did before (for example, sort).
+ * Keyboard: in move mode, focus a column name and press Left/Right (Home/End); Enter or Space picks and places.
+ * The order is kept in this browser (localStorage) under opt.storageKey.
+ *
+ * MovableColumns(table, {
+ *   button, reset, hint, hintText,   elements: the toggle button, a "reset order" button, the hint box and its text node
+ *   storageKey,                      where the order is kept (leave out to keep nothing)
+ *   labels,                          {off, on, idle, pick, moved, reset}; {c} = column name, {i} = place, {n} = count
+ *   key(th),                         stable column id (default: data-key, data-k, then the header text)
+ *   natural,                         the first order of the column ids (default: as the header shows them now)
+ *   apply(order),                    DATA MODE: the page re-renders its own columns in this order, using
+ *                                    .arrange(list, keyFn) while rendering. Leave out for DOM MODE: the component
+ *                                    moves the cells of every row itself, also after the page re-renders rows.
+ *   scroller,                        the element that scrolls sideways (default: nearest overflow-x auto/scroll)
+ *   onChange(order), mouseDrag       mouseDrag: false turns off mouse dragging outside move mode
+ * }) -> {arrange, order, set, reset, toggle, isOn}
+ * DOM mode moves cells by position, so the page must always render the same set of columns; rows whose cell count
+ * differs from the header (for example a detail row with colspan) are left alone.
+ */
+(function (w) {
+  'use strict';
+  var CSS = [
+    '.mc-on thead th,.mc-on thead td{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;cursor:grab;box-shadow:inset 0 0 0 2px var(--mc-accent,#d6336c)}',
+    '.mc-on thead th::before,.mc-on thead td::before{content:"\\22EE\\22EE";letter-spacing:-.3em;margin-right:.55em;opacity:.55;font-weight:400}',
+    '.mc-on thead .mc-picked{background:var(--mc-accent,#d6336c)!important;color:#fff!important}',
+    'html.mc-dragging,html.mc-dragging *{cursor:grabbing!important;-webkit-user-select:none!important;user-select:none!important}',
+    '.mc-src{opacity:.3}',
+    '.mc-ghost{position:fixed;z-index:2147483646;pointer-events:none;padding:6px 12px;border-radius:999px;background:var(--mc-accent,#d6336c);color:#fff;font:700 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.28);transform:translate(-50%,-150%);white-space:nowrap}',
+    '.mc-line{position:fixed;z-index:2147483645;pointer-events:none;width:4px;margin-left:-2px;border-radius:2px;background:var(--mc-accent,#d6336c);box-shadow:0 0 0 2px rgba(255,255,255,.75)}',
+    '.mc-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}'
+  ].join('');
+  var LABELS = {
+    off: '\u21C4 Move columns',
+    on: '\u2713 Done',
+    idle: 'Drag a column name to a new place, or tap one and then tap where it should go.',
+    pick: 'Now tap where \u201C{c}\u201D should go. Tap it again to cancel.',
+    moved: '\u201C{c}\u201D is now column {i} of {n}.',
+    reset: 'Columns are back in their first order.'
+  };
+  function fmt(s, o) { return String(s).replace(/\{(\w)\}/g, function (m, k) { return o[k] != null ? o[k] : m; }); }
+  function same(a, b) { if (a.length !== b.length) return false; for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false; return true; }
+
+  function MovableColumns(table, opt) {
+    opt = opt || {};
+    var doc = table.ownerDocument, win = doc.defaultView, L = {}, k;
+    for (k in LABELS) L[k] = LABELS[k];
+    if (opt.labels) for (k in opt.labels) L[k] = opt.labels[k];
+    if (!doc.getElementById('mc-css')) { var css = doc.createElement('style'); css.id = 'mc-css'; css.textContent = CSS; doc.head.appendChild(css); }
+
+    function label(th) { return (th.getAttribute('data-label') || th.textContent || '').replace(/[\u25B2\u25BC\u25B3\u25BD\u2191\u2193\u21C5\u21F5]/g, '').replace(/\s+/g, ' ').trim(); }
+    var keyOf = opt.key || function (th) { return th.getAttribute('data-key') || th.getAttribute('data-k') || label(th); };
+    function headRow() { var h = table.tHead; return h && h.rows.length ? h.rows[h.rows.length - 1] : null; }
+    function headCells() { var r = headRow(); return r ? [].slice.call(r.cells) : []; }
+    function keysNow() { return headCells().map(function (c) { return String(keyOf(c)); }); }
+    function isHead(el) { var c = el && el.closest ? el.closest('th,td') : null, r = headRow(); return c && r && c.parentNode === r ? c : null; }
+    function findScroller() {
+      for (var p = table.parentElement; p && p !== doc.body && p !== doc.documentElement; p = p.parentElement) {
+        var o = win.getComputedStyle(p).overflowX; if (o === 'auto' || o === 'scroll') return p;
+      }
+      return null;
+    }
+
+    var dataMode = typeof opt.apply === 'function';
+    var natural = (opt.natural || keysNow()).map(String);
+    var order = load() || natural.slice();
+    var scroller = opt.scroller || findScroller();
+    var on = false, picked = null, drag = null, ghost = null, line = null, raf = 0, eatUntil = 0, mo = null;
+    var live = doc.createElement('div'); live.className = 'mc-sr'; live.setAttribute('aria-live', 'polite'); doc.body.appendChild(live);
+
+    function fix(list) { // known ids only, once each; missing ids go back next to their first neighbour
+      var out = [], seen = {}, i, x;
+      for (i = 0; i < list.length; i++) { x = String(list[i]); if (natural.indexOf(x) >= 0 && !seen[x]) { seen[x] = 1; out.push(x); } }
+      for (i = 0; i < natural.length; i++) { x = natural[i]; if (!seen[x]) { out.splice(i ? out.indexOf(natural[i - 1]) + 1 : 0, 0, x); seen[x] = 1; } }
+      return out;
+    }
+    function load() {
+      if (!opt.storageKey) return null;
+      try { var v = JSON.parse(win.localStorage.getItem(opt.storageKey) || 'null'); return Array.isArray(v) ? fix(v) : null; } catch (e) { return null; }
+    }
+    function save() {
+      if (!opt.storageKey) return;
+      try { if (same(order, natural)) win.localStorage.removeItem(opt.storageKey); else win.localStorage.setItem(opt.storageKey, JSON.stringify(order)); } catch (e) { /* storage can be off; the order then lasts for this visit */ }
+    }
+    function arrange(list, kf) {
+      kf = kf || function (x) { return x; };
+      var pos = {}, i; for (i = 0; i < order.length; i++) pos[order[i]] = i;
+      return list.map(function (x, j) { return [x, j]; }).sort(function (a, b) {
+        var A = pos[String(kf(a[0]))], B = pos[String(kf(b[0]))];
+        return (A == null ? 1e9 + a[1] : A) - (B == null ? 1e9 + b[1] : B);
+      }).map(function (p) { return p[0]; });
+    }
+    function merge(vis) { // the columns on screen take this order; columns not on screen keep their places
+      var inVis = {}, i, j = 0, out = [];
+      for (i = 0; i < vis.length; i++) inVis[vis[i]] = 1;
+      for (i = 0; i < order.length; i++) out.push(inVis[order[i]] && j < vis.length ? vis[j++] : order[i]);
+      return fix(out);
+    }
+
+    function applyDom() {
+      var hr = headRow(); if (!hr) return;
+      var n = hr.cells.length, S = order.join('\u0001'), rows = table.rows, i, j;
+      for (i = 0; i < rows.length; i++) {
+        var r = rows[i]; if (r.__mc === S) continue;
+        var c = r.cells; if (c.length !== n) continue;
+        var wide = false; for (j = 0; j < n; j++) if (c[j].colSpan > 1) { wide = true; break; }
+        if (wide) continue;
+        var cur;
+        if (r.__mc) cur = r.__mc.split('\u0001');
+        else if (r.parentNode === table.tHead) { cur = []; for (j = 0; j < n; j++) cur.push(String(keyOf(c[j]))); }
+        else cur = natural;
+        if (cur.length !== n) continue;
+        var map = {}; for (j = 0; j < n; j++) map[cur[j]] = c[j];
+        var want = arrange(cur), f = doc.createDocumentFragment();
+        for (j = 0; j < want.length; j++) f.appendChild(map[want[j]]);
+        r.appendChild(f); r.__mc = S;
+      }
+      if (mo) mo.takeRecords();
+    }
+    function render() { if (dataMode) opt.apply(order.slice()); else applyDom(); decorate(); }
+    function decorate() {
+      var cs = headCells();
+      for (var i = 0; i < cs.length; i++) {
+        var th = cs[i];
+        if (on) { if (!th.hasAttribute('tabindex')) { th.setAttribute('tabindex', '0'); th.__mcTab = 1; } }
+        else if (th.__mcTab) { th.removeAttribute('tabindex'); th.__mcTab = 0; }
+        th.classList.toggle('mc-picked', on && picked !== null && String(keyOf(th)) === picked);
+      }
+      if (opt.reset) opt.reset.hidden = same(order, natural);
+    }
+    function hint(t) { if (opt.hintText) opt.hintText.textContent = t || ''; }
+    function say(t) { live.textContent = ''; win.setTimeout(function () { live.textContent = t; }, 40); }
+    function set(next, moved) {
+      next = fix(next);
+      if (same(next, order)) { decorate(); return; }
+      order = next; save(); render();
+      if (moved != null) {
+        var ks = keysNow(), i = ks.indexOf(moved), th = headCells()[i];
+        var msg = fmt(L.moved, { c: th ? label(th) : moved, i: i + 1, n: ks.length });
+        say(msg); if (on) hint(msg);
+      }
+      if (opt.onChange) opt.onChange(order.slice());
+    }
+    function reset() {
+      picked = null;
+      if (!same(order, natural)) { order = natural.slice(); save(); render(); if (opt.onChange) opt.onChange(order.slice()); }
+      say(L.reset); if (on) hint(L.reset);
+    }
+    function toggle(v) {
+      on = v === undefined ? !on : !!v; picked = null;
+      table.classList.toggle('mc-on', on);
+      if (opt.button) { opt.button.setAttribute('aria-pressed', String(on)); opt.button.textContent = on ? L.on : L.off; }
+      if (opt.hint) opt.hint.hidden = !on;
+      hint(on ? L.idle : ''); decorate(); if (on) say(L.idle);
+    }
+    function tap(th) {
+      var k = String(keyOf(th));
+      if (picked === null) { picked = k; decorate(); var m = fmt(L.pick, { c: label(th) }); hint(m); say(m); return; }
+      if (picked === k) { picked = null; decorate(); hint(L.idle); return; }
+      var ks = keysNow(), a = ks.indexOf(picked), b = ks.indexOf(k), moving = picked;
+      picked = null;
+      if (a < 0 || b < 0) { decorate(); hint(L.idle); return; }
+      ks.splice(a, 1); ks.splice(b, 0, moving); set(merge(ks), moving);
+    }
+    function refocus(k) {
+      win.setTimeout(function () {
+        var cs = headCells();
+        for (var i = 0; i < cs.length; i++) if (String(keyOf(cs[i])) === k) {
+          if (!cs[i].hasAttribute('tabindex')) { cs[i].setAttribute('tabindex', '0'); cs[i].__mcTab = 1; }
+          try { cs[i].focus({ preventScroll: true }); cs[i].scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) { cs[i].focus(); }
+          break;
+        }
+      }, 0);
+    }
+
+    // dragging
+    function box() {
+      if (scroller) { var r = scroller.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom }; }
+      return { l: 0, r: win.innerWidth, t: 0, b: win.innerHeight };
+    }
+    function mark(d, v) {
+      var n = headCells().length, rows = table.rows;
+      for (var i = 0; i < rows.length; i++) { var c = rows[i].cells; if (c.length === n && c[d.from]) c[d.from].classList.toggle('mc-src', v); }
+    }
+    function start(d) {
+      d.from = keysNow().indexOf(d.key); if (d.from < 0) return false;
+      d.go = true; picked = null; decorate();
+      try { d.th.setPointerCapture(d.id); } catch (e) { /* older browsers */ }
+      doc.documentElement.classList.add('mc-dragging'); mark(d, true);
+      ghost = doc.createElement('div'); ghost.className = 'mc-ghost'; ghost.textContent = label(d.th); doc.body.appendChild(ghost);
+      line = doc.createElement('div'); line.className = 'mc-line'; doc.body.appendChild(line);
+      raf = win.requestAnimationFrame(tick);
+      return true;
+    }
+    function place(d) {
+      ghost.style.left = d.x + 'px'; ghost.style.top = d.y + 'px';
+      var cs = headCells(), o = [], i;
+      for (i = 0; i < cs.length; i++) if (i !== d.from) o.push(cs[i].getBoundingClientRect());
+      if (!o.length) return;
+      var t = 0; for (i = 0; i < o.length; i++) if (d.x > o[i].left + o[i].width / 2) t = i + 1;
+      d.to = t;
+      var b = box(), tb = table.getBoundingClientRect(), x = t === 0 ? o[0].left : o[t - 1].right;
+      x = Math.max(b.l + 2, Math.min(b.r - 2, x));
+      var top = Math.max(b.t, tb.top, 0), bot = Math.min(b.b, tb.bottom, win.innerHeight);
+      line.style.left = x + 'px'; line.style.top = top + 'px'; line.style.height = Math.max(0, bot - top) + 'px';
+    }
+    function tick() {
+      if (!drag || !drag.go) return;
+      var b = box(), z = Math.min(56, (b.r - b.l) / 4), v = 0;
+      if (drag.x < b.l + z) v = -Math.min(40, Math.ceil((b.l + z - drag.x) / z * 14));
+      else if (drag.x > b.r - z) v = Math.min(40, Math.ceil((drag.x - (b.r - z)) / z * 14));
+      if (v) { if (scroller) scroller.scrollLeft += v; else win.scrollBy(v, 0); place(drag); }
+      raf = win.requestAnimationFrame(tick);
+    }
+    function finish(d, commit) {
+      win.cancelAnimationFrame(raf); mark(d, false); doc.documentElement.classList.remove('mc-dragging');
+      if (ghost) ghost.remove(); if (line) line.remove(); ghost = line = null;
+      try { d.th.releasePointerCapture(d.id); } catch (e) { /* already released */ }
+      if (commit && d.to >= 0) { var ks = keysNow(), m = ks.splice(d.from, 1)[0]; ks.splice(d.to, 0, m); set(merge(ks), m); }
+    }
+    function down(e) {
+      var th = isHead(e.target); if (!th || drag) return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      if (!on) {
+        if (e.pointerType !== 'mouse' || opt.mouseDrag === false) return;
+        if (e.target.closest('a,button,input,select,textarea,label')) return;
+      }
+      drag = { id: e.pointerId, th: th, key: String(keyOf(th)), x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY, go: false, from: -1, to: -1 };
+    }
+    function move(e) {
+      var d = drag; if (!d || e.pointerId !== d.id) return;
+      d.x = e.clientX; d.y = e.clientY;
+      if (!d.go) {
+        var dx = Math.abs(d.x - d.x0), dy = Math.abs(d.y - d.y0);
+        if (dx < 6 && dy < 6) return;
+        if (!on && dy > dx) return;               // the mouse moves a column only when it goes sideways
+        if (!start(d)) { drag = null; return; }
+      }
+      place(d);
+    }
+    function up(e) {
+      var d = drag; if (!d || e.pointerId !== d.id) return;
+      drag = null;
+      if (d.go) { finish(d, e.type === 'pointerup'); eatUntil = Date.now() + 1500; } // eat only the click this drag makes
+      else if (on && e.type === 'pointerup') tap(d.th);
+    }
+    function key(e) {
+      if (!on) return;
+      var th = isHead(e.target); if (!th) return;
+      var k = String(keyOf(th)), ks = keysNow(), i = ks.indexOf(k), j = i;
+      switch (e.key) {
+        case 'ArrowLeft': j = i - 1; break;
+        case 'ArrowRight': j = i + 1; break;
+        case 'Home': j = 0; break;
+        case 'End': j = ks.length - 1; break;
+        case 'Enter': case ' ': e.preventDefault(); tap(th); refocus(k); return;
+        case 'Escape': if (picked !== null) { picked = null; decorate(); hint(L.idle); } return;
+        default: return;
+      }
+      e.preventDefault();
+      if (j < 0 || j >= ks.length || j === i) return;
+      ks.splice(i, 1); ks.splice(j, 0, k); set(merge(ks), k); refocus(k);
+    }
+
+    if (opt.button) opt.button.addEventListener('click', function () { toggle(); });
+    if (opt.reset) opt.reset.addEventListener('click', reset);
+    table.addEventListener('pointerdown', down);
+    table.addEventListener('keydown', key);
+    doc.addEventListener('pointermove', move);
+    doc.addEventListener('pointerup', up);
+    doc.addEventListener('pointercancel', up);
+    doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drag && drag.go) { var d = drag; drag = null; finish(d, false); } });
+    win.addEventListener('blur', function () { var d = drag; drag = null; if (d && d.go) finish(d, false); });
+    doc.addEventListener('pointerdown', function () { eatUntil = 0; }, true); // a new press is never eaten
+    win.addEventListener('click', function (e) { // in move mode, and the click a drag leaves behind, must not sort
+      if (!isHead(e.target)) return;
+      if (on || Date.now() < eatUntil) { eatUntil = 0; e.preventDefault(); e.stopImmediatePropagation(); }
+    }, true);
+    if (w.MutationObserver) { mo = new MutationObserver(function () { if (!dataMode) applyDom(); decorate(); }); mo.observe(table, { childList: true, subtree: true }); }
+    if (!dataMode) applyDom();
+    toggle(false);
+
+    return {
+      arrange: arrange,
+      order: function () { return order.slice(); },
+      set: function (o) { set(o, null); },
+      reset: reset,
+      toggle: toggle,
+      isOn: function () { return on; }
+    };
+  }
+  w.MovableColumns = MovableColumns;
+})(window);</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},A=window.APPS,L=window.LET,G=window.LANGS,C=window.LANDS,on=[],n=50,sort=['no',1],MC=null;
+var E=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})},num=function(v){return v.toLocaleString('en-US')};
+A.forEach(function(a,i){a.no=i+1;a.find=(a[1]+' '+a[2]+' '+a[5]+' '+a[6]).toLowerCase()});
+var COLS=[
+['no','#',function(a){return a.no},function(a){return a.no}],
+['app','App',function(a){var i=a.no-1,s=i%100;return '<div class="ap"><span class="lg" role="img" aria-label="'+E(a[1])+' logo" style="background-image:url(logos'+Math.floor(i/100)+'.webp);background-position:-'+(s%10*48)+'px -'+(Math.floor(s/10)*48)+'px"></span><span><b>'+E(a[1])+'</b><small>'+E(a[2])+'</small></span></div>'},function(a){return a[1].toLowerCase()}],
+['get','Get it',function(a){return '<a class="g" href="https://apps.apple.com/'+a[10]+'/app/id'+a[0]+'">iPhone</a>'+(a[13]?'<a class="g" href="https://play.google.com/store/apps/details?id='+encodeURIComponent(a[13])+'">Android</a>':'')+(a[12]?'<br><small>'+E(a[12])+' to install</small>':'')},function(a){return a[13]?0:1}],
+['does','What it does',function(a){return E(a[5])},function(a){return a[5].toLowerCase()}],
+['special','What most others do not have',function(a){return a[6]?E(a[6]):'<span class="note">nothing named</span>'},function(a){return a[6]?a[6].toLowerCase():'~'}],
+['feat','Features named',function(a){return a[4].split('').map(function(c){return '<span class="t'+(on.indexOf(c)>=0?' on':'')+'">'+L[c]+'</span>'}).join('')||'<span class="note">none</span>'},function(a){return -a[4].length}],
+['votes','Ratings',function(a){return num(a[7])},function(a){return -a[7]}],
+['star','Stars',function(a){return a[7]?a[8].toFixed(1):'–'},function(a){return -a[8]}],
+['land','Strongest in',function(a){return C[a[10]]},function(a){return C[a[10]]}],
+['langs','Languages',function(a){return a[9]||'–'},function(a){return -a[9]}],
+['upd','Updated',function(a){return a[11]},function(a){return a[11]?-(+a[11].replace('-','')):0}],
+['hand','Opened by hand',function(a){return a[15]?E(a[15]):'<span class="note">not yet</span>'},function(a){return a[15]?0:1}]];
+var cols=function(){return MC?MC.arrange(COLS,function(c){return c[0]}):COLS},key={};COLS.forEach(function(c){key[c[0]]=c});
+function rows(){var q=$('q').value.toLowerCase().trim().split(/\s+/).filter(Boolean),k=$('kind').value,g=$('lang').value;return A.filter(function(a){return k.indexOf(a[3])>=0&&(g===''||a[16].indexOf(+g)>=0)&&on.every(function(c){return a[4].indexOf(c)>=0})&&q.every(function(w){return a.find.indexOf(w)>=0})}).sort(function(x,y){var f=key[sort[0]][3],p=f(x),r=f(y);return (p<r?-1:p>r?1:x.no-y.no)*(p===r?1:sort[1])})}
+function draw(){var R=rows(),K=cols();
+$('t').tHead.innerHTML='<tr>'+K.map(function(c){return '<th class="c-'+c[0]+'" data-k="'+c[0]+'" scope="col"'+(sort[0]===c[0]?' aria-sort="'+(sort[1]>0?'ascending':'descending')+'"':'')+'>'+c[1]+'</th>'}).join('')+'</tr>';
+$('t').tBodies[0].innerHTML=R.slice(0,n).map(function(a){return '<tr>'+K.map(function(c){return '<td class="c-'+c[0]+'">'+c[2](a)+'</td>'}).join('')+'</tr>'}).join('');
+$('say').innerHTML='<b>'+num(R.length)+(R.length===1?' app':' apps')+'</b>'+(on.length?' that name '+on.map(function(c){return L[c]}).join(' and '):'')+(on.length||$('q').value||$('lang').value?' <button type="button" class="lk" id="clear">Show all again</button>':'. The first ones are closest to an app that joins photo, explained score, joy and community.');
+$('more').hidden=R.length<=n;$('more').textContent='Show '+Math.min(50,R.length-n)+' more';
+[].forEach.call($('bars').querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',on.indexOf(b.dataset.f)>=0)})}
+G.forEach(function(g,i){var o=document.createElement('option');o.value=i;o.textContent=g;$('lang').appendChild(o)});
+$('bars').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var i=on.indexOf(b.dataset.f);if(i>=0)on.splice(i,1);else on.push(b.dataset.f);n=50;draw();if(i<0)$('table').scrollIntoView()});
+$('q').addEventListener('input',function(){n=50;draw()});$('lang').addEventListener('change',function(){n=50;draw()});$('kind').addEventListener('change',function(){n=50;draw()});
+$('say').addEventListener('click',function(e){if(e.target.id!=='clear')return;on=[];$('q').value='';$('lang').value='';n=50;draw()});
+$('more').addEventListener('click',function(){n+=50;draw()});
+$('t').addEventListener('click',function(e){var th=e.target.closest('th');if(!th)return;var k=th.dataset.k;sort=sort[0]===k?[k,-sort[1]]:[k,1];draw()});
+draw();
+MC=MovableColumns($('t'),{natural:COLS.map(function(c){return c[0]}),key:function(th){return th.dataset.k},storageKey:'food-apps.columns.v1',button:$('mcbtn'),reset:$('mcreset'),hint:$('mchint'),hintText:$('mchint'),scroller:$('t').parentElement,apply:draw});draw();
+})();
+</script></body></html>
