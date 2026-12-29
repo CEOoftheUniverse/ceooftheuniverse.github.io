@@ -2,156 +2,64 @@
 "date": "2026-12-29",
 "things": [
 {
-"n": "Earplugs for the night",
-"e": "👂",
-"d": "Quiet",
-"r": "bring",
-"q": 90,
-"s": [
-32,
-28,
-20,
-10
-],
-"o": "Roll them thin, pull the ear up, put them in. One new pair every few nights.",
-"p": "25 adults slept seven nights in a laboratory with traffic noise. Earplugs took away nearly all of the harm to sleep. <span class=\"src\"><a href=\"https://doi.org/10.1093/sleep/zsag001\" target=\"_blank\" rel=\"noopener\">Sleep 2026</a></span>",
-"b": "At 65 dB, a loud road right at the pillow, they began to fail. They do not stop deep hum.",
-"t": "Daiso, 4 pairs",
-"l": "https://jp.daisonet.com/products/4550480062983",
-"y": 110
-},
-{
 "n": "Walk before you think",
 "e": "🚶",
 "d": "Movement",
 "r": "free",
-"q": 90,
+"q": 86,
 "s": [
-32,
-28,
+34,
+22,
 20,
 10
 ],
-"o": "Ten minutes outside, then write the ideas down at once.",
-"p": "In four experiments, 81% of the people had more new ideas while they walked. Outside gave the best ones. <span class=\"src\"><a href=\"https://doi.org/10.1037/a0036577\" target=\"_blank\" rel=\"noopener\">J Exp Psychol Learn Mem Cogn 2014</a></span>",
-"b": "It opens ideas. For choosing the one right answer it helped only 23%.",
+"o": "Ten minutes, indoors or outdoors, then write the ideas down at once.",
+"p": "23 studies together: walking clearly helps people to have more ideas. Outdoors was not clearly better than indoors. <span class=\"src\"><a href=\"https://doi.org/10.1037/a0036577\" target=\"_blank\" rel=\"noopener\">J Exp Psychol Learn Mem Cogn 2014</a> · <a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0347878\" target=\"_blank\" rel=\"noopener\">PLOS One 2026, 23 studies</a></span>",
+"b": "For finding the one right answer there was no clear gain. The famous 81% is the share of people who did better in one of the tasks.",
 "t": "",
 "l": "",
-"y": 0
+"y": 0,
+"k": 90
+},
+{
+"n": "Earplugs for the night",
+"e": "👂",
+"d": "Quiet",
+"r": "bring",
+"q": 84,
+"s": [
+30,
+24,
+20,
+10
+],
+"o": "Roll them thin, pull the ear up, put them in. One new pair every few nights.",
+"p": "25 adults slept seven nights in a laboratory with traffic noise. Earplugs took away nearly all of the harm to sleep. <span class=\"src\"><a href=\"https://doi.org/10.1093/sleep/zsag001\" target=\"_blank\" rel=\"noopener\">Sleep 2026</a> · <a href=\"https://doi.org/10.1111/ijn.13016\" target=\"_blank\" rel=\"noopener\">intensive care trial 2021</a></span>",
+"b": "At 65 dB, a loud road right at the pillow, they began to fail. For 107 patients in intensive care, earplugs alone changed nothing that could be measured.",
+"t": "Daiso, 4 pairs",
+"l": "https://jp.daisonet.com/products/4550480062983",
+"y": 110,
+"k": 90
 },
 {
 "n": "Air purifier with a real filter",
 "e": "🌬️",
 "d": "Air",
 "r": "have",
-"q": 86,
+"q": 78,
 "s": [
-36,
-23,
+33,
+18,
 20,
 7
 ],
-"o": "Many furnished rentals have one. Switch it on, let it run all night on the quiet step, and look at the date of the filter.",
-"p": "With blood pressure from 120 upwards, one month of filtering lowered it by 3 points (154 people). In a small trial sleep was 12 minutes longer. <span class=\"src\"><a href=\"https://doi.org/10.1016/j.jacc.2025.06.037\" target=\"_blank\" rel=\"noopener\">J Am Coll Cardiol 2025</a> · <a href=\"https://doi.org/10.1111/jsr.13782\" target=\"_blank\" rel=\"noopener\">J Sleep Res 2023</a></span>",
-"b": "Nothing changed for people with lower blood pressure. It catches dust, not CO₂ and not every gas.",
+"o": "Many furnished rentals have one. Let it run all night on the quiet step, and look at the date of the filter.",
+"p": "17 trials with about 880 people: blood pressure 2.4 points lower on average. It cleans dust very well: 1.3 instead of 8.3 µg/m³ of fine dust in the bedroom of the newest trial. <span class=\"src\"><a href=\"https://doi.org/10.1016/j.ecoenv.2023.115227\" target=\"_blank\" rel=\"noopener\">Ecotoxicol Environ Saf 2023</a> · <a href=\"https://doi.org/10.1016/j.jacc.2025.06.037\" target=\"_blank\" rel=\"noopener\">J Am Coll Cardiol 2025</a> · <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC13084707/\" target=\"_blank\" rel=\"noopener\">newest trial, 2026</a> · <a href=\"https://doi.org/10.1111/jsr.13782\" target=\"_blank\" rel=\"noopener\">sleep trial 2022</a></span>",
+"b": "That newest trial found no gain in blood pressure, and one of 2025 found it only from 120 upwards. The 12 extra minutes of sleep were not certain, and two of that study’s authors work for a maker of purifiers. It does not catch CO₂.",
 "t": "Blueair Blue Max 3450i, up to 43 m²",
 "l": "https://store.blueair.jp/item/110159.html",
-"y": 37400
-},
-{
-"n": "Dim, warm light in the last three hours",
-"e": "💡",
-"d": "Sleep",
-"r": "free",
-"q": 83,
-"s": [
-32,
-23,
-18,
-10
-],
-"o": "Ceiling light off, one small warm lamp on.",
-"p": "Normal room light before bed delayed the night hormone melatonin in 99% of 116 people and shortened it by about 90 minutes. <span class=\"src\"><a href=\"https://doi.org/10.1210/jc.2010-2098\" target=\"_blank\" rel=\"noopener\">J Clin Endocrinol Metab 2011</a></span>",
-"b": "The hormone was measured, not how well they slept.",
-"t": "Two warm lamps, 2,700 K, 470 lumen",
-"l": "https://www.ikea.com/jp/en/p/solhetta-led-bulb-e26-485-lumen-globe-opal-white-70591481/",
-"y": 399
-},
-{
-"n": "Sleep mask",
-"e": "😴",
-"d": "Sleep",
-"r": "bring",
-"q": 80,
-"s": [
-28,
-22,
-20,
-10
-],
-"o": "Wear it every night, also when the curtains seem dark.",
-"p": "94 young adults remembered new things better and were more awake after nights with a mask; 35 more confirmed the memory part. <span class=\"src\"><a href=\"https://doi.org/10.1093/sleep/zsac305\" target=\"_blank\" rel=\"noopener\">Sleep 2023</a></span>",
-"b": "Tested only on people from 18 to 35.",
-"t": "Daiso, soft cushion",
-"l": "https://jp.daisonet.com/products/4902993172183",
-"y": 110
-},
-{
-"n": "Window open at night",
-"e": "🪟",
-"d": "Air",
-"r": "free",
-"q": 80,
-"s": [
-27,
-27,
-16,
-10
-],
-"o": "Open it a hand wide when the air outside is clean and the road is quiet.",
-"p": "CO₂ in student bedrooms fell from about 2,500 to 700 ppm. They slept better, felt more awake, and did better in a test of logic. <span class=\"src\"><a href=\"https://doi.org/10.1111/ina.12254\" target=\"_blank\" rel=\"noopener\">Indoor Air 2016</a></span>",
-"b": "Only 30 people. In a damp summer it brings water into the room, and on a main road the noise.",
-"t": "",
-"l": "",
-"y": 0
-},
-{
-"n": "Music in the evening, voices only",
-"e": "🎶",
-"d": "Sound",
-"r": "free",
-"q": 80,
-"s": [
-32,
-18,
-20,
-10
-],
-"o": "25 to 60 minutes before sleep, quietly, always the same list.",
-"p": "A Cochrane review of 13 studies with 1,007 people: clearly better sleep in people who sleep badly. <span class=\"src\"><a href=\"https://doi.org/10.1002/14651858.CD010459.pub3\" target=\"_blank\" rel=\"noopener\">Cochrane Database Syst Rev 2022</a></span>",
-"b": "People said so; devices did not show it. Voices without instruments were not tested on their own.",
-"t": "",
-"l": "",
-"y": 0
-},
-{
-"n": "Cool bedroom, 20 to 25 °C",
-"e": "❄️",
-"d": "Sleep",
-"r": "have",
-"q": 78,
-"s": [
-26,
-24,
-20,
-8
-],
-"o": "Set the air conditioner before you go to bed, the fan away from your face.",
-"p": "In older people’s own homes sleep was best between 20 and 25 °C. From 25 to 30 °C it lost 5 to 10%. <span class=\"src\"><a href=\"https://doi.org/10.1016/j.scitotenv.2023.165623\" target=\"_blank\" rel=\"noopener\">Sci Total Environ 2023</a></span>",
-"b": "They were older adults, and it was observed, not a trial.",
-"t": "",
-"l": "",
-"y": 0
+"y": 37400,
+"k": 86
 },
 {
 "n": "Alarm for carbon monoxide",
@@ -165,31 +73,13 @@
 13,
 8
 ],
-"o": "Ask what burns in or beside the house: boiler, gas cooker, charcoal. If anything does, hang one near the bed.",
-"p": "Without an alarm the odds of being poisoned were 3.2 times as high as with an alarm that went off. <span class=\"src\"><a href=\"https://doi.org/10.1080/15563650.2020.1733592\" target=\"_blank\" rel=\"noopener\">Clin Toxicol (Phila) 2020</a></span>",
-"b": "Of no use where nothing burns. Buy one with a test mark and an end date.",
-"t": "",
-"l": "",
-"y": null
-},
-{
-"n": "Dry air against mould",
-"e": "💧",
-"d": "Air",
-"r": "have",
-"q": 76,
-"s": [
-30,
-20,
-17,
-9
-],
-"o": "Air conditioner on “dry” in the wet months. Mould you can smell matters more than mould you can see.",
-"p": "Damp homes: asthma 33% more often. A smell of mould: 73% more often. <span class=\"src\"><a href=\"https://doi.org/10.1371/journal.pone.0047526\" target=\"_blank\" rel=\"noopener\">PLoS One 2012</a></span>",
-"b": "Drying the air alone did little against mites in a trial.",
-"t": "",
-"l": "",
-"y": 0
+"o": "Ask what burns in or beside the house: boiler, gas cooker, charcoal. Choose the alarm for that gas, and hang it where its manual says.",
+"p": "Without an alarm the odds of being poisoned were 3.2 times as high as with an alarm that went off. <span class=\"src\"><a href=\"https://doi.org/10.1080/15563650.2020.1733592\" target=\"_blank\" rel=\"noopener\">Clin Toxicol (Phila) 2020</a> · <a href=\"https://doi.org/10.2105/AJPH.2015.302577\" target=\"_blank\" rel=\"noopener\">Am J Public Health 2015</a> · <a href=\"https://www.new-cosmos.co.jp/home/product/3043/\" target=\"_blank\" rel=\"noopener\">the maker’s page</a></span>",
+"b": "Of no use where nothing burns. After New York made alarms a duty, far more leaks were found; fewer people in hospital could not be proven. This model is for city gas only, not for gas in bottles, and it ends after five years.",
+"t": "New Cosmos XW-125G for city gas 13A, fitted, price of Hiroshima Gas",
+"l": "https://www.hg-webmall.jp/c/safety/A2153",
+"y": 13750,
+"k": 78
 },
 {
 "n": "The sea instead of a sound machine",
@@ -208,7 +98,8 @@
 "b": "Many of the studies are short and small.",
 "t": "",
 "l": "",
-"y": 0
+"y": 0,
+"k": 0
 },
 {
 "n": "Desk at the window, green in view",
@@ -227,7 +118,28 @@
 "b": "Both studies are small, and people were not placed by chance.",
 "t": "",
 "l": "",
-"y": 0
+"y": 0,
+"k": 0
+},
+{
+"n": "Dim, warm light in the last three hours",
+"e": "💡",
+"d": "Sleep",
+"r": "free",
+"q": 71,
+"s": [
+28,
+15,
+18,
+10
+],
+"o": "Ceiling light off, one small lamp on. Dim matters more than warm. Put the phone away too.",
+"p": "Normal room light before bed delayed the night hormone melatonin in 103 of 104 people. In another trial people without a screen in the evening fell asleep 6 minutes sooner. <span class=\"src\"><a href=\"https://doi.org/10.1210/jc.2010-2098\" target=\"_blank\" rel=\"noopener\">J Clin Endocrinol Metab 2011</a> · <a href=\"https://doi.org/10.1080/15402002.2025.2586789\" target=\"_blank\" rel=\"noopener\">Behav Sleep Med 2026</a></span>",
+"b": "In that trial with 24 adults the colour of the light made no clear difference to sleep.",
+"t": "Two warm lamps, 2,700 K, 470 lumen",
+"l": "https://www.ikea.com/jp/en/p/solhetta-led-bulb-e26-485-lumen-globe-opal-white-70591481/",
+"y": 399,
+"k": 83
 },
 {
 "n": "Cooking without flame, hood on",
@@ -246,7 +158,68 @@
 "b": "The hood catches much less on the front ring: 16 to 70%.",
 "t": "",
 "l": "",
-"y": null
+"y": null,
+"k": 0
+},
+{
+"n": "Sleep mask",
+"e": "😴",
+"d": "Sleep",
+"r": "bring",
+"q": 68,
+"s": [
+24,
+14,
+20,
+10
+],
+"o": "Wear it when light comes in: a street lamp, an early sunrise, a thin curtain.",
+"p": "After nights with a mask 89 young adults remembered new word pairs a little better, and 33 more confirmed it. <span class=\"src\"><a href=\"https://doi.org/10.1093/sleep/zsac305\" target=\"_blank\" rel=\"noopener\">Sleep 2023</a></span>",
+"b": "They had to leave the curtains open. In a room that is already dark nobody has tested it, and the gain in alertness did not come back the second time.",
+"t": "Daiso, soft cushion",
+"l": "https://jp.daisonet.com/products/4902993172183",
+"y": 110,
+"k": 80
+},
+{
+"n": "Cool bedroom, 20 to 25 °C",
+"e": "❄️",
+"d": "Sleep",
+"r": "have",
+"q": 68,
+"s": [
+22,
+18,
+20,
+8
+],
+"o": "Set the air conditioner before you go to bed. A ceiling fan lets you set it a little warmer.",
+"p": "In older people’s own homes sleep was best between 20 and 25 °C. From 25 to 30 °C its efficiency fell by 5 to 10%. <span class=\"src\"><a href=\"https://doi.org/10.1016/j.scitotenv.2023.165623\" target=\"_blank\" rel=\"noopener\">Sci Total Environ 2023</a> · <a href=\"https://doi.org/10.1111/ina.12599\" target=\"_blank\" rel=\"noopener\">Indoor Air 2019</a></span>",
+"b": "In a trial with 18 older adults, 30 °C with a ceiling fan was as good as 27 °C. A fan blowing straight at the bed at 30 °C cost 35 minutes of sleep.",
+"t": "",
+"l": "",
+"y": 0,
+"k": 78
+},
+{
+"n": "Music in the evening, voices only",
+"e": "🎶",
+"d": "Sound",
+"r": "free",
+"q": 66,
+"s": [
+20,
+16,
+20,
+10
+],
+"o": "25 to 60 minutes before sleep, quietly, always the same list.",
+"p": "A Cochrane review: 708 people who sleep badly said that they slept clearly better with music. <span class=\"src\"><a href=\"https://doi.org/10.1002/14651858.CD010459.pub3\" target=\"_blank\" rel=\"noopener\">Cochrane Database Syst Rev 2022</a></span>",
+"b": "Sleep monitors showed no clear gain (136 people). Voices without instruments were never tested on their own: here your own taste decides.",
+"t": "",
+"l": "",
+"y": 0,
+"k": 80
 },
 {
 "n": "Meter for fresh air",
@@ -265,7 +238,8 @@
 "b": "A later study with astronaut-like people did not confirm it. The meter itself heals nothing.",
 "t": "IKEA ALPSTUGA: CO₂, fine dust, warmth, damp",
 "l": "https://www.ikea.com/jp/en/p/alpstuga-air-quality-sensor-smart-80654604/",
-"y": 3999
+"y": 3999,
+"k": 0
 },
 {
 "n": "Curtains that block all light",
@@ -284,7 +258,48 @@
 "b": "One night in a laboratory.",
 "t": "IKEA ROSENMANDEL, 135 × 250 cm, a pair",
 "l": "https://www.ikea.com/jp/en/p/rosenmandel-block-out-curtains-1-pair-grey-with-heading-tape-40536245/",
-"y": 4999
+"y": 4999,
+"k": 0
+},
+{
+"n": "Window open at night",
+"e": "🪟",
+"d": "Air",
+"r": "free",
+"q": 60,
+"s": [
+22,
+12,
+16,
+10
+],
+"o": "Ask three things first: is it cool, clean and quiet outside? If yes, open it a hand wide. If not, air the room before you go to bed.",
+"p": "CO₂ in student bedrooms fell from about 2,500 to 700 ppm, and the students slept better and did better in a test of logic. <span class=\"src\"><a href=\"https://doi.org/10.1111/ina.12254\" target=\"_blank\" rel=\"noopener\">Indoor Air 2016</a> · <a href=\"https://backend.orbit.dtu.dk/ws/files/340679151/1-s2.0-S036013232301051X-main.pdf\" target=\"_blank\" rel=\"noopener\">summer study</a></span>",
+"b": "Only 14 of those 30 students tested windows. In a summer study open windows also let in heat and fine dust, and dream sleep became 9 minutes shorter.",
+"t": "",
+"l": "",
+"y": 0,
+"k": 80
+},
+{
+"n": "Dry air against mould",
+"e": "💧",
+"d": "Air",
+"r": "have",
+"q": 60,
+"s": [
+20,
+14,
+17,
+9
+],
+"o": "Air conditioner on “dry” in the wet months. Wipe away mould that you see, and look for the leak when you smell it.",
+"p": "Damp homes: asthma 33% more often. A smell of mould: 73% more often. <span class=\"src\"><a href=\"https://doi.org/10.1371/journal.pone.0047526\" target=\"_blank\" rel=\"noopener\">PLoS One 2012</a> · <a href=\"https://www.cochrane.org/evidence/CD003563_dehumidifiers-home-asthma\" target=\"_blank\" rel=\"noopener\">Cochrane, dry air and asthma</a></span>",
+"b": "These figures show that the two go together, not that a dry room prevents asthma. In a trial with 120 people with asthma the evening breath test improved, the morning test did not.",
+"t": "",
+"l": "",
+"y": 0,
+"k": 76
 },
 {
 "n": "Furniture with little glue",
@@ -303,7 +318,8 @@
 "b": "Observed, not a trial.",
 "t": "",
 "l": "",
-"y": null
+"y": null,
+"k": 0
 },
 {
 "n": "Scent of real things",
@@ -322,7 +338,8 @@
 "b": "The famous “226% better memory” comes from a trial with only 43 people. A diffuser at the desk made students answer faster and worse.",
 "t": "",
 "l": "",
-"y": 0
+"y": 0,
+"k": 0
 },
 {
 "n": "Medium-firm mattress",
@@ -341,7 +358,8 @@
 "b": "The studies differ, and bodies do too.",
 "t": "",
 "l": "",
-"y": null
+"y": null,
+"k": 0
 },
 {
 "n": "Ventilation that brings the warmth back",
@@ -360,7 +378,8 @@
 "b": "Only for your own house. Filters need changing.",
 "t": "",
 "l": "",
-"y": null
+"y": null,
+"k": 0
 },
 {
 "n": "Two or three real plants",
@@ -379,7 +398,8 @@
 "b": "They do not clean the air: you would need 10 to 1,000 plants on every square metre.",
 "t": "",
 "l": "",
-"y": null
+"y": null,
+"k": 0
 },
 {
 "n": "Filter for drinking water",
@@ -398,7 +418,8 @@
 "b": "An old filter can make the water worse.",
 "t": "Toray explains which cartridges are tested",
 "l": "https://www.torayvino.com/aqualike/contents/2407_pfas-measures.html",
-"y": null
+"y": null,
+"k": 0
 },
 {
 "n": "Desk for standing and sitting",
@@ -417,7 +438,8 @@
 "b": "Less sitting was shown, better health was not. The walk is free.",
 "t": "IKEA TROTTEN, electric, 120 × 70 cm",
 "l": "https://www.ikea.com/jp/en/p/trotten-desk-sit-stand-electric-white-s99621878/",
-"y": 34990
+"y": 34990,
+"k": 0
 },
 {
 "n": "Second window inside the first",
@@ -426,17 +448,18 @@
 "r": "own",
 "q": 43,
 "s": [
-14,
-26,
+20,
+20,
 0,
 3
 ],
-"o": "The strongest step against a road, for a house of your own.",
-"p": "The maker says it halves the noise. Road noise by night: with every 10 dB more, the odds of badly disturbed sleep are 2.5 times as high. <span class=\"src\"><a href=\"https://doi.org/10.1289/EHP10197\" target=\"_blank\" rel=\"noopener\">Environ Health Perspect 2022</a></span>",
-"b": "The “half” is the maker’s word; no independent test was found.",
+"o": "For a house of your own on a loud road. Ask for a measurement in your room before and after.",
+"p": "An independent test by Chiba Prefecture beside a real road: 42 dB fell to 37 dB next to the window. Road noise by night: with every 10 dB more, the odds of badly disturbed sleep are 2.5 times as high. <span class=\"src\"><a href=\"https://doi.org/10.1289/EHP10197\" target=\"_blank\" rel=\"noopener\">Environ Health Perspect 2022</a> · <a href=\"https://www.pref.chiba.lg.jp/wit/nenpou/documents/r6kenkyu01.pdf\" target=\"_blank\" rel=\"noopener\">Chiba Prefecture’s test</a></span>",
+"b": "In the next room, behind a closed sliding door, nothing changed: 28 dB before and after. Deep hum below 100 Hz stayed too.",
 "t": "LIXIL Inplus, price by window size",
 "l": "https://www.lixil.co.jp/lineup/window/inplus/",
-"y": null
+"y": null,
+"k": 43
 },
 {
 "n": "Living moss wall",
@@ -455,7 +478,8 @@
 "b": "A room is a thousand times larger. Dried, preserved moss is no longer alive; it only softens the echo.",
 "t": "",
 "l": "",
-"y": null
+"y": null,
+"k": 0
 }
 ],
 "skip": [
