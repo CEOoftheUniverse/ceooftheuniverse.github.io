@@ -1,7 +1,7 @@
 {
     "schema":  "fleet-resume/1",
     "host":  "EC2AMAZ-TMCR7KB",
-    "generated":  "2026-12-30T12:15:47.4581927+00:00",
+    "generated":  "2026-12-30T12:20:19.7126301+00:00",
     "trigger":  "watchdog",
     "boot_time":  "2026-12-30T11:42:51.5000000+00:00",
     "components":  [
@@ -13,7 +13,7 @@
                        {
                            "name":  "omnisphere-3005",
                            "critical":  true,
-                           "status":  "down"
+                           "status":  "up"
                        },
                        {
                            "name":  "dashboard-8080",
@@ -60,7 +60,7 @@
                   },
                   {
                       "name":  "OmnispherePagesDataRefresh",
-                      "state":  "Running"
+                      "state":  "Ready"
                   },
                   {
                       "name":  "SystemWatchdog",
