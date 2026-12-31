@@ -1,0 +1,27 @@
+name: safari
+# The food app in Safari's own engine (WebKit) on a Mac: the version before and after a repair, step by step, and every button once.
+on:
+  push:
+    branches: [app-tests]
+    paths: ['safari/**', '.github/workflows/safari.yml']
+permissions:
+  contents: read
+jobs:
+  webkit:
+    runs-on: macos-26
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ['old way', 'new way', 'new taps 140 0', 'new taps 140 140', 'new taps 140 280', 'new taps 200 420']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Install Safari's engine
+        run: cd safari && npm init -y >/dev/null && npm i playwright@latest --no-audit --no-fund && npx playwright install webkit
+      - name: Test
+        run: |
+          cd safari && cp -R new before && cp -R old/. before/ && set -- ${{ matrix.part }} && V=$1 && shift
+          if [ "$V" = old ]; then D=before; else D=new; fi
+          echo "RESULT $V $*"; node robot.js $D webkit "$@"

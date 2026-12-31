@@ -1,0 +1,1352 @@
+[
+{
+"c": "en",
+"own": "English",
+"en": "English",
+"kind": "language",
+"raw": 0,
+"n": 4001
+},
+{
+"c": "ko",
+"own": "한국어",
+"en": "Korean",
+"kind": "language",
+"also": "hangul, hangugeo, 한국말",
+"raw": 0,
+"n": 4001
+},
+{
+"c": "uk",
+"own": "Українська",
+"en": "Ukrainian",
+"kind": "language",
+"also": "ukrainska",
+"raw": 0,
+"n": 4001
+},
+{
+"c": "zh",
+"own": "中文",
+"en": "Simplified Chinese",
+"kind": "language",
+"also": "chinese, mandarin, putonghua, hanyu, 简体中文, 汉语, 普通话",
+"raw": 0,
+"n": 4001
+},
+{
+"c": "de",
+"own": "Deutsch",
+"en": "German",
+"kind": "language",
+"and": " und ",
+"also": "allemand, aleman",
+"n": 4001
+},
+{
+"c": "es",
+"own": "Español",
+"en": "Spanish",
+"kind": "language",
+"and": " y ",
+"also": "castellano, spanisch, espagnol",
+"n": 4001
+},
+{
+"c": "fr",
+"own": "Français",
+"en": "French",
+"kind": "language",
+"and": " et ",
+"also": "franzosisch, frances",
+"n": 4001
+},
+{
+"c": "it",
+"own": "Italiano",
+"en": "Italian",
+"kind": "language",
+"and": " e ",
+"also": "italienisch",
+"n": 4001
+},
+{
+"c": "pt",
+"own": "Português",
+"en": "Portuguese",
+"kind": "language",
+"and": " e ",
+"also": "brazilian portuguese, brasil, portugiesisch",
+"n": 4001
+},
+{
+"c": "ja",
+"own": "日本語",
+"en": "Japanese",
+"kind": "language",
+"and": "、",
+"also": "nihongo, 日文",
+"n": 4001
+},
+{
+"c": "tr",
+"own": "Türkçe",
+"en": "Turkish",
+"kind": "language",
+"and": " ve ",
+"also": "turkce, turkisch",
+"n": 4001
+},
+{
+"c": "th",
+"own": "ไทย",
+"en": "Thai",
+"kind": "language",
+"and": " และ ",
+"also": "phasa thai",
+"n": 4001
+},
+{
+"c": "bg",
+"own": "Български",
+"en": "Bulgarian",
+"kind": "language",
+"and": " и ",
+"also": "balgarski",
+"n": 4001
+},
+{
+"c": "hr",
+"own": "Hrvatski",
+"en": "Croatian",
+"kind": "language",
+"and": " i ",
+"also": "hrvatski jezik",
+"n": 4001
+},
+{
+"c": "sl",
+"own": "Slovenščina",
+"en": "Slovenian",
+"kind": "language",
+"and": " in ",
+"also": "slovene",
+"n": 4001
+},
+{
+"c": "kk",
+"own": "Қазақша",
+"en": "Kazakh",
+"kind": "language",
+"and": " және ",
+"also": "qazaq, qazaqsha",
+"n": 4001
+},
+{
+"c": "uz",
+"own": "Oʻzbekcha",
+"en": "Uzbek",
+"kind": "language",
+"and": " va ",
+"also": "ozbek, uzbekcha",
+"n": 4001
+},
+{
+"c": "eo",
+"own": "Esperanto",
+"en": "Esperanto",
+"kind": "language",
+"and": " kaj ",
+"also": "la internacia lingvo",
+"n": 4001
+},
+{
+"c": "id",
+"own": "Bahasa Indonesia",
+"en": "Indonesian",
+"kind": "language",
+"also": "bahasa",
+"n": 4001
+},
+{
+"c": "vi",
+"own": "Tiếng Việt",
+"en": "Vietnamese",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "hi",
+"own": "हिन्दी",
+"en": "Hindi",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "pl",
+"own": "Polski",
+"en": "Polish",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "nl",
+"own": "Nederlands",
+"en": "Dutch",
+"kind": "language",
+"also": "Flemish, Vlaams",
+"n": 4001
+},
+{
+"c": "ru",
+"own": "Русский",
+"en": "Russian",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "ro",
+"own": "Română",
+"en": "Romanian",
+"kind": "language",
+"also": "Moldovan",
+"n": 4001
+},
+{
+"c": "zh-Hant",
+"own": "繁體中文",
+"en": "Chinese, traditional",
+"kind": "language",
+"also": "Taiwan, Taiwanese Mandarin, 國語, 正體中文",
+"n": 4001
+},
+{
+"c": "yue",
+"own": "粵語",
+"en": "Cantonese",
+"kind": "language",
+"also": "廣東話, Hong Kong",
+"and": "同",
+"n": 4001
+},
+{
+"c": "el",
+"own": "Ελληνικά",
+"en": "Greek",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "bn",
+"own": "বাংলা",
+"en": "Bengali",
+"kind": "language",
+"also": "Bangla",
+"n": 4001
+},
+{
+"c": "cs",
+"own": "Čeština",
+"en": "Czech",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "da",
+"own": "Dansk",
+"en": "Danish",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "fi",
+"own": "Suomi",
+"en": "Finnish",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "fil",
+"own": "Filipino",
+"en": "Filipino",
+"kind": "language",
+"also": "Tagalog",
+"n": 4001
+},
+{
+"c": "hu",
+"own": "Magyar",
+"en": "Hungarian",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "ms",
+"own": "Bahasa Melayu",
+"en": "Malay",
+"kind": "language",
+"also": "Malaysian, Melayu",
+"n": 4001
+},
+{
+"c": "nb",
+"own": "Norsk bokmål",
+"en": "Norwegian",
+"kind": "language",
+"also": "Bokmål, no",
+"n": 4001
+},
+{
+"c": "sk",
+"own": "Slovenčina",
+"en": "Slovak",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "sr",
+"own": "Српски",
+"en": "Serbian",
+"kind": "language",
+"also": "Srpski",
+"n": 4001
+},
+{
+"c": "sv",
+"own": "Svenska",
+"en": "Swedish",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "te",
+"own": "తెలుగు",
+"en": "Telugu",
+"kind": "language",
+"n": 4002
+},
+{
+"c": "mr",
+"own": "मराठी",
+"en": "Marathi",
+"kind": "language",
+"n": 4002
+},
+{
+"c": "gu",
+"own": "ગુજરાતી",
+"en": "Gujarati",
+"kind": "language",
+"n": 4002
+},
+{
+"c": "lt",
+"own": "Lietuvių",
+"en": "Lithuanian",
+"kind": "language",
+"n": 4002
+},
+{
+"c": "lv",
+"own": "Latviešu",
+"en": "Latvian",
+"kind": "language",
+"n": 4002
+},
+{
+"c": "et",
+"own": "Eesti",
+"en": "Estonian",
+"kind": "language",
+"n": 4002
+},
+{
+"c": "ca",
+"own": "Català",
+"en": "Catalan",
+"kind": "language",
+"also": "Valencian, Valencià",
+"n": 4002
+},
+{
+"c": "ka",
+"own": "ქართული",
+"en": "Georgian",
+"kind": "language",
+"also": "Kartuli",
+"and": " და ",
+"n": 4002
+},
+{
+"c": "ta",
+"own": "தமிழ்",
+"en": "Tamil",
+"kind": "language",
+"n": 4002
+},
+{
+"c": "la",
+"own": "Latina",
+"en": "Latin",
+"kind": "old",
+"also": "Lingua Latina",
+"and": " et ",
+"n": 4002
+},
+{
+"c": "az",
+"own": "Azərbaycanca",
+"en": "Azerbaijani",
+"kind": "language",
+"also": "Azeri",
+"n": 4002
+},
+{
+"c": "sw",
+"own": "Kiswahili",
+"en": "Swahili",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "hy",
+"own": "Հայերեն",
+"en": "Armenian",
+"kind": "language",
+"also": "Hayeren",
+"and": " և ",
+"n": 4001
+},
+{
+"c": "ar",
+"own": "العربية",
+"en": "Arabic",
+"kind": "language",
+"dir": "rtl",
+"n": 4001
+},
+{
+"c": "fa",
+"own": "فارسی",
+"en": "Persian",
+"kind": "language",
+"also": "Farsi, Dari",
+"dir": "rtl",
+"n": 4001
+},
+{
+"c": "he",
+"own": "עברית",
+"en": "Hebrew",
+"kind": "language",
+"also": "Ivrit",
+"dir": "rtl",
+"n": 4001
+},
+{
+"c": "ur",
+"own": "اردو",
+"en": "Urdu",
+"kind": "language",
+"dir": "rtl",
+"n": 4001
+},
+{
+"c": "x-pirate",
+"own": "Pirate English",
+"en": "Pirate English",
+"kind": "style",
+"also": "arr, matey, talk like a pirate",
+"ai": "playful, friendly pirate English (arr, matey, ye), clear at first reading; health and dose texts in plain English",
+"page": "en",
+"date": "en",
+"n": 4001
+},
+{
+"c": "x-shakes",
+"own": "Shakespeare’s English",
+"en": "Shakespeare’s English",
+"kind": "style",
+"also": "thou, thee, Early Modern English, Shakespearean",
+"ai": "English in the manner of Shakespeare (thou, thy, prithee), readable for everybody; health and dose texts plain",
+"page": "en",
+"date": "en",
+"n": 4001
+},
+{
+"c": "be",
+"own": "Беларуская",
+"en": "Belarusian",
+"kind": "language",
+"and": " і ",
+"n": 4001
+},
+{
+"c": "mk",
+"own": "Македонски",
+"en": "Macedonian",
+"kind": "language",
+"and": " и ",
+"n": 4001
+},
+{
+"c": "x-genz",
+"own": "Gen Z English",
+"en": "Gen Z English",
+"kind": "style",
+"also": "slang, chat, young, internet",
+"ai": "relaxed, short English as young people write it in chats, a little slang, never rude; health and dose texts plain",
+"page": "en",
+"date": "en",
+"n": 4001
+},
+{
+"c": "bs",
+"own": "Bosanski",
+"en": "Bosnian",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "sq",
+"own": "Shqip",
+"en": "Albanian",
+"kind": "language",
+"and": " dhe ",
+"n": 4001
+},
+{
+"c": "ky",
+"own": "Кыргызча",
+"en": "Kyrgyz",
+"kind": "language",
+"also": "Kirghiz",
+"and": " жана ",
+"n": 4001
+},
+{
+"c": "mn",
+"own": "Монгол",
+"en": "Mongolian",
+"kind": "language",
+"and": " ба ",
+"n": 4001
+},
+{
+"c": "tg",
+"own": "Тоҷикӣ",
+"en": "Tajik",
+"kind": "language",
+"and": " ва ",
+"n": 4001
+},
+{
+"c": "kn",
+"own": "ಕನ್ನಡ",
+"en": "Kannada",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "ne",
+"own": "नेपाली",
+"en": "Nepali",
+"kind": "language",
+"and": " र ",
+"n": 4001
+},
+{
+"c": "pa",
+"own": "ਪੰਜਾਬੀ",
+"en": "Punjabi",
+"kind": "language",
+"also": "Panjabi",
+"n": 4001
+},
+{
+"c": "si",
+"own": "සිංහල",
+"en": "Sinhala",
+"kind": "language",
+"also": "Sinhalese",
+"and": " සහ ",
+"n": 4001
+},
+{
+"c": "af",
+"own": "Afrikaans",
+"en": "Afrikaans",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "ml",
+"own": "മലയാളം",
+"en": "Malayalam",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "my",
+"own": "မြန်မာဘာသာ",
+"en": "Burmese",
+"kind": "language",
+"also": "Myanmar",
+"and": " နှင့် ",
+"n": 4001
+},
+{
+"c": "is",
+"own": "Íslenska",
+"en": "Icelandic",
+"kind": "language",
+"and": " og ",
+"n": 4001
+},
+{
+"c": "km",
+"own": "ភាសាខ្មែរ",
+"en": "Khmer",
+"kind": "language",
+"also": "Cambodian",
+"and": " និង ",
+"n": 4001
+},
+{
+"c": "ga",
+"own": "Gaeilge",
+"en": "Irish",
+"kind": "language",
+"also": "Gaelic",
+"and": " agus ",
+"n": 4001
+},
+{
+"c": "gl",
+"own": "Galego",
+"en": "Galician",
+"kind": "language",
+"and": " e ",
+"n": 4001
+},
+{
+"c": "cy",
+"own": "Cymraeg",
+"en": "Welsh",
+"kind": "language",
+"and": " a ",
+"n": 4001
+},
+{
+"c": "eu",
+"own": "Euskara",
+"en": "Basque",
+"kind": "language",
+"and": " eta ",
+"n": 4001
+},
+{
+"c": "mt",
+"own": "Malti",
+"en": "Maltese",
+"kind": "language",
+"and": " u ",
+"n": 4001
+},
+{
+"c": "sco",
+"own": "Scots",
+"en": "Scots",
+"kind": "language",
+"also": "Lowland Scots, Scottish",
+"and": " an ",
+"page": "en",
+"date": "en",
+"n": 4001
+},
+{
+"c": "es-MX",
+"own": "Español (México)",
+"en": "Spanish, Mexico",
+"kind": "language",
+"also": "Mexican, Latin America",
+"n": 4001
+},
+{
+"c": "es-AR",
+"own": "Español (Argentina)",
+"en": "Spanish, Argentina",
+"kind": "language",
+"also": "Rioplatense, vos, Argentinian",
+"n": 4001
+},
+{
+"c": "lb",
+"own": "Lëtzebuergesch",
+"en": "Luxembourgish",
+"kind": "language",
+"and": " an ",
+"n": 4001
+},
+{
+"c": "pt-PT",
+"own": "Português (Portugal)",
+"en": "Portuguese, Portugal",
+"kind": "language",
+"also": "European Portuguese",
+"n": 4001
+},
+{
+"c": "fr-CA",
+"own": "Français (Canada)",
+"en": "French, Canada",
+"kind": "language",
+"also": "Québécois, Quebec",
+"n": 4001
+},
+{
+"c": "bar",
+"own": "Boarisch",
+"en": "Bavarian",
+"kind": "language",
+"also": "Bairisch, Austrian, Österreichisch",
+"and": " und ",
+"page": "de",
+"date": "de",
+"n": 4001
+},
+{
+"c": "am",
+"own": "አማርኛ",
+"en": "Amharic",
+"kind": "language",
+"also": "Ethiopian",
+"n": 4001
+},
+{
+"c": "gsw",
+"own": "Schwiizerdütsch",
+"en": "Swiss German",
+"kind": "language",
+"also": "Schweizerdeutsch, Alemannisch",
+"and": " und ",
+"page": "de",
+"date": "de",
+"n": 4001
+},
+{
+"c": "ja-KS",
+"own": "関西弁",
+"en": "Kansai Japanese",
+"kind": "style",
+"also": "Osaka, 大阪弁, Kansai-ben",
+"ai": "warm, friendly Kansai dialect of Japanese as spoken in Osaka; health and dose texts in standard Japanese",
+"page": "ja",
+"date": "ja",
+"n": 3942
+},
+{
+"c": "ko-GS",
+"own": "경상도 사투리",
+"en": "Gyeongsang Korean",
+"kind": "style",
+"also": "Busan, 부산 사투리, Satoori",
+"ai": "warm, friendly Gyeongsang dialect of Korean as spoken in Busan; health and dose texts in standard Korean",
+"page": "ko",
+"date": "ko",
+"n": 3985
+},
+{
+"c": "jje",
+"own": "제주말",
+"en": "Jeju",
+"kind": "language",
+"also": "Jejueo, 제줏말, 제주어, Jejuan",
+"page": "ko",
+"date": "ko",
+"n": 3956,
+"rough": 1
+},
+{
+"c": "tok",
+"own": "Toki Pona",
+"en": "Toki Pona",
+"kind": "language",
+"and": " en ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "x-kocute",
+"own": "귀여운 한국어",
+"en": "Cute Korean",
+"kind": "style",
+"also": "aegyo, 애교, kawaii",
+"ai": "Korean as young people write it in chats: cute, short, friendly, never rude; health and dose texts in plain polite Korean",
+"page": "ko",
+"date": "ko",
+"n": 3985
+},
+{
+"c": "lo",
+"own": "ລາວ",
+"en": "Lao",
+"kind": "language",
+"also": "Laotian",
+"and": " ແລະ ",
+"n": 4001
+},
+{
+"c": "ia",
+"own": "Interlingua",
+"en": "Interlingua",
+"kind": "language",
+"and": " e ",
+"n": 4001
+},
+{
+"c": "lzh",
+"own": "文言文",
+"en": "Classical Chinese",
+"kind": "old",
+"also": "文言, Literary Chinese, Wenyan",
+"and": "及",
+"page": "zh",
+"date": "zh",
+"n": 4001
+},
+{
+"c": "en-AU",
+"own": "English (Australia)",
+"en": "Australian English",
+"kind": "language",
+"also": "Aussie",
+"page": "en",
+"date": "en-AU",
+"n": 4001
+},
+{
+"c": "ang",
+"own": "Ænglisc",
+"en": "Old English",
+"kind": "old",
+"also": "Anglo-Saxon",
+"and": " and ",
+"page": "en",
+"date": "en",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "su",
+"own": "Basa Sunda",
+"en": "Sundanese",
+"kind": "language",
+"also": "Sunda",
+"and": " jeung ",
+"n": 4001
+},
+{
+"c": "sa",
+"own": "संस्कृतम्",
+"en": "Sanskrit",
+"kind": "old",
+"and": " तथा ",
+"n": 4001
+},
+{
+"c": "jv",
+"own": "Basa Jawa",
+"en": "Javanese",
+"kind": "language",
+"also": "Jawa",
+"and": " lan ",
+"n": 4001
+},
+{
+"c": "ceb",
+"own": "Cebuano",
+"en": "Cebuano",
+"kind": "language",
+"also": "Bisaya, Visayan",
+"and": " ug ",
+"n": 4001
+},
+{
+"c": "ha",
+"own": "Hausa",
+"en": "Hausa",
+"kind": "language",
+"and": " da ",
+"n": 4001
+},
+{
+"c": "grc",
+"own": "Ἑλληνικὴ ἀρχαία",
+"en": "Ancient Greek",
+"kind": "old",
+"also": "Attic, Classical Greek",
+"and": " καί ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "ig",
+"own": "Igbo",
+"en": "Igbo",
+"kind": "language",
+"and": " na ",
+"n": 4001
+},
+{
+"c": "zu",
+"own": "isiZulu",
+"en": "Zulu",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "yo",
+"own": "Yorùbá",
+"en": "Yoruba",
+"kind": "language",
+"and": " àti ",
+"n": 4001
+},
+{
+"c": "st",
+"own": "Sesotho",
+"en": "Southern Sotho",
+"kind": "language",
+"also": "Sotho",
+"and": " le ",
+"n": 4001
+},
+{
+"c": "xh",
+"own": "isiXhosa",
+"en": "Xhosa",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "tn",
+"own": "Setswana",
+"en": "Tswana",
+"kind": "language",
+"and": " le ",
+"n": 4001
+},
+{
+"c": "rw",
+"own": "Ikinyarwanda",
+"en": "Kinyarwanda",
+"kind": "language",
+"also": "Rwanda",
+"and": " na ",
+"n": 4001
+},
+{
+"c": "so",
+"own": "Soomaali",
+"en": "Somali",
+"kind": "language",
+"also": "Af-Soomaali",
+"and": " iyo ",
+"n": 4000
+},
+{
+"c": "om",
+"own": "Afaan Oromoo",
+"en": "Oromo",
+"kind": "language",
+"and": " fi ",
+"n": 4001
+},
+{
+"c": "wo",
+"own": "Wolof",
+"en": "Wolof",
+"kind": "language",
+"and": " ak ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "ny",
+"own": "Chichewa",
+"en": "Chichewa",
+"kind": "language",
+"also": "Nyanja, Chinyanja",
+"and": " ndi ",
+"n": 4001
+},
+{
+"c": "sn",
+"own": "chiShona",
+"en": "Shona",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "ln",
+"own": "Lingála",
+"en": "Lingala",
+"kind": "language",
+"and": " mpe ",
+"n": 4001
+},
+{
+"c": "ht",
+"own": "Kreyòl ayisyen",
+"en": "Haitian Creole",
+"kind": "language",
+"also": "Haiti",
+"and": " ak ",
+"n": 4001
+},
+{
+"c": "mg",
+"own": "Malagasy",
+"en": "Malagasy",
+"kind": "language",
+"also": "Madagascar",
+"and": " sy ",
+"n": 4001
+},
+{
+"c": "tk",
+"own": "Türkmençe",
+"en": "Turkmen",
+"kind": "language",
+"and": " we ",
+"n": 4001
+},
+{
+"c": "tt",
+"own": "Татарча",
+"en": "Tatar",
+"kind": "language",
+"and": " һәм ",
+"n": 4001
+},
+{
+"c": "ba",
+"own": "Башҡортса",
+"en": "Bashkir",
+"kind": "language",
+"and": " һәм ",
+"n": 4001
+},
+{
+"c": "cv",
+"own": "Чӑвашла",
+"en": "Chuvash",
+"kind": "language",
+"and": " тата ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "bho",
+"own": "भोजपुरी",
+"en": "Bhojpuri",
+"kind": "language",
+"and": " आ ",
+"n": 4001
+},
+{
+"c": "mai",
+"own": "मैथिली",
+"en": "Maithili",
+"kind": "language",
+"and": " आ ",
+"n": 4001
+},
+{
+"c": "lg",
+"own": "Luganda",
+"en": "Luganda",
+"kind": "language",
+"also": "Ganda",
+"and": " ne ",
+"n": 4001
+},
+{
+"c": "as",
+"own": "অসমীয়া",
+"en": "Assamese",
+"kind": "language",
+"and": " আৰু ",
+"n": 4001
+},
+{
+"c": "ti",
+"own": "ትግርኛ",
+"en": "Tigrinya",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "os",
+"own": "Ирон",
+"en": "Ossetian",
+"kind": "language",
+"also": "Ossetic",
+"and": " ӕмӕ ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "kok",
+"own": "कोंकणी",
+"en": "Konkani",
+"kind": "language",
+"n": 4001
+},
+{
+"c": "or",
+"own": "ଓଡ଼ିଆ",
+"en": "Odia",
+"kind": "language",
+"also": "Oriya",
+"and": " ଓ ",
+"n": 4001
+},
+{
+"c": "sat",
+"own": "ᱥᱟᱱᱛᱟᱲᱤ",
+"en": "Santali",
+"kind": "language",
+"also": "Santhali",
+"and": " ᱟᱨ ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "ku",
+"own": "Kurdî (Kurmancî)",
+"en": "Kurdish, Kurmanji",
+"kind": "language",
+"also": "Northern Kurdish",
+"and": " û ",
+"n": 4001
+},
+{
+"c": "ilo",
+"own": "Ilokano",
+"en": "Ilocano",
+"kind": "language",
+"also": "Iloko",
+"and": " ken ",
+"n": 4000
+},
+{
+"c": "hil",
+"own": "Hiligaynon",
+"en": "Hiligaynon",
+"kind": "language",
+"also": "Ilonggo",
+"and": " kag ",
+"n": 4001
+},
+{
+"c": "min",
+"own": "Baso Minangkabau",
+"en": "Minangkabau",
+"kind": "language",
+"also": "Minang",
+"and": " jo ",
+"n": 4001
+},
+{
+"c": "ban",
+"own": "Basa Bali",
+"en": "Balinese",
+"kind": "language",
+"also": "Bali",
+"and": " lan ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "ps",
+"own": "پښتو",
+"en": "Pashto",
+"kind": "language",
+"also": "Pushto",
+"dir": "rtl",
+"and": " او ",
+"n": 4001
+},
+{
+"c": "sd",
+"own": "سنڌي",
+"en": "Sindhi",
+"kind": "language",
+"dir": "rtl",
+"n": 4001
+},
+{
+"c": "ug",
+"own": "ئۇيغۇرچە",
+"en": "Uyghur",
+"kind": "language",
+"dir": "rtl",
+"and": " ۋە ",
+"n": 4001
+},
+{
+"c": "ckb",
+"own": "کوردیی ناوەندی",
+"en": "Kurdish, Sorani",
+"kind": "language",
+"also": "Central Kurdish, Soranî, کوردی",
+"dir": "rtl",
+"and": " و",
+"n": 4001
+},
+{
+"c": "yi",
+"own": "ייִדיש",
+"en": "Yiddish",
+"kind": "language",
+"dir": "rtl",
+"and": " און ",
+"n": 4001
+},
+{
+"c": "dz",
+"own": "རྫོང་ཁ",
+"en": "Dzongkha",
+"kind": "language",
+"also": "Bhutan",
+"and": " དང ",
+"n": 3940,
+"rough": 1
+},
+{
+"c": "bo",
+"own": "བོད་སྐད",
+"en": "Tibetan",
+"kind": "language",
+"also": "བོད་ཡིག",
+"and": " དང ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "tet",
+"own": "Tetun",
+"en": "Tetum",
+"kind": "language",
+"also": "Timor",
+"and": " no ",
+"n": 4001
+},
+{
+"c": "tpi",
+"own": "Tok Pisin",
+"en": "Tok Pisin",
+"kind": "language",
+"also": "Papua New Guinea",
+"and": " na ",
+"n": 4001
+},
+{
+"c": "mi",
+"own": "Te reo Māori",
+"en": "Māori",
+"kind": "language",
+"also": "Maori, New Zealand",
+"and": " me ",
+"n": 4001
+},
+{
+"c": "sm",
+"own": "Gagana Samoa",
+"en": "Samoan",
+"kind": "language",
+"and": " ma ",
+"n": 4001
+},
+{
+"c": "to",
+"own": "Lea faka-Tonga",
+"en": "Tongan",
+"kind": "language",
+"and": " mo ",
+"n": 4001
+},
+{
+"c": "fj",
+"own": "Na Vosa Vakaviti",
+"en": "Fijian",
+"kind": "language",
+"also": "Fiji",
+"and": " kei ",
+"n": 4001
+},
+{
+"c": "haw",
+"own": "ʻŌlelo Hawaiʻi",
+"en": "Hawaiian",
+"kind": "language",
+"and": " a me ",
+"n": 4001
+},
+{
+"c": "ty",
+"own": "Reo Tahiti",
+"en": "Tahitian",
+"kind": "language",
+"and": " e ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "hmn",
+"own": "Hmoob",
+"en": "Hmong",
+"kind": "language",
+"and": " thiab ",
+"n": 4001
+},
+{
+"c": "qu",
+"own": "Runa Simi",
+"en": "Quechua",
+"kind": "language",
+"also": "Kichwa",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "ay",
+"own": "Aymar aru",
+"en": "Aymara",
+"kind": "language",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "gn",
+"own": "Avañeʼẽ",
+"en": "Guarani",
+"kind": "language",
+"also": "Guaraní",
+"and": " ha ",
+"n": 4001,
+"rough": 1
+},
+{
+"c": "nah",
+"own": "Nāhuatl",
+"en": "Nahuatl",
+"kind": "language",
+"also": "Aztec, Náhuatl",
+"and": " ihuan ",
+"n": 4001,
+"rough": 1
+}
+]

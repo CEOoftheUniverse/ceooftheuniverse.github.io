@@ -4,6 +4,7 @@ name: phones
 on:
   push:
     branches: [app-tests]
+    paths-ignore: ['safari/**', '.github/workflows/**']
 permissions:
   contents: write
 concurrency:

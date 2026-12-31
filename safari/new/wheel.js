@@ -1,0 +1,45 @@
+// Numbers by scrolling. A field with data-w opens a wheel when it is tapped, and no keyboard comes up. “Type it” brings the keyboard for whoever prefers it.
+{
+const X = window.FOOD, { $, esc, ACT, clamp, num } = X, ROW = 44, up = (a, b, s = 1) => { const L = []; for (let i = 0; a + i * s <= b + 1e-9; i++) L.push(+(a + i * s).toFixed(2)); return L; }, grams = a => [...up(a, 50), ...up(55, 200, 5), ...up(210, 1000, 10), ...up(1050, 3000, 50)];
+// values, where an empty field starts, unit
+const KIND = { kg: [up(35, 250), 70, 'kg'], cm: [up(120, 230), 170, 'cm'], age: [up(18, 100), 30, 'years'], g: [grams(1), 100, 'g'], g0: [grams(0), 100, 'g'], pc: [up(0, 100, 5), 50, '%'], days: [up(0, 60), 2, 'days'], steps: [[...up(0, 30000, 500), ...up(31000, 100000, 1000)], 8000, 'steps'], kcal: [[...up(0, 2000, 20), ...up(2100, 9000, 100)], 400, 'kcal'], min: [[...up(0, 180, 5), ...up(190, 900, 10)], 45, 'minutes'], h: [up(0, 24, .5), 7.5, 'hours'] };
+const CENTS = () => !/kr|jp/.test(X.P().reg || ''), SIGN = { kr: '₩', cn: '¥', jp: '¥', us: '$', eu: '€' }, TEN = up(0, 9), UNITS = ['g', 'kg', 'ml', 'l'], AMOUNT = u => /^(kg|l)$/.test(u) ? [...up(.1, .9, .1), ...up(1, 5, .25), ...up(5.5, 20, .5)] : [...up(5, 50, 5), ...up(60, 1000, 10), ...up(1050, 3000, 50)];
+const MONEY = /^(price|money|fee)$/, BODY = /^(kg|cm|age)$/; // money is never guessed; for weight, height and age the number in the middle is the answer
+const box = document.createElement('dialog'); box.id = 'whl'; box.setAttribute('aria-label', 'Choose a number'); document.body.append(box); let t = null, W = null, was = '', moved = false, mine = true, wait = 0, typed = '', typedAt = 0;
+
+// A field's text becomes columns and back. Columns: { L: values, i: place, name }
+function plan(e) {
+  const k = e.dataset.w, v = e.value.trim();
+  if (MONEY.test(k)) { // one column per digit
+    const m = v.match(/^([^\d]*)([\d.,\s]*\d)?(.*)$/), c = /[₩￦원]/.test(v) ? false : /[€$£₴]|грн/.test(v) || CENTS(), raw = (m?.[2] || '').replace(/\s/g, ''), d = raw.match(/[.,](\d{1,2})$/), n = d && c ? parseFloat(raw.slice(0, -d[0].length).replace(/[.,]/g, '') + '.' + d[1]) : parseFloat(raw.replace(/[.,]/g, '')) || 0, all = String(Math.round(n * (c ? 100 : 1))), size = Math.max(c ? 5 : 6, all.length), s = all.padStart(size, '0'), pre = v ? m[1] : k === 'money' ? SIGN[X.P().reg] || '' : '', post = v ? m[3] : '';
+    return { cols: [...s].map(x => ({ L: TEN, i: +x })), dot: c ? size - 2 : 0, unit: pre.trim() || SIGN[X.P().reg] || '', out: C => { const z = +C.map(x => x.L[x.i]).join('') / (c ? 100 : 1); return pre + (c ? z.toFixed(2) : k === 'fee' ? String(z) : z.toLocaleString('en-US')) + post; } };
+  }
+  if (k === 'amount') { const m = v.match(/([\d.,]+)\s*(kg|ml|g|l)\b/i), u = m ? m[2].toLowerCase() : 'g', L = AMOUNT(u), n = m ? parseFloat(!/^(kg|l)$/.test(u) && /^\d{1,3}(,\d{3})+$/.test(m[1]) ? m[1].replace(/,/g, '') : m[1].replace(',', '.')) : 500; return { cols: [col(L, n), { L: UNITS, i: UNITS.indexOf(u), unit: 1 }], unit: '', out: C => C[0].L[C[0].i] + ' ' + C[1].L[C[1].i] }; }
+  const [L, start, unit] = KIND[k] || KIND.g; return { cols: [col(L, v === '' ? start : num(v))], unit, out: C => String(C[0].L[C[0].i]) };
+}
+const near = (L, n) => L.reduce((b, x, i) => Math.abs(x - n) < Math.abs(L[b] - n) ? i : b, 0), col = (L, n) => { if (!L.includes(n) && n > L[0] && n < L.at(-1)) L = [...L, n].sort((a, b) => a - b); return { L, i: near(L, n) }; }; // my own odd number stands in the wheel too
+const rows = (c, n = 0) => c.L.map((v, i) => `<div role="option" id="wo${n}-${i}" data-v="${v}" aria-selected="${i === c.i}">${typeof v === 'number' && v > 9999 ? v.toLocaleString('en-US') : v}</div>`).join('');
+const fields = () => { const g = t?.closest('.two2,#pairform'); return g ? [...g.querySelectorAll('input[data-w]')].filter(e => e.offsetParent && !e.dataset.typed) : []; }, after = () => { const L = fields(), i = L.indexOf(t); return i < 0 ? null : L[i + 1] || null; };
+const title = e => e.getAttribute('aria-label') || e.closest('label')?.querySelector('b')?.innerText || '';
+function open(e, next) {
+  t = e; was = e.value; moved = false; mine = next !== 1; /* opened by a tap, not by “Next” */ typed = ''; W = plan(e); const n = title(e);
+  box.innerHTML = `<h3>${esc(n)}</h3><div class="ws"><i class="wb"></i>${W.dot || W.cols.length > 2 ? `<b class="wu" translate="no">${esc(W.unit)}</b>` : ''}${W.cols.map((c, i) => `${W.dot && i === W.dot ? '<span class="wd">.</span>' : ''}<div class="wc${W.cols.length > 2 ? ' d' : ''}" tabindex="0" role="listbox" data-c="${i}" aria-activedescendant="wo${i}-${c.i}" aria-label="${esc(n)}">${rows(c, i)}</div>`).join('')}${W.unit && !W.dot && W.cols.length < 3 ? `<b class="wu">${esc(W.unit)}</b>` : ''}</div><div class="wa"><button class="b q s" data-a="wtype">Type it</button>${after() ? '<button class="b s" data-a="wok">Done</button><button class="b p s" data-a="wnext">Next</button>' : '<button class="b p s" data-a="wok">Done</button>'}</div>`;
+  if (!box.open) box.showModal(); box.querySelectorAll('.wc').forEach((c, i) => { c.scrollTop = W.cols[i].i * ROW; c.addEventListener('scroll', () => turn(c, i), { passive: true }); }); box.querySelector('.wc').focus({ preventScroll: true });
+}
+const mark = (c, i) => { c.querySelector('[aria-selected=true]')?.setAttribute('aria-selected', 'false'); c.children[i]?.setAttribute('aria-selected', 'true'); c.setAttribute('aria-activedescendant', c.children[i]?.id || ''); };
+function turn(c, n) { const C = W?.cols[n]; if (!C) return; const i = clamp(Math.round(c.scrollTop / ROW), 0, C.L.length - 1); if (i === C.i) return; const before = C.L[C.i]; C.i = i; moved = true; mark(c, i);
+  if (C.unit) { const a = W.cols[0], v = a.L[a.i], big = u => /^(kg|l)$/.test(u), L = AMOUNT(C.L[i]), now = big(C.L[i]) === big(before) ? v : big(C.L[i]) ? v / 1000 : v * 1000; Object.assign(a, col(L, +now.toFixed(3))); const e = box.querySelector('.wc'); e.innerHTML = rows(a); e.setAttribute('aria-activedescendant', 'wo0-' + a.i); e.scrollTop = a.i * ROW; }
+  clearTimeout(wait); wait = setTimeout(write, 80); }
+function write() { clearTimeout(wait); wait = 0; if (!t || !W) return; const v = W.out(W.cols); if (t.value === v) return; t.value = v; t.dispatchEvent(new Event('input', { bubbles: true })); }
+const settle = (keep, go) => { if (!t) return; const k = t.dataset.w; if (keep && (moved || (!was && (BODY.test(k) || (mine && !go && !MONEY.test(k)))))) write(); /* an untouched wheel never changes what stood there, and passing by with “Next” fills nothing in */ if (t.value !== was) t.dispatchEvent(new Event('change', { bubbles: true })); };
+const done = keep => { settle(keep); t = W = null; box.close(); };
+const jump = (n, i, how = 'auto') => { const c = box.querySelectorAll('.wc')[n]; c.scrollTo({ top: clamp(i, 0, W.cols[n].L.length - 1) * ROW, behavior: how }); };
+Object.assign(ACT, { wok: () => done(true), wnext: () => { const n = after(); settle(true, 1); if (n) open(n, 1); }, wtype: () => { const e = t; if (moved) write(); t = W = null; box.close(); e.dataset.typed = 1; e.inputMode = /^(g|g0|pc|steps|kcal|min|days|age)$/.test(e.dataset.w) ? 'numeric' : e.dataset.w === 'amount' ? 'text' : 'decimal'; e.focus(); e.select?.(); } });
+box.addEventListener('click', e => { const o = e.target.closest('[role=option]'); if (o) { const c = o.parentNode, i = [...c.children].indexOf(o); return jump(+c.dataset.c, i); } if (e.target === box) { const r = box.getBoundingClientRect(); if (e.clientY < r.top || e.clientY > r.bottom || e.clientX < r.left || e.clientX > r.right) done(moved); } });
+box.addEventListener('cancel', e => { e.preventDefault(); if (t && t.value !== was) { t.value = was; t.dispatchEvent(new Event('input', { bubbles: true })); } t = W = null; box.close(); }); // Escape leaves the old number
+box.addEventListener('keydown', e => { if (!W) return; const c = document.activeElement.closest?.('.wc'), n = c ? +c.dataset.c : 0, C = W.cols[n]; if (/^Arrow(Up|Down)$/.test(e.key)) { e.preventDefault(); return jump(n, C.i + (e.key === 'ArrowDown' ? 1 : -1)); } if (/^Arrow(Left|Right)$/.test(e.key)) { e.preventDefault(); return box.querySelectorAll('.wc')[clamp(n + (e.key === 'ArrowRight' ? 1 : -1), 0, W.cols.length - 1)].focus({ preventScroll: true }); } if (e.key === 'Enter' && c) { e.preventDefault(); return done(true); }
+  if (/^[\d.]$/.test(e.key)) { e.preventDefault(); if (W.cols.length > 2) { jump(n, +e.key || 0); return box.querySelectorAll('.wc')[Math.min(n + 1, W.cols.length - 1)].focus({ preventScroll: true }); } typed = Date.now() - typedAt < 1200 ? typed + e.key : e.key; typedAt = Date.now(); if (C.L.every(x => typeof x === 'number')) jump(n, near(C.L, +typed || 0)); } });
+document.addEventListener('click', e => { const i = e.target.closest?.('input[data-w]'); if (i && !i.dataset.typed && !i.disabled && !i.readOnly) open(i); });
+document.addEventListener('focusout', e => { const i = e.target; if (i.dataset?.typed) { delete i.dataset.typed; i.inputMode = 'none'; } }); // the next tap brings the wheel again
+window.WHEEL = { open, KIND };
+}
