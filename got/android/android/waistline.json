@@ -1,0 +1,32 @@
+{
+ "app": "waistline",
+ "package": "com.waist.line",
+ "system": "Android 14",
+ "date": "2026-12-31 16:58Z",
+ "steps": [
+  {
+   "no": 1,
+   "words": "",
+   "fields": 0,
+   "choices": 0,
+   "signin": false,
+   "pay": false,
+   "permission": false
+  }
+ ],
+ "installed": true,
+ "install_note": "Performing Streamed Install\nSuccess\n",
+ "stopped": "no \"go on\" button left: the main screen, or a choice only a person can make",
+ "seconds": 12,
+ "crashed": false,
+ "crash": "",
+ "sum": {
+  "screens": 1,
+  "taps": 0,
+  "typed": 0,
+  "answers": 0,
+  "permissions": 0,
+  "signin_at": null,
+  "pay_at": null
+ }
+}
