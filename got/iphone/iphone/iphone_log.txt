@@ -1,0 +1,29 @@
+Xcode 16.4
+Build version 16F6
+
+    iPhone 16 Pro Max (A66857B3-93B2-4247-BE12-745766188F35) (Booted) 
+2.14.0
+build exit 65
+able, Equatable, Sendable {
+                                        ^
+Command SwiftCompile failed with a nonzero exit code
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker.xcodeproj: warning: The watchOS Simulator deployment target 'WATCHOS_DEPLOYMENT_TARGET' is set to 26.0, but the range of supported deployment target versions is 4.0 to 11.5.99. (in target 'FudAIWatchWidgetsExtension' from project 'calorietracker')
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker.xcodeproj: warning: The watchOS Simulator deployment target 'WATCHOS_DEPLOYMENT_TARGET' is set to 26.0, but the range of supported deployment target versions is 4.0 to 11.5.99. (in target 'FudAIWatchApp' from project 'calorietracker')
+note: Run script build phase 'Copy Workout Frames' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'calorietracker' from project 'calorietracker')
+note: Run script build phase 'Verify Workout Frames' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'calorietracker' from project 'calorietracker')
+note: Run script build phase 'Set App Name' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'calorietracker' from project 'calorietracker')
+** BUILD FAILED **
+
+Print: Entry, "CFBundleIdentifier", Does Not Exist
+installed File Doesn't Exist, Will Create: dd/Build/Products/Debug-watchsimulator/FudAIWatchApp.app/Info.plist
+An error was encountered processing the command (domain=IXErrorDomain, code=13):
+Simulator device failed to install the application.
+Missing bundle ID.
+Underlying error (domain=IXErrorDomain, code=13):
+	Failed to get bundle ID from /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Products/Debug-watchsimulator/FudAIWatchApp.app
+	Missing bundle ID.
+An error was encountered processing the command (domain=FBSOpenApplicationServiceErrorDomain, code=4):
+Simulator device failed to launch File Doesn't Exist, Will Create: dd/Build/Products/Debug-watchsimulator/FudAIWatchApp.app/Info.plist.
+Underlying error (domain=FBSOpenApplicationServiceErrorDomain, code=4):
+	The request to open "File Doesn't Exist, Will Create: dd/Build/Products/Debug-watchsimulator/FudAIWatchApp.app/Info.plist" failed.
+fud-ai {'screens': 1, 'taps': 0, 'signin_at': None, 'pay_at': None} no "go on" button left: the main screen, or a choice only a person can make

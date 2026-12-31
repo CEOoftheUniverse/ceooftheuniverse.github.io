@@ -1,0 +1,31 @@
+{
+ "app": "opennutritracker",
+ "package": "com.opennutritracker.ont.opennutritracker",
+ "system": "Android 14",
+ "date": "2026-12-31 16:33Z",
+ "steps": [
+  {
+   "no": 1,
+   "words": "Welcome to | OpenNutriTracker | Version 2.7.0 | OpenNutriTracker is a free and open-source calorie and nutrient tracker that respects your privacy. | To start, the app needs some information about you to calculate your daily calorie goal. All information about you is stored securely on your device. | I have read and accept the privacy policy. | Privacy policy | Send crash reports to help fix bugs. No food log or weight data is included. | Try Demo | Skip setup and explore the app with sample data. Accept the privacy policy first. | Uses only fictional sample data. Crash reports stay off unless you enable them later. Sample photos and food search may use the network. | START, Accept the priva",
+   "fields": 0,
+   "choices": 2,
+   "signin": false,
+   "pay": false,
+   "permission": false
+  }
+ ],
+ "installed": true,
+ "install_note": "Performing Streamed Install\nSuccess\n",
+ "stopped": "no \"go on\" button left: the main screen, or a choice only a person can make",
+ "seconds": 13,
+ "crashed": false,
+ "crash": "",
+ "sum": {
+  "screens": 1,
+  "taps": 0,
+  "typed": 0,
+  "permissions": 0,
+  "signin_at": null,
+  "pay_at": null
+ }
+}

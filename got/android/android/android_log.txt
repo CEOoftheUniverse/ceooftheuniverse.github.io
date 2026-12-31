@@ -1,0 +1,6 @@
+fud-ai {'screens': 4, 'taps': 3, 'typed': 0, 'permissions': 0, 'signin_at': None, 'pay_at': None} the same screen three times installed
+opennutritracker {'screens': 1, 'taps': 0, 'typed': 0, 'permissions': 0, 'signin_at': None, 'pay_at': None} no "go on" button left: the main screen, or a choice only a person can make installed
+waistline {'screens': 1, 'taps': 0, 'typed': 0, 'permissions': 0, 'signin_at': None, 'pay_at': None} no "go on" button left: the main screen, or a choice only a person can make installed
+energize {'screens': 4, 'taps': 3, 'typed': 1, 'permissions': 0, 'signin_at': None, 'pay_at': None} no "go on" button left: the main screen, or a choice only a person can make installed
+foodyou {'screens': 1, 'taps': 0, 'typed': 0, 'permissions': 0, 'signin_at': None, 'pay_at': None} goes on only after "I agree"; the test does not agree to contracts installed
+openfoodfacts {'screens': 1, 'taps': 0, 'typed': 0, 'permissions': 0, 'signin_at': None, 'pay_at': None} no "go on" button left: the main screen, or a choice only a person can make installed

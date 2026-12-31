@@ -1,0 +1,532 @@
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:A66857B3-93B2-4247-BE12-745766188F35, OS:26.2, name:iPhone 16 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:A66857B3-93B2-4247-BE12-745766188F35, OS:26.2, name:iPhone 16 Pro Max }
+/* com.apple.actool.document.warnings */
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/FudAIWatchApp/Assets.xcassets:.: warning: The minimum deployment target is set to 26.0, but the platform only knows how to compile for watchOS 11.5
+/* com.apple.actool.compilation-results */
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-watchsimulator/FudAIWatchApp.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-watchsimulator/FudAIWatchApp.build/assetcatalog_output/thinned/Assets.car
+
+Failed frontend command:
+/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c -filelist /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/sources-2 -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Services/ExerciseCatalogWarmup.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Stores/BodyMeasurementStore.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/ProfileComponents.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Services/WatchSnapshotSync.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNumberSum.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/VoiceAssistant/VoiceAssistantInstructions.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Services/HostedBackup.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Utilities/WorkoutSearchDebounce.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/SiriPhrasesSettingsView.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/VoiceAssistant/Views/VoiceAssistantSettingsView.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/AIProvider.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Services/AIRequestErrorPolicy.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/StrengthWorkoutRoutine.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/AppIntents/ExportFoodDiaryIntent.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/MascotCafeIntro.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/AnimatedExerciseVisual.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/WhisperBaseModelSettingsView.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Services/DailySummaryPolicy.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Services/WorkoutRestTimerController.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Services/ShareImportManager.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEmoji.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodEntryThumbnailView.swift -primary-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/VoiceAssistant/Views/VoiceMascotView.swift -supplementary-output-file-map /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/supplementaryOutputs-73 -emit-localized-strings -emit-localized-strings-path /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64 -target arm64-apple-ios17.6-simulator -Xllvm -aarch64-use-tbi -enable-objc-interop -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -I /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Products/Debug-iphonesimulator -no-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=4 -module-cache-path /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/ModuleCache.noindex -profile-generate -profile-coverage-mapping -swift-version 5 -enforce-exclusivity\=checked -Onone -D DEBUG -serialize-debugging-options -const-gather-protocols-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/calorietracker_const_extract_protocols.json -enable-upcoming-feature MemberImportVisibility -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios -resource-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift -enable-anonymous-context-mangled-names -file-compilation-dir /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios -Xcc -ivfsstatcache -Xcc /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -Xcc -I/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/calorietracker-generated-files.hmap -Xcc -I/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/calorietracker-own-target-headers.hmap -Xcc -I/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/calorietracker-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker-f8e535ffff5af9d67e3908883759467b-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/calorietracker-project-headers.hmap -Xcc -I/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/DerivedSources -Xcc -DDEBUG\=1 -module-name calorietracker -frontend-parseable-output -disable-clang-spi -target-sdk-version 18.5 -target-sdk-name iphonesimulator18.5 -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/ExerciseCatalogWarmup.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/BodyMeasurementStore.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/ProfileComponents.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/WatchSnapshotSync.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/FoodNumberSum.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/FoodRow.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/VoiceAssistantInstructions.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/HostedBackup.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/WorkoutSearchDebounce.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/SiriPhrasesSettingsView.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/VoiceAssistantSettingsView.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/AIProvider.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/AIRequestErrorPolicy.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/StrengthWorkoutRoutine.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/ExportFoodDiaryIntent.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/MascotCafeIntro.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/AnimatedExerciseVisual.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/WhisperBaseModelSettingsView.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/DailySummaryPolicy.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/WorkoutRestTimerController.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/OnboardingView.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/ShareImportManager.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/FoodEmoji.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/FoodEntryThumbnailView.o -o /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Build/Intermediates.noindex/calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/VoiceMascotView.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/ExerciseCatalogWarmup.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/BodyMeasurementStore.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/ProfileComponents.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/WatchSnapshotSync.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/FoodNumberSum.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/FoodRow.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/VoiceAssistantInstructions.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/HostedBackup.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/WorkoutSearchDebounce.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/SiriPhrasesSettingsView.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/VoiceAssistantSettingsView.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/AIProvider.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/AIRequestErrorPolicy.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/StrengthWorkoutRoutine.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/ExportFoodDiaryIntent.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/MascotCafeIntro.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/AnimatedExerciseVisual.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/WhisperBaseModelSettingsView.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/DailySummaryPolicy.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/WorkoutRestTimerController.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/OnboardingView.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/ShareImportManager.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/FoodEmoji.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/FoodEntryThumbnailView.o -index-unit-output-path /calorietracker.build/Debug-iphonesimulator/calorietracker.build/Objects-normal/arm64/VoiceMascotView.o -index-store-path /Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/dd/Index.noindex/DataStore -index-system-modules
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:33: error: cannot find type 'nonisolated' in scope
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                ^~~~~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift:15:33: error: value of type 'FoodEntry' has no member 'servingSizeGrams'
+        guard let grams = entry.servingSizeGrams else {
+                          ~~~~~ ^~~~~~~~~~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift:16:34: error: value of type 'FoodEntry' has no member 'reviewSelectedServingQuantity'
+            let quantity = entry.reviewSelectedServingQuantity ?? 1
+                           ~~~~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift:21:37: error: value of type 'FoodEntry' has no member 'selectedServingUnit'
+        if let selectedUnit = entry.selectedServingUnit,
+                              ~~~~~ ^~~~~~~~~~~~~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift:22:33: error: value of type 'FoodEntry' has no member 'selectedServingQuantity'
+           let quantity = entry.selectedServingQuantity,
+                          ~~~~~ ^~~~~~~~~~~~~~~~~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift:24:85: error: value of type 'FoodEntry' has no member 'servingUnitOptions'
+            let option = ServingUnitOption.option(matching: selectedUnit, in: entry.servingUnitOptions)
+                                                                              ~~~~~ ^~~~~~~~~~~~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift:71:44: error: value of type 'FoodEntry' has no member 'listThumbnailAdditionalPhotoCount'
+                    additionalCount: entry.listThumbnailAdditionalPhotoCount,
+                                     ~~~~~ ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift:96:32: error: value of type 'FoodEntry' has no member 'name'
+                    Text(entry.name)
+                         ~~~~~ ^~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift:126:20: error: value of type 'FoodEntry' has no member 'timeString'
+        Text(entry.timeString)
+             ~~~~~ ^~~~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/FoodRow.swift:136:48: error: value of type 'FoodEntry' has no member 'calories'
+            Text(energyUnit.format(kcal: entry.calories))
+                                         ~~~~~ ^~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/AIProvider.swift:113:31: warning: converting function value of type '@MainActor (Gemma4LocalModelManager.Variant) -> Bool' to '(Gemma4LocalModelManager.Variant) -> Bool' loses global actor 'MainActor'; this is an error in the Swift 6 language mode
+        localGemmaVariant.map(Gemma4LocalModelManager.isCurrentDeviceSelectable) ?? true
+                              ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift:790:28: error: type 'MealType' has no member 'breakfast'
+            icon: MealType.breakfast.icon,
+                  ~~~~~~~~ ^~~~~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift:796:28: error: type 'MealType' has no member 'lunch'
+            icon: MealType.lunch.icon,
+                  ~~~~~~~~ ^~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift:802:28: error: type 'MealType' has no member 'dinner'
+            icon: MealType.dinner.icon,
+                  ~~~~~~~~ ^~~~~~
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift:815:47: error: result builder 'ChartContentBuilder' does not implement any 'buildBlock' or a combination of 'buildPartialBlock(first:)' and 'buildPartialBlock(accumulated:next:)' with sufficient availability for this call site
+                ForEach(Self.sampleReminders) { reminder in
+                                              ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift:815:47: error: result builder 'ChartContentBuilder' does not implement any 'buildBlock' or a combination of 'buildPartialBlock(first:)' and 'buildPartialBlock(accumulated:next:)' with sufficient availability for this call site
+                ForEach(Self.sampleReminders) { reminder in
+                                              ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift:815:47: error: result builder 'ChartContentBuilder' does not implement any 'buildBlock' or a combination of 'buildPartialBlock(first:)' and 'buildPartialBlock(accumulated:next:)' with sufficient availability for this call site
+                ForEach(Self.sampleReminders) { reminder in
+                                              ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift:815:47: error: result builder 'ChartContentBuilder' does not implement any 'buildBlock' or a combination of 'buildPartialBlock(first:)' and 'buildPartialBlock(accumulated:next:)' with sufficient availability for this call site
+                ForEach(Self.sampleReminders) { reminder in
+                                              ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift:815:17: error: generic parameter 'C' could not be inferred
+                ForEach(Self.sampleReminders) { reminder in
+                ^
+SwiftUICore.ForEach.init:2:8: note: in call to initializer
+public init<C>(_ data: Binding<C>, @ViewBuilder content: @escaping (Binding<C.Element>) -> Content) where Data == LazyMapSequence<C.Indices, (C.Index, ID)>, ID == C.Element.ID, C : MutableCollection, C : RandomAccessCollection, C.Element : Identifiable, C.Index : Hashable}
+       ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Views/OnboardingView.swift:817:52: error: cannot convert value of type 'Binding<Subject>' to expected argument type 'String'
+                        Image(systemName: reminder.icon)
+                                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:165:34: error: expected '{' in extension
+extension FoodEntry: nonisolated NutrientCarrying {}
+                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:166:50: error: expected '{' in extension
+extension MealMicronutrientSnapshot: nonisolated NutrientCarrying {}
+                                                 ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodNutrient.swift:167:51: error: expected '{' in extension
+extension GeminiService.FoodAnalysis: nonisolated NutrientCarrying {}
+                                                  ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:81:36: error: expected '{' in enum
+enum MealType: String, nonisolated Codable, CaseIterable {
+                                   ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodEntry.swift:354:45: error: expected '{' in struct
+struct FoodEntry: Identifiable, nonisolated Codable {
+                                            ^
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/FoodProductMetadata.swift:6:41: error: expected '{' in struct
+struct FoodProductMetadata: nonisolated Codable, Equatable, Sendable {
+                                        ^
+Command SwiftCompile failed with a nonzero exit code
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker.xcodeproj: warning: The watchOS Simulator deployment target 'WATCHOS_DEPLOYMENT_TARGET' is set to 26.0, but the range of supported deployment target versions is 4.0 to 11.5.99. (in target 'FudAIWatchWidgetsExtension' from project 'calorietracker')
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker.xcodeproj: warning: The watchOS Simulator deployment target 'WATCHOS_DEPLOYMENT_TARGET' is set to 26.0, but the range of supported deployment target versions is 4.0 to 11.5.99. (in target 'FudAIWatchApp' from project 'calorietracker')
+note: Run script build phase 'Copy Workout Frames' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'calorietracker' from project 'calorietracker')
+note: Run script build phase 'Verify Workout Frames' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'calorietracker' from project 'calorietracker')
+note: Run script build phase 'Set App Name' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'calorietracker' from project 'calorietracker')
+** BUILD FAILED **
+

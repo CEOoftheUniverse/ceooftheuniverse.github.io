@@ -1,0 +1,23 @@
+{
+ "app": "fud-ai",
+ "package": "File Doesn't Exist, Will Create: dd/Build/Products/Debug-watchsimulator/FudAIWatchApp.app/Info.plist",
+ "system": "iPhone 16 Pro Max (A66857B3-93B2-4247-BE12-745766188F35) (Booted)",
+ "date": "2026-12-31 16:47Z",
+ "steps": [
+  {
+   "no": 1,
+   "words": "Fitness | Watch | Contacts | Files | Preview | 2 apps | maestro-driver-iosUITests-Runner | Page 2 of 2 | Search | Dock | Safari | Messages | 4:49 PM | No signal | SSID, 3 of 3 Wi-Fi bars | Not charging",
+   "fields": 0,
+   "signin": false,
+   "pay": false
+  }
+ ],
+ "stopped": "no \"go on\" button left: the main screen, or a choice only a person can make",
+ "seconds": 117,
+ "sum": {
+  "screens": 1,
+  "taps": 0,
+  "signin_at": null,
+  "pay_at": null
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "app": "fud-ai",
+ "package": "com.apoorvdarshan.calorietracker",
+ "system": "Android 14",
+ "date": "2026-12-31 16:32Z",
+ "steps": [
+  {
+   "no": 1,
+   "words": "Fud AI logo | Eat Smart, | Live Better | Just snap, track, and thrive. Your nutrition, simplified. | Snap a photo — AI logs it | Coach that knows your data | 870+ exercise library | Home screen widgets | Get Started | Used Fud AI before?",
+   "fields": 0,
+   "choices": 0,
+   "signin": false,
+   "pay": false,
+   "permission": false,
+   "pressed": "Get Started"
+  },
+  {
+   "no": 2,
+   "words": "Back | What's your sex? | This helps us calculate your metabolism | Male | Female | Continue",
+   "fields": 0,
+   "choices": 2,
+   "signin": false,
+   "pay": false,
+   "permission": false,
+   "pressed": "Continue"
+  },
+  {
+   "no": 3,
+   "words": "Back | What's your sex? | This helps us calculate your metabolism | Male | Female | Continue",
+   "fields": 0,
+   "choices": 2,
+   "signin": false,
+   "pay": false,
+   "permission": false,
+   "pressed": "Continue"
+  },
+  {
+   "no": 4,
+   "words": "Back | What's your sex? | This helps us calculate your metabolism | Male | Female | Continue",
+   "fields": 0,
+   "choices": 2,
+   "signin": false,
+   "pay": false,
+   "permission": false
+  }
+ ],
+ "installed": true,
+ "install_note": "Performing Streamed Install\nSuccess\n",
+ "stopped": "the same screen three times",
+ "seconds": 33,
+ "crashed": false,
+ "crash": "",
+ "sum": {
+  "screens": 4,
+  "taps": 3,
+  "typed": 0,
+  "permissions": 0,
+  "signin_at": null,
+  "pay_at": null
+ }
+}

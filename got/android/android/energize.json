@@ -1,0 +1,62 @@
+{
+ "app": "energize",
+ "package": "com.flasskamp.energize",
+ "system": "Android 14",
+ "date": "2026-12-31 16:33Z",
+ "steps": [
+  {
+   "no": 1,
+   "words": "Getting started | 33 | Welcome to Energize | Energize helps you track your eating habits and reach your personal goals while respecting your privacy. | Nutrition values can be inaccurate and calculated targets are estimates intended as guidance, not medical advice. | Personal data is stored on this device and not sent to third parties. Searches are sent only to online food databases you enable. | Open privacy policy | Next",
+   "fields": 0,
+   "choices": 0,
+   "signin": false,
+   "pay": false,
+   "permission": false,
+   "pressed": "Next"
+  },
+  {
+   "no": 2,
+   "words": "Getting started | 67 | Select food databases | Choose sources for food search. | Swiss Food Composition Database Offline EN · DE · FR · IT Swiss foods | Open Food Facts Online Many languages Products, supports barcodes | USDA FoodData Central Online EN US foods and products | Databases use your device language when supported, otherwise English. | Back | Next",
+   "fields": 0,
+   "choices": 3,
+   "signin": false,
+   "pay": false,
+   "permission": false,
+   "pressed": "Next"
+  },
+  {
+   "no": 3,
+   "words": "Getting started | 100 | Easy personalization | Enter a few body values to calculate suggested targets if desired. | 1 Age & Sex | Sex Not specified | Next | 2 Weight & Body height | 3 Behaviour and target | Back | Skip",
+   "fields": 1,
+   "choices": 0,
+   "signin": false,
+   "pay": false,
+   "permission": false,
+   "typed": 1,
+   "pressed": "Skip"
+  },
+  {
+   "no": 4,
+   "words": "Default time of consumption | 12/31/2026 | 4:34 PM | Show menu | 0, Energy 0 kcal | 0, Protein 0 g | 0, Carbs 0 g | 0, Fat 0 g | Tracking Tab 1 of 3 | Custom Food Tab 2 of 3 | Settings Tab 3 of 3",
+   "fields": 0,
+   "choices": 0,
+   "signin": false,
+   "pay": false,
+   "permission": false
+  }
+ ],
+ "installed": true,
+ "install_note": "Performing Streamed Install\nSuccess\n",
+ "stopped": "no \"go on\" button left: the main screen, or a choice only a person can make",
+ "seconds": 35,
+ "crashed": false,
+ "crash": "",
+ "sum": {
+  "screens": 4,
+  "taps": 3,
+  "typed": 1,
+  "permissions": 0,
+  "signin_at": null,
+  "pay_at": null
+ }
+}
