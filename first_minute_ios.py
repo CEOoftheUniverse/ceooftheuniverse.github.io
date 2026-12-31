@@ -33,7 +33,7 @@ def words():
 
 r = dict(app=name, package=app, system=open('out/iphone/device.txt').read().strip(), date=time.strftime('%Y-%m-%d %H:%MZ', time.gmtime()), steps=[])
 t0, seen = time.time(), {}
-for k in range(22):
+for k in range(26):
     sp.run(['xcrun', 'simctl', 'io', udid, 'screenshot', f'{out}/{name}_{k + 1:02d}.png'], capture_output=True)
     W, fields = words()
     allw = ' | '.join(W)
@@ -51,6 +51,14 @@ for k in range(22):
         r['stopped'] = 'goes on only after "I agree"; the test does not agree to contracts' if agree else 'no "go on" button left: the main screen, or a choice only a person can make'
         break
     step['pressed'] = hit
+    if seen[sig] == 2:  # "go on" did nothing: take the first answer offered (made-up person)
+        own = [w for w in W if 1 < len(w) < 26 and not re.search(r'back|\?|:|%|wi-?fi|signal|charging|battery', w, re.I) and not any(re.search(rx, w, re.I) for rx in GO)]
+        if own:
+            step['answered'] = own[0] if len(own) == 1 else own[1] if re.search(r' ', own[0]) else own[0]
+            with open('tap.yaml', 'w') as f:
+                f.write(f'appId: {app}\n---\n- tapOn:\n    text: {json.dumps(re.escape(step["answered"]))}\n')
+            sp.run(['maestro', '--device', udid, 'test', 'tap.yaml'], capture_output=True, timeout=180)
+            time.sleep(1)
     with open('tap.yaml', 'w') as f:
         f.write(f'appId: {app}\n---\n- tapOn:\n    text: {json.dumps(re.escape(hit))}\n')
     sp.run(['maestro', '--device', udid, 'test', 'tap.yaml'], capture_output=True, timeout=180)

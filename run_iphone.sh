@@ -2,6 +2,7 @@
 # iPhone simulator: builds the open-source rival Fud AI from its public code (MIT) and looks at its first minute.
 # Maestro reads the screen and presses; it never agrees to a contract and never signs in.
 mkdir -p out/iphone
+X=$(ls -d /Applications/Xcode_2[6-9]*.app 2>/dev/null | grep -vi beta | sort -V | tail -1); [ -n "$X" ] && sudo xcode-select -s "$X"
 xcodebuild -version
 UDID=$(xcrun simctl list devices available -j | python3 -c "
 import json,sys
@@ -15,8 +16,9 @@ git clone -q --depth 1 --branch "$(cat fud_ios_tag.txt)" https://github.com/apoo
 cd fud/ios
 set -o pipefail
 xcodebuild -project calorietracker.xcodeproj -scheme calorietracker -configuration Debug -sdk iphonesimulator -destination "id=$UDID" -derivedDataPath ../../dd CODE_SIGNING_ALLOWED=NO -quiet build > ../../out/iphone/fud_build.txt 2>&1
-echo "build exit $?"; tail -c 1500 ../../out/iphone/fud_build.txt; cd ../..
-APP=$(find dd/Build/Products -maxdepth 2 -name '*.app' | head -1); [ -z "$APP" ] && { echo "Fud AI did not build"; exit 0; }
+echo "build exit $?"; grep -m 12 "error:" ../../out/iphone/fud_build.txt; tail -c 700 ../../out/iphone/fud_build.txt; cd ../..
+APP=$(find dd/Build/Products/Debug-iphonesimulator -maxdepth 1 -name '*.app' | grep -vi 'runner\|watch' | head -1)
+[ -z "$APP" ] || [ ! -f "$APP/Info.plist" ] && { echo "Fud AI did not build"; exit 1; }
 ID=$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$APP/Info.plist"); echo "installed $ID"
 xcrun simctl install "$UDID" "$APP"; xcrun simctl launch "$UDID" "$ID"; sleep 12
 python3 first_minute_ios.py fud-ai "$ID" "$UDID" out/iphone

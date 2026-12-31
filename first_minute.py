@@ -93,6 +93,14 @@ if r['installed']:
             r['stopped'] = 'the same screen three times'
             break
         g = push(ns)
+        if seen[sig] == 2:  # "go on" did nothing: the screen wants an answer, so the first one offered is taken (made-up person)
+            low = max([n['b'][3] for n in ns if n['b'][3]] or [0])
+            box = [n for n in ns if n['c'] and n['on'] and low * .15 < n['b'][1] and n['b'][3] < low * .86 and not n['e']]
+            if box:
+                adb('shell', 'input', 'tap', *map(str, mid(box[0]['b'])))
+                step['answered'] = next((n['t'] for n in ns if n['t'] and n['b'][0] >= box[0]['b'][0] and n['b'][1] >= box[0]['b'][1] and n['b'][2] <= box[0]['b'][2] and n['b'][3] <= box[0]['b'][3]), 'first answer')
+                time.sleep(1)
+                g = push(nodes(tree())) or g
         empty = [n for n in ns if n['e'] and not re.search(r'\d', n['t'])]
         if empty:
             for v, n in zip(['30', '170', '70', '65', '1'], empty):
@@ -117,7 +125,7 @@ if r['installed']:
     r['crashed'] = pkg in crash
     r['crash'] = crash[-600:] if r['crashed'] else ''
     S = r['steps']
-    r['sum'] = dict(screens=len(S), taps=sum('pressed' in s for s in S), typed=sum(s.get('typed', 0) for s in S),
+    r['sum'] = dict(screens=len(S), taps=sum('pressed' in s for s in S), typed=sum(s.get('typed', 0) for s in S), answers=sum('answered' in s for s in S),
                     permissions=sum(s['permission'] for s in S), signin_at=next((s['no'] for s in S if s['signin']), None),
                     pay_at=next((s['no'] for s in S if s['pay']), None))
     adb('uninstall', pkg)

@@ -28,7 +28,7 @@ jobs:
           arch: x86_64
           profile: pixel_7
           disk-size: 6G
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated
           script: bash run_android.sh 2>&1 | tee android_log.txt
       - name: Keep pictures small
         if: always()
@@ -41,12 +41,12 @@ jobs:
         if: always()
         with: { name: android, path: small }
   iphone:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - name: First minute on an iPhone simulator
-        run: bash run_iphone.sh 2>&1 | tee iphone_log.txt
+        run: set -o pipefail; bash run_iphone.sh 2>&1 | tee iphone_log.txt
       - name: Keep pictures small
         if: always()
         run: |
