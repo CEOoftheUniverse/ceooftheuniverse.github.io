@@ -1,0 +1,71 @@
+name: phones
+# Real Android emulator and real iPhone simulator on GitHub's own machines. Runs only for the branch app-tests.
+# The pictures and counts come back as a commit on the branch app-tests-results-<number of the run>, a new one each time.
+on:
+  push:
+    branches: [app-tests]
+permissions:
+  contents: write
+concurrency:
+  group: phones
+  cancel-in-progress: true
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Let the emulator use the machine's speed support
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: First minute of each app
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          disk-size: 6G
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash run_android.sh 2>&1 | tee android_log.txt
+      - name: Keep pictures small
+        if: always()
+        run: |
+          mkdir -p out/android; cp android_log.txt out/android/ 2>/dev/null || true
+          sudo apt-get install -y -qq webp >/dev/null
+          mkdir -p small/android; cp out/android/*.json out/android/*.txt small/android/ 2>/dev/null || true
+          for f in out/android/*.png; do [ -e "$f" ] && cwebp -quiet -q 70 -resize 540 0 "$f" -o "small/android/$(basename "${f%.png}").webp"; done; ls -la small/android | tail -80
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: android, path: small }
+  iphone:
+    runs-on: macos-15
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - name: First minute on an iPhone simulator
+        run: bash run_iphone.sh 2>&1 | tee iphone_log.txt
+      - name: Keep pictures small
+        if: always()
+        run: |
+          mkdir -p out/iphone; cp iphone_log.txt out/iphone/ 2>/dev/null || true
+          mkdir -p small/iphone; cp out/iphone/*.json out/iphone/*.txt small/iphone/ 2>/dev/null || true
+          for f in out/iphone/*.png; do [ -e "$f" ] && sips -s format jpeg -s formatOptions 70 --resampleWidth 540 "$f" --out "small/iphone/$(basename "${f%.png}").jpg" >/dev/null; done; ls -la small/iphone | tail -60
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: iphone, path: small }
+  results:
+    needs: [android, iphone]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: got }
+      - name: Bring the results back as a commit
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b app-tests-results-${{ github.run_number }}; git add got; git commit -qm "Phone test results of run ${{ github.run_number }}"
+          git push origin app-tests-results-${{ github.run_number }}
