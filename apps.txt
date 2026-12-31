@@ -1,6 +1,5 @@
 fud-ai|com.apoorvdarshan.calorietracker|https://github.com/apoorvdarshan/fud-ai/releases/download/android-v9.6.0/fudai-v9.6.0.apk
 opennutritracker|com.opennutritracker.ont.opennutritracker|https://github.com/simonoppowa/OpenNutriTracker/releases/download/v2.7.0/app-release.apk
-waistline|com.waist.line|https://f-droid.org/repo/com.waist.line_31101.apk
-energize|com.flasskamp.energize|https://f-droid.org/repo/com.flasskamp.energize_373.apk
-foodyou|com.maksimowiczm.foodyou|https://f-droid.org/repo/com.maksimowiczm.foodyou_123.apk
-openfoodfacts|openfoodfacts.github.scrachx.openfood|https://f-droid.org/repo/openfoodfacts.github.scrachx.openfood_1576.apk
+waistline|com.waist.line|https://github.com/davidhealey/waistline/releases/download/3.11.1/waistline-release.apk
+foodyou|com.maksimowiczm.foodyou|https://github.com/maksimowiczm/FoodYou/releases/download/4.0.0-alpha.2/food-you-4.0.0-alpha.2.apk
+openfoodfacts|openfoodfacts.github.scrachx.openfood|https://github.com/openfoodfacts/smooth-app/releases/download/v4.25.0/openfoodfacts-main_fdroid-v4.25.0.apk

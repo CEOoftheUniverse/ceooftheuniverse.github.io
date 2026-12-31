@@ -13,6 +13,7 @@ xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b | tail -1
 xcrun simctl list devices booted | grep -i iphone | tee out/iphone/device.txt
 curl -fsSL https://get.maestro.mobile.dev | bash > /dev/null 2>&1; export PATH="$PATH:$HOME/.maestro/bin" MAESTRO_CLI_NO_ANALYTICS=1; maestro --version
 git clone -q --depth 1 --branch "$(cat fud_ios_tag.txt)" https://github.com/apoorvdarshan/fud-ai.git fud || exit 0
+python3 strip_ios27.py fud/ios/calorietracker/Services/OnDeviceFoodService.swift
 cd fud/ios
 set -o pipefail
 xcodebuild -project calorietracker.xcodeproj -scheme calorietracker -configuration Debug -sdk iphonesimulator -destination "id=$UDID" -derivedDataPath ../../dd CODE_SIGNING_ALLOWED=NO -quiet build > ../../out/iphone/fud_build.txt 2>&1

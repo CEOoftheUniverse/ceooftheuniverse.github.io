@@ -18,8 +18,9 @@ def adb(*a, t=60):
 
 def tree():
     for _ in range(4):
-        adb('shell', 'uiautomator', 'dump', '/sdcard/u.xml', t=40)
-        x = adb('shell', 'cat', '/sdcard/u.xml')
+        f = f'/sdcard/u{time.time_ns()}.xml'  # a new name each time: an old file once made one app look like the app before it
+        adb('shell', 'uiautomator', 'dump', f, t=40)
+        x = adb('shell', 'cat', f)
         if '<node' in x:
             return x
         time.sleep(2)
