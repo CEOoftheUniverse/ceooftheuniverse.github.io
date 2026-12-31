@@ -65,7 +65,11 @@ def push(ns):
 
 r = dict(app=name, package=pkg, system='Android ' + adb('shell', 'getprop', 'ro.build.version.release').strip(),
          date=time.strftime('%Y-%m-%d %H:%MZ', time.gmtime()), steps=[])
+before = set(adb('shell', 'pm', 'list', 'packages').split())
 i = sp.run(['adb', 'install', '-r', apk], capture_output=True, timeout=400)
+new = [x.split(':')[1] for x in set(adb('shell', 'pm', 'list', 'packages').split()) - before if ':' in x]
+if len(new) == 1 and new[0] != pkg:  # the file from the maker can carry another name than the one in a store
+    r['package'] = pkg = new[0]
 r['installed'] = b'Success' in i.stdout
 r['install_note'] = (i.stdout + i.stderr).decode('utf-8', 'replace')[-200:]
 if r['installed']:
@@ -90,6 +94,9 @@ if r['installed']:
         if ns and pkg not in inside and not step['permission']:
             step['left_app'] = ns[0]['p']
         r['steps'].append(step)
+        if k == 0 and 'left_app' in step and 'launcher' in step['left_app']:
+            r['stopped'] = 'the app did not start'
+            break
         if seen[sig] > 2:
             r['stopped'] = 'the same screen three times'
             break
