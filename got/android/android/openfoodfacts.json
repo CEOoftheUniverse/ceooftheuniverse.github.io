@@ -1,0 +1,33 @@
+{
+ "app": "openfoodfacts",
+ "package": "openfoodfacts.github.scrachx.openfood",
+ "system": "Android 14",
+ "date": "2026-12-31 18:14Z",
+ "steps": [
+  {
+   "no": 1,
+   "words": "Thu, Dec 31 | Gmail | Photos | YouTube | Home | Phone | Messages | Chrome | OpenFoodFacts | Search | Google app | Voice search | Google Lens",
+   "fields": 0,
+   "choices": 0,
+   "signin": false,
+   "pay": false,
+   "permission": false,
+   "left_app": "com.google.android.apps.nexuslauncher"
+  }
+ ],
+ "installed": true,
+ "install_note": "Performing Streamed Install\nSuccess\n",
+ "stopped": "no \"go on\" button left: the main screen, or a choice only a person can make",
+ "seconds": 12,
+ "crashed": false,
+ "crash": "",
+ "sum": {
+  "screens": 1,
+  "taps": 0,
+  "typed": 0,
+  "answers": 0,
+  "permissions": 0,
+  "signin_at": null,
+  "pay_at": null
+ }
+}
