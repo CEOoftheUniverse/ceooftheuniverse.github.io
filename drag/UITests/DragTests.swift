@@ -29,9 +29,12 @@ final class DragTests: XCTestCase {
         let a = XCTAttachment(screenshot: app.screenshot()); a.name = name; a.lifetime = .keepAlways; return a
     }
     func testAll() {
-        run("page.html?v=old", "old page")
-        run("page.html?v=new", "new page")
-        run("frame.html?v=old", "old frame")
-        run("frame.html?v=new", "new frame")
+        run("page.html?v=win", "page, window listens")
+        run("page.html?v=el", "page, tiles listen")
+        run("frame.html?v=win", "frame, window listens")
+        run("frame.html?v=el", "frame, tiles listen")
+        run("frame.html?v=el&s=same", "frame same origin, tiles listen")
+        run("frame.html?v=win&s=other", "frame other address, window listens")
+        run("frame.html?v=el&s=other", "frame other address, tiles listen")
     }
 }
