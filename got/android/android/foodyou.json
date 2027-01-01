@@ -1,0 +1,32 @@
+{
+ "app": "foodyou",
+ "package": "com.maksimowiczm.foodyou4",
+ "system": "Android 14",
+ "date": "2027-01-01 10:26Z",
+ "steps": [
+  {
+   "no": 1,
+   "words": "Food You | Mateusz Maksimowicz | Privacy policy | This app is open-source and respects your privacy. All personal data stays on your device. | Before you start | Agree & Continue",
+   "fields": 0,
+   "choices": 0,
+   "signin": false,
+   "pay": false,
+   "permission": false
+  }
+ ],
+ "installed": true,
+ "install_note": "Performing Streamed Install\nSuccess\n",
+ "stopped": "goes on only after \"I agree\"; the test does not agree to contracts",
+ "seconds": 13,
+ "crashed": false,
+ "crash": "",
+ "sum": {
+  "screens": 1,
+  "taps": 0,
+  "typed": 0,
+  "answers": 0,
+  "permissions": 0,
+  "signin_at": null,
+  "pay_at": null
+ }
+}

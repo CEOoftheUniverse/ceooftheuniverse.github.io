@@ -1,0 +1,33 @@
+{
+ "app": "openfoodfacts",
+ "package": "org.openfoodfacts.scanner",
+ "system": "Android 14",
+ "date": "2027-01-01 10:27Z",
+ "steps": [
+  {
+   "no": 1,
+   "words": "Fri, Jan 1 | Gmail | Photos | YouTube | Home | Phone | Messages | Chrome | OpenFoodFacts | Search | Google app | Voice search | Google Lens",
+   "fields": 0,
+   "choices": 0,
+   "signin": false,
+   "pay": false,
+   "permission": false,
+   "left_app": "com.google.android.apps.nexuslauncher"
+  }
+ ],
+ "installed": true,
+ "install_note": "Performing Streamed Install\nSuccess\n",
+ "stopped": "the app did not start",
+ "seconds": 13,
+ "crashed": true,
+ "crash": "27:17.706  4743  4743 E AndroidRuntime: \tat t40.call(r8-map-id-f10fe8f31d8c06d8278e61d6b1207be76249f272af971a38f9a54e19d1baa57b:15)\n01-01 10:27:17.706  4743  4743 E AndroidRuntime: \tat java.util.concurrent.FutureTask.run(FutureTask.java:264)\n01-01 10:27:17.706  4743  4743 E AndroidRuntime: \tat java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)\n01-01 10:27:17.706  4743  4743 E AndroidRuntime: \tat java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)\n01-01 10:27:17.706  4743  4743 E AndroidRuntime: \tat java.lang.Thread.run(Thread.java:1012)\n",
+ "sum": {
+  "screens": 1,
+  "taps": 0,
+  "typed": 0,
+  "answers": 0,
+  "permissions": 0,
+  "signin_at": null,
+  "pay_at": null
+ }
+}

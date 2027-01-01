@@ -1,0 +1,2 @@
+foodyou {'screens': 1, 'taps': 0, 'typed': 0, 'answers': 0, 'permissions': 0, 'signin_at': None, 'pay_at': None} goes on only after "I agree"; the test does not agree to contracts installed
+openfoodfacts {'screens': 1, 'taps': 0, 'typed': 0, 'answers': 0, 'permissions': 0, 'signin_at': None, 'pay_at': None} the app did not start installed

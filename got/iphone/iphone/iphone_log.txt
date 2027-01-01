@@ -1,0 +1,15 @@
+Xcode 26.6
+Build version 17F113
+
+    iPhone 17 Pro Max (5BE88E82-DDE6-4997-8300-42700B0FD914) (Booted) 
+2.14.0
+places left out for the test: 7
+build exit 65
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/MissingNutrients.swift:33:18: error: no exact matches in call to subscript 
+/Users/runner/work/ceooftheuniverse.github.io/ceooftheuniverse.github.io/fud/ios/calorietracker/Models/MissingNutrients.swift:33:69: error: cannot convert value of type '[String]' to expected argument type 'Double'
+te: Run script build phase 'Copy Workout Frames' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'calorietracker' from project 'calorietracker')
+note: Run script build phase 'Verify Workout Frames' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'calorietracker' from project 'calorietracker')
+note: Run script build phase 'Set App Name' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'calorietracker' from project 'calorietracker')
+** BUILD FAILED **
+
+Fud AI did not build
