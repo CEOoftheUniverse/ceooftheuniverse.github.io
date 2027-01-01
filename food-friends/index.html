@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https://sgwidhhhyvaknwivrowi.supabase.co data: blob:; connect-src https://sgwidhhhyvaknwivrowi.supabase.co; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https://sgwidhhhyvaknwivrowi.supabase.co data: blob:; connect-src https://sgwidhhhyvaknwivrowi.supabase.co https://api.mymemory.translated.net; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
 <title>Food friends</title>
 <style>
 :root {
@@ -135,6 +135,7 @@ legend { font-weight:700; margin-bottom:9px }
 output { color:var(--main); font-size:18px }
 .comment { display:flex; gap:10px; align-items:flex-start; border-bottom:1px solid var(--line); padding-block:8px 14px }
 .comment p { white-space:pre-wrap }
+.quiet { border:0; background:none; color:var(--main); font:inherit; font-size:14px; font-weight:700; min-height:44px; padding:0 8px 0 0; cursor:pointer; touch-action:manipulation } .quiet:disabled { opacity:.5 }
 .feedback { color:var(--main); font-weight:650; font-size:15px; overflow-wrap:anywhere }
 .feedback:empty { display:none }
 dialog .feedback { position:sticky; bottom:0; padding:12px 20px; background:var(--tint); z-index:2 }
@@ -219,6 +220,7 @@ const API = 'https://sgwidhhhyvaknwivrowi.supabase.co/functions/v1/api';
 
 const T = {
   en: {
+    translate: "Translate", original: "Show the original", via: "Translated by MyMemory. The comment’s words are sent there.",
     brand: "Food friends", language: "Language", langName: "English", camera: "Add a photo", profile: "My page",
     all: "All", meal: "Meals", workout: "Workouts", thing: "Things", outfit: "Outfits",
     people: "People", back: "Back", more: "Load more", menu: "More options", like: "Like", unlike: "Unlike", comments: "Comments",
@@ -239,6 +241,7 @@ const T = {
     "sample1": "Strawberry pancakes", "sample2": "Ramen with egg", "sample3": "Post-workout smoothie", "sample4": "Egg and avocado toast", "sample5": "My rice ball apron", "sample6": "New bento box"
   },
   ko: {
+    translate: "번역하기", original: "원문 보기", via: "MyMemory 번역이에요. 댓글 내용이 그곳으로 전송돼요.",
     brand: "Food friends", language: "언어", langName: "한국어", camera: "사진 추가", profile: "내 페이지",
     all: "전체", meal: "식사", workout: "운동", thing: "물건", outfit: "옷차림",
     people: "사람들", back: "뒤로", more: "더 보기", menu: "더 많은 옵션", like: "좋아요", unlike: "좋아요 취소", comments: "댓글",
@@ -259,6 +262,7 @@ const T = {
     "sample1": "딸기 팬케이크", "sample2": "달걀 라멘", "sample3": "운동 후 스무디", "sample4": "달걀 아보카도 토스트", "sample5": "내 주먹밥 앞치마", "sample6": "새 도시락통"
   },
   uk: {
+    translate: "Перекласти", original: "Показати оригінал", via: "Переклад MyMemory. Слова коментаря надсилаються туди.",
     brand: "Food friends", language: "Мова", langName: "Українська", camera: "Додати фото", profile: "Моя сторінка",
     all: "Усе", meal: "Страви", workout: "Тренування", thing: "Речі", outfit: "Образи",
     people: "Люди", back: "Назад", more: "Показати ще", menu: "Інші дії", like: "Подобається", unlike: "Скасувати вподобання", comments: "Коментарі",
@@ -279,6 +283,7 @@ const T = {
     "sample1": "Панкейки з полуницею", "sample2": "Рамен із яйцем", "sample3": "Смузі після тренування", "sample4": "Тост із яйцем і авокадо", "sample5": "Мій фартух з оніґірі", "sample6": "Нова коробочка для бенто"
   },
   ja: {
+    translate: "翻訳する", original: "原文を見る", via: "MyMemory による翻訳です。コメントの文がそこへ送られます。",
     brand: "Food friends", language: "言語", langName: "日本語", camera: "写真を追加", profile: "マイページ",
     all: "すべて", meal: "食事", workout: "運動", thing: "アイテム", outfit: "コーデ",
     people: "みんな", back: "戻る", more: "もっと見る", menu: "その他の操作", like: "いいね", unlike: "いいねを取り消す", comments: "コメント",
@@ -299,6 +304,7 @@ const T = {
     "sample1": "いちごのパンケーキ", "sample2": "卵入りラーメン", "sample3": "運動後のスムージー", "sample4": "卵とアボカドのトースト", "sample5": "私のおにぎりエプロン", "sample6": "新しいお弁当箱"
   },
   zh: {
+    translate: "翻译", original: "查看原文", via: "由 MyMemory 翻译，评论文字会发送到那里。",
     brand: "Food friends", language: "语言", langName: "中文", camera: "添加照片", profile: "我的主页",
     all: "全部", meal: "美食", workout: "运动", thing: "好物", outfit: "穿搭",
     people: "大家", back: "返回", more: "加载更多", menu: "更多选项", like: "点赞", unlike: "取消点赞", comments: "评论",
@@ -319,6 +325,7 @@ const T = {
     "sample1": "草莓松饼", "sample2": "鸡蛋拉面", "sample3": "运动后的果昔", "sample4": "鸡蛋牛油果吐司", "sample5": "我的饭团围裙", "sample6": "新便当盒"
   },
   es: {
+    translate: "Traducir", original: "Ver el original", via: "Traducido por MyMemory. Las palabras del comentario se envían allí.",
     brand: "Food friends", language: "Idioma", langName: "Español", camera: "Añadir una foto", profile: "Mi página",
     all: "Todo", meal: "Comidas", workout: "Ejercicio", thing: "Cosas", outfit: "Conjuntos",
     people: "Personas", back: "Volver", more: "Cargar más", menu: "Más opciones", like: "Me gusta", unlike: "Quitar Me gusta", comments: "Comentarios",
@@ -339,6 +346,7 @@ const T = {
     "sample1": "Panqueques de fresa", "sample2": "Ramen con huevo", "sample3": "Batido después de entrenar", "sample4": "Tostada con huevo y aguacate", "sample5": "Mi delantal de onigiri", "sample6": "Mi nueva caja de bento"
   },
   de: {
+    translate: "Übersetzen", original: "Original zeigen", via: "Übersetzt von MyMemory. Die Worte des Kommentars werden dorthin gesendet.",
     brand: "Food friends", language: "Sprache", langName: "Deutsch", camera: "Foto hinzufügen", profile: "Meine Seite",
     all: "Alle", meal: "Mahlzeiten", workout: "Training", thing: "Dinge", outfit: "Outfits",
     people: "Leute", back: "Zurück", more: "Mehr laden", menu: "Weitere Optionen", like: "Gefällt mir", unlike: "Gefällt mir zurücknehmen", comments: "Kommentare",
@@ -359,6 +367,7 @@ const T = {
     "sample1": "Erdbeerpfannkuchen", "sample2": "Ramen mit Ei", "sample3": "Smoothie nach dem Training", "sample4": "Toast mit Ei und Avocado", "sample5": "Meine Onigiri-Schürze", "sample6": "Neue Bento-Box"
   },
   fr: {
+    translate: "Traduire", original: "Voir l’original", via: "Traduit par MyMemory. Les mots du commentaire y sont envoyés.",
     brand: "Food friends", language: "Langue", langName: "Français", camera: "Ajouter une photo", profile: "Ma page",
     all: "Tout", meal: "Repas", workout: "Sport", thing: "Objets", outfit: "Tenues",
     people: "Membres", back: "Retour", more: "Voir plus", menu: "Plus d’options", like: "J’aime", unlike: "Retirer la mention J’aime", comments: "Commentaires",
@@ -379,6 +388,7 @@ const T = {
     "sample1": "Pancakes aux fraises", "sample2": "Ramen à l’œuf", "sample3": "Smoothie après le sport", "sample4": "Toast à l’œuf et à l’avocat", "sample5": "Mon tablier à motifs d’onigiri", "sample6": "Ma nouvelle boîte à bento"
   },
   pt: {
+    translate: "Traduzir", original: "Ver o original", via: "Traduzido pelo MyMemory. As palavras do comentário são enviadas para lá.",
     brand: "Food friends", language: "Idioma", langName: "Português", camera: "Adicionar foto", profile: "Minha página",
     all: "Tudo", meal: "Refeições", workout: "Treinos", thing: "Objetos", outfit: "Looks",
     people: "Pessoas", back: "Voltar", more: "Carregar mais", menu: "Mais opções", like: "Curtir", unlike: "Descurtir", comments: "Comentários",
@@ -399,6 +409,7 @@ const T = {
     "sample1": "Panquecas de morango", "sample2": "Lámen com ovo", "sample3": "Vitamina pós-treino", "sample4": "Torrada com ovo e abacate", "sample5": "Meu avental de onigiri", "sample6": "Minha nova caixa de bentô"
   },
   id: {
+    translate: "Terjemahkan", original: "Lihat aslinya", via: "Diterjemahkan oleh MyMemory. Kata-kata komentar dikirim ke sana.",
     brand: "Food friends", language: "Bahasa", langName: "Bahasa Indonesia", camera: "Tambah foto", profile: "Halamanku",
     all: "Semua", meal: "Makanan", workout: "Olahraga", thing: "Barang", outfit: "Busana",
     people: "Anggota", back: "Kembali", more: "Muat lagi", menu: "Opsi lainnya", like: "Suka", unlike: "Batal suka", comments: "Komentar",
@@ -419,6 +430,7 @@ const T = {
     "sample1": "Panekuk stroberi", "sample2": "Ramen dengan telur", "sample3": "Smoothie setelah olahraga", "sample4": "Roti panggang telur dan alpukat", "sample5": "Celemek onigiriku", "sample6": "Kotak bento baru"
   },
   hi: {
+    translate: "अनुवाद करें", original: "मूल देखें", via: "MyMemory का अनुवाद। टिप्पणी के शब्द वहाँ भेजे जाते हैं।",
     brand: "Food friends", language: "भाषा", langName: "हिन्दी", camera: "फ़ोटो जोड़ें", profile: "मेरा पेज",
     all: "सभी", meal: "खाना", workout: "कसरत", thing: "चीज़ें", outfit: "पहनावे",
     people: "लोग", back: "वापस", more: "और देखें", menu: "अन्य विकल्प", like: "पसंद करें", unlike: "पसंद हटाएँ", comments: "टिप्पणियाँ",
@@ -439,6 +451,7 @@ const T = {
     "sample1": "स्ट्रॉबेरी पैनकेक", "sample2": "अंडे वाला रामेन", "sample3": "कसरत के बाद की स्मूदी", "sample4": "अंडे और एवोकाडो का टोस्ट", "sample5": "मेरा ओनिगिरी वाला एप्रन", "sample6": "नया बेंटो बॉक्स"
   },
   ar: {
+    translate: "ترجمة", original: "عرض الأصل", via: "ترجمة MyMemory. تُرسل كلمات التعليق إلى هناك.",
     brand: "Food friends", language: "اللغة", langName: "العربية", camera: "إضافة صورة", profile: "صفحتي",
     all: "الكل", meal: "وجبات", workout: "تمارين", thing: "أشياء", outfit: "إطلالات",
     people: "الأشخاص", back: "رجوع", more: "عرض المزيد", menu: "خيارات أخرى", like: "إعجاب", unlike: "إلغاء الإعجاب", comments: "التعليقات",
@@ -648,7 +661,7 @@ const demoCall = (() => {
     comments = posts.flatMap((p,i) => Array.from({length:[3,2,1,2,4,2][i]}, (_,j) => ({
       id:'c'+i+j, post:p.id, member:members[(i+j+1)%6].id, state:'visible',
       at:new Date(Date.parse(p.at)+(j+1)*30000).toISOString(),
-      text:['😍','✨💗','👏🌸','😋','🥰','🫶'][(i+j)%6]
+      text:['すてき！どうやって作ったの？','Magnifique ! Tu me donnes ton secret ?','¡Qué bonito! Mañana lo pruebo. 😋','정말 예뻐요! 저도 해 볼래요.','Wie schön! Wie lange hat das gedauert?','Яка краса! Хочу так само. 🫶'][(i+j)%6]
     })));
   }
   return async function demoCall(q) {
@@ -1261,6 +1274,55 @@ function compose(params = new URLSearchParams()) {
   },{once:true});
 }
 
+// Comments in the reader's language. Nothing is sent before the first tap; that tap is remembered, and from then on comments arrive translated.
+const autoKey = 'food-friends-translate', known = new Map();
+let auto = false;
+try { auto = localStorage.getItem(autoKey) === '1'; } catch {}
+function setAuto(on) { auto = on; try { localStorage.setItem(autoKey, on ? '1' : '0'); } catch {} }
+// The service takes up to 500 bytes at a time: longer comments go sentence by sentence.
+function pieces(text) {
+  const size = s => new TextEncoder().encode(s).length, out = [''];
+  for (const part of text.match(/[^.!?。！？\n]+[.!?。！？\n]*|[.!?。！？\n]+/gu) || [text]) for (const bit of size(part) > 480 ? part.match(/.{1,110}/gsu) : [part])
+    if (size(out.at(-1) + bit) > 480) out.push(bit); else out[out.length - 1] += bit;
+  return out.filter(x => x.trim());
+}
+async function translated(text) {
+  const key = lang + '|' + text;
+  if (known.has(key)) return known.get(key);
+  const to = { zh: 'zh-CN', pt: 'pt-BR' }[lang] || lang, parts = [];
+  for (const q of pieces(text)) {
+    const r = await fetch('https://api.mymemory.translated.net/get?' + new URLSearchParams({ q, langpair: 'Autodetect|' + to }), { credentials: 'omit', referrerPolicy: 'no-referrer' });
+    const j = await r.json(), from = String(j.responseData?.detectedLanguage || '').split('-')[0];
+    if (j.quotaFinished || r.status === 429) fail('limit');
+    if (from === lang || /DISTINCT LANGUAGES/.test(j.responseDetails || '')) { known.set(key, ''); return ''; }
+    if (!r.ok || +j.responseStatus !== 200 || !j.responseData?.translatedText) fail('offline');
+    parts.push(j.responseData.translatedText);
+  }
+  const out = parts.join(' ').trim(), same = out.toLowerCase() === text.trim().toLowerCase();
+  known.set(key, same ? '' : out);
+  return same ? '' : out;
+}
+function inMyLanguage(box, message, text) {
+  if (!/\p{L}/u.test(text)) return; // only hearts and smiles: everybody understands them
+  const note = el('p', 'note', t('via')), flip = el('button', 'quiet', t('translate'));
+  let open = false;
+  flip.type = 'button';
+  note.hidden = true;
+  const show = (words, lg) => { message.textContent = words; message.lang = lg; note.hidden = !open; flip.textContent = t(open ? 'original' : 'translate'); };
+  async function turn() {
+    flip.disabled = true;
+    try {
+      const words = await translated(text);
+      if (!words) { flip.remove(); return; } // it is in the reader's language already
+      open = true; show(words, lang);
+    } catch (e) { note.hidden = false; note.textContent = t(e.message === 'limit' ? 'limit' : 'offline'); }
+    flip.disabled = false;
+  }
+  flip.onclick = () => { if (open) { open = false; setAuto(false); show(text, ''); } else { setAuto(true); turn(); } };
+  box.append(flip, note);
+  if (auto) turn();
+}
+
 async function thread(p,update) {
   const {d,body} = sheet('comments');
   const list = el('div','stack',t('loading')), note = field('write','textarea');
@@ -1280,6 +1342,7 @@ async function thread(p,update) {
       const line = el('div','comment'), text = el('div','grow'), message = el('p','',c.text);
       message.dir = 'auto';
       text.append(el('strong','',c.nick),message);
+      inMyLanguage(text,message,c.text);
       line.append(face(c),text,btn('menu',()=>actions(c,'comment',refresh),'','menu',true));
       list.append(line);
     }
