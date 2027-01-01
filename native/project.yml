@@ -1,0 +1,23 @@
+name: EnjoyceHealth
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  EnjoyceHealth:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - sdk: HealthKit.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.EnjoyceHealth
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        INFOPLIST_FILE: Info.plist
+        CODE_SIGN_ENTITLEMENTS: EnjoyceHealth.entitlements
+schemes:
+  EnjoyceHealth:
+    build:
+      targets:
+        EnjoyceHealth: all

@@ -1,0 +1,44 @@
+name: Sign My numbers to Enjoyce
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'shortcut/**'
+      - '.github/workflows/sign.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  sign:
+    runs-on: macos-latest
+    timeout-minutes: 10
+    env:
+      NAME: My numbers to Enjoyce.shortcut
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate and lint the unsigned property list
+        run: |
+          set -euo pipefail
+          python3 shortcut/make.py
+          plutil -lint "shortcut/$NAME"
+          mkdir -p signed
+      - name: Sign for sharing with anyone
+        run: |
+          set -euo pipefail
+          echo "::notice::If Shortcuts waits for Apple Account sign-in, retry on a trusted signed-in Mac. This runner has no interactive sign-in step."
+          if ! shortcuts sign --mode anyone --input "shortcut/$NAME" --output "signed/$NAME" </dev/null; then
+            echo "::error::Shortcuts signing failed. Check the error above. If an Apple Account or iCloud is required, use a trusted Mac signed in to that account and run the same signing command there. Hosted runners may be signed out. Never add account credentials to this workflow."
+            exit 1
+          fi
+          test -s "signed/$NAME"
+          if cmp -s "shortcut/$NAME" "signed/$NAME"; then
+            echo "::error::Signing left the file unchanged. No unsigned file will be published."
+            exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: My-numbers-to-Enjoyce-signed
+          path: signed/My numbers to Enjoyce.shortcut
+          if-no-files-found: error
