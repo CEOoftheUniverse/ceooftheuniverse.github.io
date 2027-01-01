@@ -3,11 +3,20 @@
 <style>body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:1100px;margin:0 auto;padding:16px;line-height:1.5;color:#1d1d1f;background:#fafaf7}
 h1{font-size:26px}h2,h3{margin-top:26px}.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}table{border-collapse:collapse;font-size:13px;margin:10px 0}
 th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:left}th{background:#eef3ea;position:sticky;top:0}
-.note{background:#fff7e0;border:1px solid #f0d48a;border-radius:8px;padding:10px 12px;font-size:14px}a{color:#1a5fb4}#china-india{margin-top:34px}#china-india table{min-width:640px}#china-india .two table{min-width:0;width:100%}.lat{max-width:760px}.lr{display:grid;grid-template-columns:86px minmax(0,1fr) 64px;gap:2px 10px;align-items:center;margin:9px 0;font-size:15px}.lr i{display:block;height:18px;border-radius:4px;background:#2f6f4f}.lr b{text-align:right}.lr em{grid-column:2/4;font-style:normal;font-size:13px}.lr .no{color:#a3260b;font-weight:600}.lr .ok{color:#2f6f4f}.small{font-size:13px;color:#555}.flt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.flt button{font:inherit;min-height:44px;padding:8px 14px;border:1px solid #2f6f4f;border-radius:22px;background:#fff;color:#1d1d1f;cursor:pointer}.flt button[aria-pressed=true]{background:#2f6f4f;color:#fff}</style><style>:root{--mc-accent:#1a5fb4}.mcbar{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:8px 0 10px}.mcb{flex:none;min-height:44px;border-radius:999px;border:2px solid var(--mc-accent);background:#fff;color:var(--mc-accent);padding:6px 16px;font-size:15px;font-weight:800;cursor:pointer}.mcb[aria-pressed=true]{background:var(--mc-accent);color:#fff}.lk{background:none;border:0;color:var(--mc-accent);text-decoration:underline;font-size:15px;min-height:44px;cursor:pointer}#mchint{flex:1 1 240px;font-size:14px;line-height:1.4;opacity:.8}</style></head><body>
-<p class="note"><b>VM choice v2</b> (18 Dec 2026) - researched by Codex (GPT-6.3 Astra) from Mewie's request: one big table with every PC part and speed, Chinese- and Indian-located providers, rent vs buy and decentralised compute. <b>News:</b> YourIT answered the email you sent - price, renewals, no Korean mobile check and foreign cards confirmed - and its Seoul server is ranked #1. 84 of 87 outside links were opened and load; 3 sites refuse automated checks and are marked "not checked" on hover. The first comparison stays at <a href="./?v=20261217">VM replacement research v1</a>.</p>
-<h1>Which computer should run the automation?</h1><p><a href="#china-india"><strong>New, 27 December: Chinese and Indian servers</strong></a></p>
+.note{background:#fff7e0;border:1px solid #f0d48a;border-radius:8px;padding:10px 12px;font-size:14px}a{color:#1a5fb4}#china-india{margin-top:34px}#china-india table,#tests table{min-width:640px}#tests td:nth-child(n+7){min-width:190px}#big th:nth-child(5),#big td:nth-child(5){min-width:210px}#china-india .two table{min-width:0;width:100%}.lat{max-width:760px}.lr{display:grid;grid-template-columns:86px minmax(0,1fr) 64px;gap:2px 10px;align-items:center;margin:9px 0;font-size:15px}.lr i{display:block;height:18px;border-radius:4px;background:#2f6f4f}.lr b{text-align:right}.lr em{grid-column:2/4;font-style:normal;font-size:13px}.lr .no{color:#a3260b;font-weight:600}.lr .ok{color:#2f6f4f}.small{font-size:13px;color:#555}.flt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.flt button{font:inherit;min-height:44px;padding:8px 14px;border:1px solid #2f6f4f;border-radius:22px;background:#fff;color:#1d1d1f;cursor:pointer}.flt button[aria-pressed=true]{background:#2f6f4f;color:#fff}</style><style>:root{--mc-accent:#1a5fb4}.mcbar{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:8px 0 10px}.mcb{flex:none;min-height:44px;border-radius:999px;border:2px solid var(--mc-accent);background:#fff;color:var(--mc-accent);padding:6px 16px;font-size:15px;font-weight:800;cursor:pointer}.mcb[aria-pressed=true]{background:var(--mc-accent);color:#fff}.lk{background:none;border:0;color:var(--mc-accent);text-decoration:underline;font-size:15px;min-height:44px;cursor:pointer}#mchint{flex:1 1 240px;font-size:14px;line-height:1.4;opacity:.8}</style></head><body>
+
+<h1>Which computer should run the automation?</h1><p><a href="#tests"><strong>New, 1 January 2027: which machine can test Android and iPhone apps</strong></a><br><a href="#big"><strong>The big table: all 59 machines, best first</strong></a><br><a href="#china-india"><strong>New, 27 December: Chinese and Indian servers</strong></a></p>
 <p><strong>18 December 2026 · 59 options · One recommendation</strong></p>
 <p><strong>Test <a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">YourIT YS-20C256</a> in Seoul first. Keep the existing <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">Vagon</a> machine until the replacement passes the checks below.</strong> The quoted recurring base with <a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/addservice/software">Windows Server</a> is <strong>₩272,000 before VAT (€188.87)</strong>. At an illustrative 10% VAT it is ₩299,200 (€207.75). The larger disk and RAM are a good match. The biggest risks are older CPU cores, provisioning a working desktop and a 30 Mbps uplink shared by every service on the machine. No replacement was ordered, no paid trial was run and no user data was moved. <strong>0 of 3 finalists have completed a test.</strong></p>
+<section id="tests"><h2>Which machine can test Android and iPhone apps? (1 January 2027)</h2>
+<p><strong>Short answer:</strong> no new machine is needed for it. <b>GitHub’s own machines</b> already run our Android emulator and a simulated iPhone, free for public projects. For a real camera and the real Apple Health, the best way is <b>your own iPhone with TestFlight</b>.</p>
+<ul><li><b>YourIT YS-20C256, number 1 of the table: very likely yes for Android.</b> It is a whole computer of your own, and its Xeon processors have the needed part. YourIT must confirm that it is switched on.</li>
+<li><b>The present Vagon machine: no.</b> I tried it on 31 December. Other Vagon sizes: ask first.</li>
+<li><b>All 59 machines</b> now have the column “Android emulator”: 9 yes by the maker’s own words, 11 very likely because you rent the whole computer, 22 ask first, 17 no. <a href="#big">Go to the table</a></li>
+<li><b>iPhone apps never run on a Windows or Linux machine.</b> <a target="_blank" rel="noopener" href="https://www.apple.com/legal/sla/">Apple’s licence</a> allows its system on Apple computers only. Apps of other makers from the App Store run on real iPhones, not on a simulated one.</li></ul>
+<h3>Ways to test iPhone apps, best first</h3><p class=small>Total = quality 60 % + ease 30 % + quick start 10 %. The ratings are GPT’s estimates, the price is not part of them. Prices seen on 1 January 2027.</p>
+<div class="mcbar"><button id="apb" type="button" class="mcb" aria-pressed="false">⇄ Move columns</button><button id="apr" type="button" class="lk" hidden>Reset order</button><span id="aph" hidden></span></div>
+<div class="tw"><table id="apple"><thead><tr><th>#</th><th>Way</th><th>Total %</th><th>Quality %</th><th>Ease %</th><th>Quick start %</th><th>Price</th><th>What works</th><th>What does not</th><th>Sources</th></tr></thead><tbody><tr><td>1</td><td><b>GitHub Actions, standard macOS runner</b><br><span class=small>Hosted build and iPhone Simulator</span></td><td><b>95.5</b></td><td>94</td><td>97</td><td>100<br><span class=small>0–1 days</span></td><td>US$0 for standard runner minutes on public repositories. Private projects use their plan allowance, then US$0.062/min for standard macOS.</td><td>Build our source with Xcode. Start an iPhone Simulator, test meal entry and photo import with fixed sample images, and save failures. Run Android tests separately on Linux.</td><td>Keep a desktop or Simulator alive all day. Hosted jobs stop after six hours. Scheduled jobs may be delayed or dropped. A simulated camera cannot verify the physical lens.</td><td><a target="_blank" rel="noopener" href="https://docs.github.com/en/actions/reference/runners/github-hosted-runners">source 1</a> · <a target="_blank" rel="noopener" href="https://docs.github.com/en/billing/concepts/product-billing/github-actions">source 2</a></td></tr><tr><td>2</td><td><b>BrowserStack App Automate and App Live</b><br><span class=small>Real iPhone cloud</span></td><td><b>90.5</b></td><td>95</td><td>85</td><td>80<br><span class=small>1–2 days</span></td><td>US$199/month for one concurrent App Automate session, US$249/month for Pro with media injection, or US$39/month for one App Live user. Annual billing.</td><td>Run automated tests on real iPhones. With Pro and a compatible build, feed the same meal photo into each camera test. App Live allows manual App Store installs with an Apple account for the right region.</td><td>Appium sessions stop after two hours. An injected photo cannot test the lens or lighting. XCUITest injection requires a helper framework and app re-signing.</td><td><a target="_blank" rel="noopener" href="https://www.browserstack.com/pricing?product=app-automate">source 1</a> · <a target="_blank" rel="noopener" href="https://www.browserstack.com/docs/app-live/app-source/app-store">source 2</a></td></tr><tr><td>3</td><td><b>TestMu AI (formerly LambdaTest)</b><br><span class=small>Real iPhone cloud</span></td><td><b>89.9</b></td><td>94</td><td>85</td><td>80<br><span class=small>1–2 days</span></td><td>US$199/month per concurrent session for Real Device Plus Automation or US$39/month for Real Device Plus Live, billed annually.</td><td>Automate our uploaded app with Appium or XCUITest. Test with sample meal images on supported cameras. Manually install store apps with an Apple account matching the app&#x27;s region.</td><td>Scripts cannot download apps from the App Store. To automate a store app, first install it by hand on a private device. Shared manual sessions last up to two hours.</td><td><a target="_blank" rel="noopener" href="https://www.testmuai.com/pricing/">source 1</a> · <a target="_blank" rel="noopener" href="https://www.testmuai.com/app-automation/">source 2</a></td></tr><tr><td>4</td><td><b>Xcode Cloud</b><br><span class=small>Hosted build and iPhone Simulator</span></td><td><b>88.4</b></td><td>92</td><td>84</td><td>80<br><span class=small>1–2 days</span></td><td>25 compute hours/month included with US$99/year developer membership. US$49.99/month for the 100-hour tier.</td><td>Build from source, run automated tests in parallel on several simulated iPhones and distribute successful builds to TestFlight.</td><td>Provide an interactive Mac or a physical phone. Setup requires Xcode, a repository connection and a developer membership. Parallel tests consume compute hours.</td><td><a target="_blank" rel="noopener" href="https://developer.apple.com/xcode-cloud/get-started/">source 1</a> · <a target="_blank" rel="noopener" href="https://developer.apple.com/xcode-cloud/">source 2</a></td></tr><tr><td>5</td><td><b>Scaleway Apple silicon, Mac mini M4-S</b><br><span class=small>rented Mac</span></td><td><b>87</b></td><td>89</td><td>82</td><td>90<br><span class=small>0–1 days</span></td><td>€0.25/hour with a 24-hour minimum (€6), or €169/month with a commitment. Before tax.</td><td>Run our own Xcode builds and iPhone Simulator tests on a dedicated 16 GB Mac in Paris. Xcode comes installed.</td><td>The minimum rental is 24 hours. Remote desktop response from Korea may be slow. No physical phone is included.</td><td>source 1 refuses automated checks · source 2 refuses automated checks</td></tr><tr><td>6</td><td><b>Sauce Labs Real Device Cloud</b><br><span class=small>Real iPhone cloud</span></td><td><b>86.9</b></td><td>91</td><td>81</td><td>80<br><span class=small>1–2 days</span></td><td>US$166/month per mobile automation slot billed annually, or US$207 month-to-month. Live testing alone starts at US$39/month billed annually.</td><td>Run Appium or XCUITest on real iPhones. Supported native Appium tests can use a stored meal photo in place of camera input.</td><td>Real-device Appium tests stop at six hours and XCUITest at one hour. Camera injection excludes XCUITest, Flutter and React Native. The Appium upload flow excludes App Store builds.</td><td><a target="_blank" rel="noopener" href="https://saucelabs.com/pricing">source 1</a> · <a target="_blank" rel="noopener" href="https://saucelabs.com/resources/blog/sauce-labs-alternatives-what-to-check-before-you-switch-testing-platforms">source 2</a></td></tr><tr><td>7</td><td><b>Firebase Test Lab for iOS</b><br><span class=small>Real iPhone cloud</span></td><td><b>85.4</b></td><td>88</td><td>82</td><td>80<br><span class=small>1–2 days</span></td><td>Spark includes up to five free physical-device runs per project per day. Blaze includes 30 physical-device minutes/day, then US$5/device-hour, rounded up by minute.</td><td>Schedule command-line XCTest and XCUITest runs against physical iPhones. Vary the device model, iOS version, language and orientation to check food screens.</td><td>Each physical test is limited to 45 minutes. This workflow takes a test package and offers no interactive App Store installation.</td><td><a target="_blank" rel="noopener" href="https://firebase.google.com/docs/test-lab/usage-quotas-pricing">source 1</a> · <a target="_blank" rel="noopener" href="https://firebase.google.com/docs/test-lab/ios/get-started?hl=en">source 2</a></td></tr><tr><td>8</td><td><b>Local iPhone paired with a Mac</b><br><span class=small>Physical iPhone</span></td><td><b>83.7</b></td><td>92</td><td>65</td><td>90<br><span class=small>0–1 days</span></td><td>US$0 extra with existing hardware and a free personal account for basic development. Hardware and any paid app cost extra.</td><td>Run a development build from Xcode on the phone. Check the actual camera with local meals in daylight and low light, permissions, backgrounding and uploads. Use the App Store directly for other apps.</td><td>Provide a phone or Mac if neither is available. Free signing profiles expire after seven days and some capabilities require membership.</td><td><a target="_blank" rel="noopener" href="https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices">source 1</a> · <a target="_blank" rel="noopener" href="https://developer.apple.com/help/account/basics/about-your-developer-account">source 2</a></td></tr><tr><td>9</td><td><b>macOS Cloud, dedicated Mac mini</b><br><span class=small>rented Mac</span></td><td><b>82.8</b></td><td>80</td><td>86</td><td>90<br><span class=small>0–1 days</span></td><td>From US$15/day or US$149 for 30 days for the 16 GB model, subject to stock.</td><td>Run our own tests with Xcode and iOS Simulator already installed. Keep a self-hosted runner in the user account.</td><td>Install system-wide software yourself, use real iPhone hardware or recover files after the rental expires.</td><td><a target="_blank" rel="noopener" href="https://macoscloud.com/aws-ec2-mac-alternative">source 1</a></td></tr><tr><td>10</td><td><b>AWS Device Farm</b><br><span class=small>Real iPhone cloud</span></td><td><b>82.7</b></td><td>87</td><td>75</td><td>80<br><span class=small>1–2 days</span></td><td>US$0.17/device-minute after trial, or US$250/month per iOS slot. Separate automated and remote slots. The one-time trial currently offers 1,000 minutes, normally 250.</td><td>Upload an iPhone device build for Appium or XCTest, or interact with a real phone remotely. Schedule multiple runs.</td><td>Runs and remote sessions are capped at 150 minutes each. The service is in Oregon. Avoid entering an Apple ID because sessions are recorded. App re-signing can remove capabilities.</td><td><a target="_blank" rel="noopener" href="https://aws.amazon.com/device-farm/pricing/">source 1</a> · <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/devicefarm/latest/developerguide/getting-started.html">source 2</a></td></tr><tr><td>11</td><td><b>TestFlight</b><br><span class=small>Beta distribution to real iPhones</span></td><td><b>81.8</b></td><td>83</td><td>85</td><td>65<br><span class=small>1–3 days</span></td><td>No extra TestFlight charge with US$99/year developer membership. Free tester app. Testers supply the phones.</td><td>Send our signed beta to up to 100 internal or 10,000 external testers. Check real Korean menus, camera permissions, food photos, uploads and crash reports.</td><td>Run an unattended test suite or supply a device. Builds expire after 90 days. The first external build goes through beta review.</td><td><a target="_blank" rel="noopener" href="https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview/">source 1</a> · <a target="_blank" rel="noopener" href="https://developer.apple.com/testflight/">source 2</a></td></tr><tr><td>12</td><td><b>MacStadium, Mac Cloud Compute</b><br><span class=small>rented Mac</span></td><td><b>80.6</b></td><td>91</td><td>70</td><td>50<br><span class=small>2–5 days</span></td><td>Portal quote for monthly or annual rental. The historical US$149/month M4.S figure is not a current offer.</td><td>Keep a physical Mac running with full administrator access, build from our source and automate Xcode Simulator tests.</td><td>Obtain an individual free trial, demonstrate real iPhone camera behavior or assume stock at the historical price.</td><td><a target="_blank" rel="noopener" href="https://macstadium.com/pricing">source 1</a> · <a target="_blank" rel="noopener" href="https://macstadium.com/bare-metal-mac">source 2</a></td></tr><tr><td>13</td><td><b>Kobiton</b><br><span class=small>Real iPhone cloud</span></td><td><b>80.6</b></td><td>82</td><td>78</td><td>80<br><span class=small>1–2 days</span></td><td>Startup from US$83/month with 500 public-device minutes. Accelerate from US$399/month with 3,000 minutes.</td><td>Run scripted or manual checks on shared real devices. Test our iPhone build using Appium or XCUITest.</td><td>Public devices block App Store and TestFlight installs. The Startup allowance covers only eight hours and twenty minutes of total device use per month.</td><td><a target="_blank" rel="noopener" href="https://kobiton.com/pricing/">source 1</a> · <a target="_blank" rel="noopener" href="https://docs.kobiton.com/devices/">source 2</a></td></tr><tr><td>14</td><td><b>AWS EC2 Mac, mac-m4.metal</b><br><span class=small>rented Mac</span></td><td><b>77.9</b></td><td>90</td><td>58</td><td>65<br><span class=small>1–3 days</span></td><td>US East (N. Virginia) reference US$1.23/hour, US$29.52 minimum for 24 hours. Storage and applicable transfer fees extra.</td><td>Keep a dedicated 24 GB M4 Mac for repeatable Xcode builds and Simulator tests. Sydney is an Asia-Pacific option.</td><td>The host has a 24-hour minimum. The regional list omits M4 in Seoul. No iPhone is included. Local rates vary.</td><td><a target="_blank" rel="noopener" href="https://aws.amazon.com/ec2/instance-types/mac/">source 1</a> · <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-regions.html">source 2</a></td></tr><tr><td>15</td><td><b>MacinCloud, Dedicated Server</b><br><span class=small>rented Mac</span></td><td><b>76.7</b></td><td>81</td><td>72</td><td>65<br><span class=small>1–3 days</span></td><td>Dedicated from US$49/month. Managed from US$25/month lacks administrator privileges. Hardware and options affect price.</td><td>Configure our own Xcode and Simulator tests with admin access on the dedicated plan. Select Apple silicon for Xcode 27.</td><td>Assume the entry price covers a specific chip or preinstalled tools. No dedicated trial or physical iPhone is included.</td><td><a target="_blank" rel="noopener" href="https://checkout.macincloud.com/select">source 1</a> · <a target="_blank" rel="noopener" href="https://www.macincloud.com/pages/xcode.html">source 2</a></td></tr><tr><td>16</td><td><b>BookaMac, Mac mini M4, advertised Seoul option</b><br><span class=small>rented Mac</span></td><td><b>61.6</b></td><td>70</td><td>57</td><td>25<br><span class=small>Unknown</span></td><td>Advertised at US$21.50/day or US$107.30/month for M4 with 16 GB. Optional storage costs extra.</td><td>The provider advertises an always-on Seoul Mac for automated Xcode builds and iPhone Simulator tests.</td><td>Verify current Seoul stock or the physical site from the public catalog alone. This plan supplies no iPhone.</td><td><a target="_blank" rel="noopener" href="https://bookamac.com/rental-plans.html">source 1</a> · <a target="_blank" rel="noopener" href="https://bookamac.com/">source 2</a></td></tr><tr><td>17</td><td><b>HostMyApple, dedicated Mac mini M4</b><br><span class=small>rented Mac</span></td><td><b>57.3</b></td><td>84</td><td>23</td><td>0<br><span class=small>Unavailable when checked</span></td><td>US$119.99/month for M4 with 16 GB and 256 GB. The public inventory showed zero available.</td><td>If stock returns, administer a dedicated Mac and run our own Xcode builds and Simulator tests.</td><td>Count on immediate activation or test an actual iPhone camera.</td><td><a target="_blank" rel="noopener" href="https://www.hostmyapple.com/dedicated-mac-hosting">source 1</a> · <a target="_blank" rel="noopener" href="https://portal.hostmyapple.com/portal/index.php?rp=/store/dedicated">source 2</a></td></tr><tr><td>18</td><td><b>AWS EC2 Mac, Seoul mac1.metal (Intel)</b><br><span class=small>rented Mac</span></td><td><b>44.6</b></td><td>40</td><td>47</td><td>65<br><span class=small>1–3 days</span></td><td>Seoul reference US$1.332/hour, about US$31.97 minimum for 24 hours, plus storage and any applicable transfer fees.</td><td>Use the local Intel Mac for older projects only if their Xcode, macOS and Simulator versions are compatible.</td><td>Run Xcode 27 on this Intel host or supply a real iPhone.</td><td><a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-regions.html">source 1</a> · <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-mac-instances.html">source 2</a></td></tr></tbody></table></div></section>
 <section id="china-india"><h2>Chinese and Indian servers: what each is good for (27 December 2026, checked again with Doubao on 28 December)</h2><p><strong>Short answer:</strong> a Chinese server makes sense only as a small second computer for Chinese websites. Keep the main machine in Seoul, because Claude and ChatGPT list neither mainland China nor Hong Kong as supported (<a target="_blank" rel="noopener" href="https://www.anthropic.com/legal/supported-regions">Claude&#x27;s list</a>, <a target="_blank" rel="noopener" href="https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories">ChatGPT&#x27;s list</a>).</p><p><strong>Do not buy the small one yet.</strong> 11 of the 15 Chinese sites we tried from the current machine in Mumbai opened or asked only for a sign-in, and moving to Seoul roughly halves the wait. Rent one only if a site you need still fails from Seoul.</p><p><strong>India:</strong> one seller, Strad Solutions, matches the Seoul price with a newer processor, but it has no order page and the machine stays about 129 ms away from Seoul.</p><h3>How fast do Chinese websites answer from each city?</h3><div class=lat><div class=lr><span>Shanghai</span><i style="width:8%"></i><b>54 ms</b><em class="no">Claude and ChatGPT: not available</em></div><div class=lr><span>Hong Kong</span><i style="width:11%"></i><b>70 ms</b><em class="no">Claude and ChatGPT: not available</em></div><div class=lr><span>Beijing</span><i style="width:13%"></i><b>84 ms</b><em class="no">Claude and ChatGPT: not available</em></div><div class=lr><span>Tokyo</span><i style="width:35%"></i><b>229 ms</b><em class="ok">Claude and ChatGPT: available</em></div><div class=lr><span>Singapore</span><i style="width:37%"></i><b>245 ms</b><em class="ok">Claude and ChatGPT: available</em></div><div class=lr><span>Seoul</span><i style="width:48%"></i><b>315 ms</b><em class="ok">Claude and ChatGPT: available</em></div><div class=lr><span>Mumbai</span><i style="width:100%"></i><b>655 ms</b><em class="ok">Claude and ChatGPT: available</em></div></div><p class=small>Median time to load the first page of seven Chinese websites (Baidu, Doubao, Kimi, Taobao, Bilibili, Amap, Zhihu), measured on 26 December 2026 at 23:13 UTC from up to three test computers per city with <a target="_blank" rel="noopener" href="https://globalping.io/">Globalping</a>. One round only. It shows speed, not whether a login works.</p><h3>Which Chinese websites already open without a Chinese server?</h3><p>Tested once from the current machine in Mumbai on 26 December, in an automatic browser and without signing in.</p><div class="tw two"><table><thead><tr><th>Result</th><th>Websites</th></tr></thead><tbody><tr><td>Opened normally</td><td>Baidu, Kimi, Qwen, Taobao, Bilibili, Amap</td></tr><tr><td>Opened, but as another version</td><td>JD (global shop), Xiaohongshu (its international version, rednote)</td></tr><tr><td>Opened a sign-in page</td><td>Zhihu, Weibo, Doubao (it says the region is restricted: sign in first, or use Dola)</td></tr><tr><td>Asked for a human check</td><td>Dianping, Douyin</td></tr><tr><td>Not clear from this test</td><td>1688 (kept reloading), DeepSeek (refused the automatic browser)</td></tr></tbody></table></div><ul><li>A Chinese address is no guarantee either: Alibaba says that <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/wuying-workspace/user-guide/manage-internet-access">Tencent services and online shops may treat its cloud addresses as unusual</a> and restrict them.</li></ul><h3>Which small Chinese server, if you need one?</h3><p>The phone number decides. Quality % is our own estimate for someone with a non-Chinese passport and a Chinese mobile number: can you sign up, does the site see mainland China, is the price firm?</p><div class="mcbar"><button id="mcbtn" type="button" class="mcb" aria-pressed="false">⇄ Move columns</button><button id="mcreset" type="button" class="lk" hidden>Reset order</button><span id="mchint" hidden></span></div><div class="tw"><table id="smallcn"><thead><tr><th>Option</th><th>Where</th><th>Size</th><th>Price a month</th><th>Quality %</th><th>The catch</th></tr></thead><tbody><tr><td><a target="_blank" rel="noopener" href="https://www.huaweicloud.com/product/flexus-l.html">Huawei Flexus L</a>, China site</td><td>Mainland China</td><td>2 processors, 4 GB, 3 Mbps</td><td>CNY 623, paid once a year (about €87 a year)</td><td>58</td><td>Takes a Chinese mobile number and <a target="_blank" rel="noopener" href="https://support.huaweicloud.com/usermanual-account/zh-cn_topic_0066810647.html">lists foreign passports</a>, but the same page sends people who live outside China to the international site. Ask Huawei first. Windows costs extra, price not found. Payment by Alipay, WeChat or UnionPay.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.ksyun.com/nv/product/KEC.html">Kingsoft Cloud S6</a>, new 28 December</td><td>China, region not named</td><td>2 processors, 4 GB, 1 to 5 Mbps</td><td>CNY 1,512, paid once a year (about €211 a year)</td><td>54</td><td>The only Chinese site we found with <a target="_blank" rel="noopener" href="https://docs.ksyun.com/documents/6816">its own identity check for people outside mainland China</a>. <a target="_blank" rel="noopener" href="https://docs.ksyun.com/documents/6813">The form</a> takes a foreign passport, but it also shows a field for the page with the entry stamp and one for a photo of you holding the passport. A person checks it in 1 to 2 working days. Sign-up needs a mobile number. The page does not say whether Windows is included.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/1103/47794">Tencent Lighthouse</a>, international site</td><td>Hong Kong</td><td>2 processors, 4 GB, 30 Mbps, Windows</td><td>USD 18 (about €17)</td><td>45</td><td>Needs a phone number <a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/378/80678">from the country where you register</a>. Websites see Hong Kong, not mainland China.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.zanqicloud.com/price">Zanqi cloud computer</a>, new 28 December</td><td>China, city not named</td><td>4 processors, 8 GB, 100 GB disk, 20 Mbps upload</td><td>CNY 0.34 an hour (100 hours are about €5), data and storage extra</td><td>42</td><td>Lowest price by the hour, and it <a target="_blank" rel="noopener" href="https://www.zanqicloud.com/">opens in a browser</a>. It <a target="_blank" rel="noopener" href="http://help.zanqicloud.com/xdemo/quickstart/buy.html">asks for an identity check</a> but does not say whether a passport is enough. Ask before you pay.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/wuying-workspace/subscription">Alibaba Wuying cloud computer</a>, international site</td><td>Shanghai, Hangzhou and others</td><td>4 processors, 8 GB, Windows</td><td>USD 24.98 for 120 hours (about €23), USD 62.48 without a limit (about €58)</td><td>40</td><td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/account/step-1-register-an-alibaba-cloud-account">Refuses Chinese mobile numbers</a>. Phone, passport and registration country must match. Extra review for mainland use.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://help.aliyun.com/zh/edsp/product-overview/personal-edition-billing">Alibaba Wuying Personal</a>, China site</td><td>Mainland China</td><td>4 processors, 8 GB, Windows</td><td>CNY 29.90 for 40 hours, renewing (about €4)</td><td>38</td><td>Needs an Alipay account already verified with a real name. The page does not say whether a passport is enough.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/en/product/swas/pricing?_p_lc=1">Alibaba Simple Application Server</a>, international site</td><td>Region not named in the price list</td><td>2 processors, 4 GB, Windows</td><td>USD 38 (about €36)</td><td>30</td><td>Refuses Chinese mobile numbers, and the price page has no date.</td></tr></tbody></table></div><ul><li><strong>Closed to a foreign passport:</strong> <a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/378/3629">Tencent&#x27;s China site</a>. China Telecom&#x27;s cloud computer takes <a target="_blank" rel="noopener" href="https://www.ctyun.cn/document/10000036/10013537">only a mainland ID card</a> on its ID-card route. Checked on 28 December: <a target="_blank" rel="noopener" href="https://docs.volcengine.com/docs/account-related/basic-introduction">Volcengine</a> does not check private persons from abroad and sends them to its international site, BytePlus. <a target="_blank" rel="noopener" href="https://bce-cdn.bj.bcebos.com/p3m/pdf/bce-doc/online/UserGuide/UserGuide.pdf">Baidu</a> asks foreigners for a Chinese permanent residence card. <a target="_blank" rel="noopener" href="https://docs.jdcloud.com/cn/real-name-verification/phone">JD&#x27;s check by phone</a> takes only a mainland ID card with a mainland number.</li><li><strong>No usable price found:</strong> China Mobile, ToDesk, JD and NetEase cloud computers.</li><li><strong>Not opened from here:</strong> Doubao also named Qingjiao Cloud (CNY 1.50 an hour) and says its help page shows a passport as an identity document. Its website did not answer our machine, so we could not check this.</li></ul><h3>Who beats Huawei at the size of your main machine?</h3><p>The same order everywhere: 32 processors, 128 GB of memory, a 1 TB disk, a 10 Mbps line and Windows, paid monthly, before tax. JD and Alibaba are cheaper than Huawei, but all three cost more than twice the Seoul offer.</p><p>Paid for a full year, the order changes in Shanghai: Huawei&#x27;s x3e machine alone is about €261 a month and Alibaba&#x27;s about €298.</p><div class="tw"><table><thead><tr><th>Company</th><th>Mainland China</th><th>Hong Kong</th><th>Quality %</th></tr></thead><tbody><tr><td><a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">YourIT, Seoul</a>, for comparison: 20 real cores, 256 GB, 2 TB, 30 Mbps</td><td>₩299,200 with tax (about €210), in Seoul</td><td></td><td>91</td></tr><tr><td><a target="_blank" rel="noopener" href="https://docs.jdcloud.com/cn/virtual-machines/price-overview">JD Cloud</a></td><td>CNY 3,902.78 (about €546), <a target="_blank" rel="noopener" href="https://docs.jdcloud.com/cn/virtual-machines/billing-rules-image">Windows free for now</a></td><td>Not offered</td><td>30</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/pricing-calculator">Alibaba Cloud</a>, u2a</td><td>USD 608.34 (about €569)</td><td>USD 1,801.93 (about €1,685)</td><td>30</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.huaweicloud.com/pricing.html">Huawei Cloud</a>, ac9s and x2e</td><td>CNY 4,536.10 (about €635)</td><td>CNY 13,225.15 (about €1,851)</td><td>30</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.ctyun.cn/document/10026730/10030876">Tianyi Cloud, China Telecom</a></td><td>CNY 3,456 (about €484) without disk, line or Windows</td><td>CNY 7,099.52 (about €994) without disk, line or Windows</td><td>20</td></tr></tbody></table></div><ul><li>These totals are our own sums of list prices read on 26 December. The Quality % is low because Claude and ChatGPT do not list these places. JD&#x27;s check by phone takes only a mainland ID card, so expect JD to be closed to you. Foreign sign-up at Tianyi is unconfirmed.</li><li><strong>A Hong Kong company with a machine in Tokyo:</strong> <a target="_blank" rel="noopener" href="https://www.dataplugs.com/en/servers/tyo-6230-40-128/">Dataplugs</a>, 128 GB and at least 20 cores from HKD 1,640 (about €196). <a target="_blank" rel="noopener" href="https://www.dataplugs.com/pdf/dedicated_server_pdf_2023_sc.pdf">Its 2023 brochure</a> adds HKD 150 for Windows, so about €214. Claude and ChatGPT list Japan. Confirm the Windows fee first.</li></ul><h3>India: checked again on 27 December</h3><p>India was in the big table from the start: E2E Networks, Yotta, Tata Communications and six Vagon machines in Mumbai. New today:</p><div class="tw"><table><thead><tr><th>Company</th><th>Machine</th><th>Price a month, before tax</th><th>Quality %</th><th>The catch</th></tr></thead><tbody><tr><td><a target="_blank" rel="noopener" href="https://stradsolutions.com/windows-dedicated-server-hosting/">Strad Solutions</a></td><td>Whole server: Ryzen 9950X, 16 cores, 128 GB, 2 × 1.92 TB</td><td>INR 20,649 (about €208)</td><td>62</td><td>The page says Windows licences are included, but you can only contact them. Get the price, tax and foreign sign-up in writing.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.leapswitch.com/dedicated-servers/india">Leapswitch</a></td><td>The same kind of server</td><td>INR 30,712 with Windows (about €309)</td><td>60</td><td>Checks a photo ID and a selfie, and gives <a target="_blank" rel="noopener" href="https://www.leapswitch.com/terms-of-service">no refunds</a>.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://zenocloud.io/windows-vps/">ZenoCloud</a> or <a target="_blank" rel="noopener" href="https://www.cloudpe.com/pricing/">CloudPe</a></td><td>Shared server: 32 processors, 128 GB, 1 TB, Windows</td><td>INR 28,986 plus disk (about €336 to €352 in total)</td><td>54</td><td>Rupee price. ZenoCloud bills foreigners in dollars, so ask for that price.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://acecloud.ai/pricing/windows/usd/mumbai/standard-instance/s3a/">AceCloud</a></td><td>Shared server: 32 processors, 128 GB, 1 TB, Windows</td><td>USD 679 to 749 (about €635 to €700)</td><td>40</td><td>Clearest sign-up for foreigners, but three times the Seoul price.</td></tr><tr><td><a target="_blank" rel="noopener" href="https://www.milesweb.in/hosting/dedicated-servers/">MilesWeb</a></td><td>Whole server: 16 cores, 128 GB, 1.64 TB</td><td>INR 18,999 after the first term (about €191), Windows extra</td><td>38</td><td>The Windows price is not published.</td></tr></tbody></table></div><ul><li><strong>Correction:</strong> the E2E Networks Windows plan was listed at €1,124.95. That rupee price covers only 200 hours. A full month costs about €3,814, so the plan drops from rank 35 to 41.</li><li><strong>If you stay with Vagon for now:</strong> <a target="_blank" rel="noopener" href="https://vagon.io/region-prices">its price list</a> shows the same hourly rate for Seoul and Mumbai.</li></ul><h3>Before you pay for a Chinese server</h3><ul><li>Google, Facebook, YouTube and X are <a target="_blank" rel="noopener" href="https://www.gov.uk/foreign-travel-advice/china/safety-and-security">blocked in mainland China</a>, so expect them to fail on a server there.</li><li>Chinese law says organisations must <a target="_blank" rel="noopener" href="https://www.cac.gov.cn/2021-06/11/c_1624994566919140.htm">cooperate when police or state security lawfully ask for data</a>. Keep personal files, main logins and passwords off that machine.</li><li>You need no Chinese website licence (ICP) if <a target="_blank" rel="noopener" href="https://help.aliyun.com/zh/icp-filing/basic-icp-service/product-overview/faq-about-icp-filing-applications-in-different-scenarios">no web address points to the server</a>.</li><li>Nothing was ordered, and no sign-up was tested.</li></ul></section><h3>What changed</h3>
 <ul>
 <li>In four replies on 17 December UTC, the supplier confirmed ₩180,000 for the hardware, including renewals while the subscription continues. It quoted ₩92,000 for the full 20-core Windows Server 2025 Standard licence. This supersedes the ₩84,000 estimate. With an eligible existing licence and separate activation, hardware alone is €124.98. Verify the legal use and any <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/%20%20%20%20%20%20windows-server/remote/remote-desktop-services/rds-client-access-license">remote-session licences</a> separately. The base licence does not establish remote user entitlements.</li>
@@ -33,6 +42,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <th>Provider and plan</th>
 <th>Region or target</th>
 <th>Quality %</th>
+<th>Android emulator</th>
 <th>Points 35/20/15/15/15</th>
 <th>EUR per month 24h</th>
 <th>EUR per month 8h</th>
@@ -61,6 +71,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">YourIT YS-20C256</a></td>
 <td>Seoul / Korea target</td>
 <td>91</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Confirm VT-x and EPT in BIOS, enable Windows Hypervisor Platform, then test acceleration. <a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting">Source</a></span></td>
 <td>29/20/14/15/13</td>
 <td>188.87</td>
 <td>188.87</td>
@@ -87,6 +98,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/bundle-options.html">AWS WorkSpaces Personal GP.8xlarge</a></td>
 <td>Seoul / Korea target</td>
 <td>84</td>
+<td><b style="color:#2f6f4f">Yes</b><br><span class=small>Enable nesting on a GeneralPurpose DCV WorkSpace running Server 2025. Test Windows Hypervisor Platform. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/nested-virtualization.html">Source</a></span></td>
 <td>28/19/14/10/13</td>
 <td>729.52</td>
 <td>729.52</td>
@@ -113,6 +125,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://servers99.com/dedicated-server/asia/south-korea/seoul/" title="not checked - this site refuses automated checks from the VM">Servers99 Enterprise Titan</a></td>
 <td>Seoul / Korea target</td>
 <td>79</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Check dedicated hardware and unlocked VT-x/EPT before switching on Windows Hypervisor Platform on the dual 6148 server. Source refuses automated checks</span></td>
 <td>26/18/14/11/10</td>
 <td>601.25</td>
 <td>601.25</td>
@@ -139,6 +152,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc?rdt_cid=5222528304934092238" title="not checked - this site refuses automated checks from the VM">MS-S1 MAX at premises</a></td>
 <td>Existing premises assumed in Seoul</td>
 <td>79</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Enable SVM on the physical Ryzen workstation and use Windows Hypervisor Platform or Linux KVM. <a target="_blank" rel="noopener" href="https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html">Source</a></span></td>
 <td>30/19/13/14/3</td>
 <td>132.20</td>
 <td>125.97</td>
@@ -165,6 +179,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://contabo.com/en/vps/dedicated/">Contabo Cloud VDS XXL Windows</a></td>
 <td>Tokyo</td>
 <td>77</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Windows VDS excludes Hyper-V. Use Linux VDS with KVM or a dedicated Windows server. <a target="_blank" rel="noopener" href="https://help.contabo.com/en/support/solutions/articles/103000271595-can-i-setup-nested-virtualization-on-my-server-">Source</a></span></td>
 <td>25/15/14/13/10</td>
 <td>347.10</td>
 <td>347.10</td>
@@ -191,6 +206,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/">OVHcloud Advance-4 v7</a></td>
 <td>Singapore</td>
 <td>77</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Use bare-metal Advance-4 4585PX. Check SVM and switch on Windows Hypervisor Platform or KVM. <a target="_blank" rel="noopener" href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/">Source</a></span></td>
 <td>27/20/8/10/12</td>
 <td>648.87</td>
 <td>648.87</td>
@@ -217,6 +233,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/">OVHcloud Advance-4 v3</a></td>
 <td>Singapore</td>
 <td>75</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Use bare-metal Advance-4 4584PX. Check SVM and switch on Windows Hypervisor Platform or KVM. <a target="_blank" rel="noopener" href="https://www.ovhcloud.com/asia/bare-metal/advance/adv-4/">Source</a></span></td>
 <td>26/18/8/12/11</td>
 <td>455.28</td>
 <td>455.28</td>
@@ -243,6 +260,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax102/">Hetzner AX102</a></td>
 <td>Falkenstein</td>
 <td>75</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Use the physical AX102 with AMD-V and Windows Hypervisor Platform. Confirm SVM in firmware. <a target="_blank" rel="noopener" href="https://docs.hetzner.com/managed/managed-server/managed-vs-bare-metal-server/">Source</a></span></td>
 <td>27/20/3/13/12</td>
 <td>316.60</td>
 <td>316.60</td>
@@ -269,6 +287,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.microsoft.com/en-us/windows-365/enterprise/all-pricing">Windows 365 Enterprise 32</a></td>
 <td>Seoul / Korea target</td>
 <td>75</td>
+<td><b style="color:#2f6f4f">Yes</b><br><span class=small>Use the non-GPU 32-vCPU Enterprise Cloud PC in a supported region. Switch on Windows Hypervisor Platform. <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/windows-365/enterprise/nested-virtualization">Source</a></span></td>
 <td>28/19/13/9/6</td>
 <td>620.86</td>
 <td>620.86</td>
@@ -295,6 +314,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://azure.microsoft.com/en-us/pricing/details/virtual-desktop/">Microsoft Azure Virtual Desktop E16as v5</a></td>
 <td>Seoul / Korea target</td>
 <td>72</td>
+<td><b style="color:#2f6f4f">Yes</b><br><span class=small>Use Easv5 with Standard security if policy permits. Switch on Windows Hypervisor Platform and test acceleration. <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/easv5-series">Source</a></span></td>
 <td>26/15/14/8/9</td>
 <td>867.72</td>
 <td>373.37</td>
@@ -321,6 +341,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://docs.oracle.com/en-us/iaas/Content/Compute/References/computeshapes.htm">Oracle OCI E5 Flex 16</a></td>
 <td>Seoul / Korea target</td>
 <td>71</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Oracle demonstrates E5.Flex with Linux KVM. Confirm Hyper-V for this Windows quote. Source refuses automated checks</span></td>
 <td>24/19/14/5/9</td>
 <td>1544.52</td>
 <td>541.29</td>
@@ -347,6 +368,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://aws.amazon.com/ec2/instance-types/m7i/">AWS EC2 m7i.8xlarge</a></td>
 <td>Seoul / Korea target</td>
 <td>70</td>
+<td><b style="color:#2f6f4f">Yes</b><br><span class=small>Set nested virtualization on M7i, then switch on Windows Hypervisor Platform or use Linux KVM. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nested-virtualization.html">Source</a></span></td>
 <td>25/19/14/2/10</td>
 <td>2439.47</td>
 <td>869.92</td>
@@ -373,6 +395,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv5-series">Microsoft Azure D32s v5</a></td>
 <td>Seoul / Korea target</td>
 <td>70</td>
+<td><b style="color:#2f6f4f">Yes</b><br><span class=small>Use Dsv5 with Standard security if policy permits. Switch on Windows Hypervisor Platform and test acceleration. <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv5-series">Source</a></span></td>
 <td>25/19/14/2/10</td>
 <td>2416.18</td>
 <td>889.52</td>
@@ -399,6 +422,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://vagon.io/region-prices">Vagon Ocean Seoul</a></td>
 <td>Seoul / Korea target</td>
 <td>69</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested virtualization for Ocean in Seoul. The current Mumbai Ocean failed. <a target="_blank" rel="noopener" href="https://vagon.io/cloud-computer/pricing">Source</a></span></td>
 <td>25/17/14/0/13</td>
 <td>3210.92</td>
 <td>1125.40</td>
@@ -425,6 +449,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://servers99.com/dedicated-server/asia/south-korea/seoul/" title="not checked - this site refuses automated checks from the VM">Servers99 EPYC offer 41317-DC-215</a></td>
 <td>Seoul / Korea target</td>
 <td>69</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>If the physical EPYC 9224 offer returns, confirm SVM access and switch on Windows Hypervisor Platform. <a target="_blank" rel="noopener" href="https://www.amd.com/en/products/processors/server/epyc/9004-series.html">Source</a></span></td>
 <td>25/20/14/10/0</td>
 <td>559.24</td>
 <td>559.24</td>
@@ -451,6 +476,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.hostway.co.kr/server_parking/">Hostway 2U colocation + MS-S1 MAX</a></td>
 <td>Bundang, Korea</td>
 <td>68</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Enable SVM and Windows Hypervisor Platform on the owned Ryzen workstation before colocation. <a target="_blank" rel="noopener" href="https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-max-plus-395.html">Source</a></span></td>
 <td>25/19/13/10/1</td>
 <td>218.96</td>
 <td>218.96</td>
@@ -477,6 +503,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting/why">YourIT Linux</a></td>
 <td>Seoul / Korea target</td>
 <td>68</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Confirm VT-x and EPT in BIOS. Enable KVM and check /dev/kvm permissions. <a target="_blank" rel="noopener" href="https://yourit.co.kr/en/server/hosting">Source</a></span></td>
 <td>9/20/14/15/10</td>
 <td>124.98</td>
 <td>124.98</td>
@@ -503,6 +530,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/easv5-series">Microsoft Azure E16as v5</a></td>
 <td>Seoul / Korea target</td>
 <td>67</td>
+<td><b style="color:#2f6f4f">Yes</b><br><span class=small>Use Easv5 with Standard security if policy permits. Switch on Windows Hypervisor Platform and test acceleration. <a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/easv5-series">Source</a></span></td>
 <td>23/15/14/5/10</td>
 <td>1369.33</td>
 <td>540.58</td>
@@ -529,6 +557,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.iwinv.kr/server/server">iwinv hpa_32.128-g1</a></td>
 <td>Seoul / Korea target</td>
 <td>67</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested AMD-V and Hyper-V on the exact first-generation hpa_32.128-g1 VM. <a target="_blank" rel="noopener" href="https://docs.iwinv.kr/service/compute/virtual-machine/server-type/highperformance/">Source</a></span></td>
 <td>23/19/14/11/0</td>
 <td>567.26</td>
 <td>567.26</td>
@@ -555,6 +584,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://aws.amazon.com/ec2/instance-types/r7i/">AWS EC2 r7i.4xlarge</a></td>
 <td>Seoul / Korea target</td>
 <td>66</td>
+<td><b style="color:#2f6f4f">Yes</b><br><span class=small>Enable nesting on R7i, then use Windows Hypervisor Platform or Linux KVM. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-ec2-nested-virtualization.html">Source</a></span></td>
 <td>23/15/14/4/10</td>
 <td>1456.95</td>
 <td>542.42</td>
@@ -581,6 +611,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://vagon.io/region-prices">Vagon Ocean current Mumbai</a></td>
 <td>Mumbai</td>
 <td>65</td>
+<td><b style="color:#a3260b">No, tried</b><br><span class=small>The current Mumbai desktop failed the hardware check. Run emulator jobs on hosted Linux. <a target="_blank" rel="noopener" href="https://vagon.io/cloud-computer/pricing">Source</a></span></td>
 <td>28/17/5/0/15</td>
 <td>3210.92</td>
 <td>1125.40</td>
@@ -607,6 +638,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://contabo.com/en/vps/dedicated/">Contabo VDS XXL Linux</a></td>
 <td>Tokyo</td>
 <td>61</td>
+<td><b style="color:#2f6f4f">Yes</b><br><span class=small>Use Linux KVM on VDS XXL. The Windows Hyper-V exception does not apply. <a target="_blank" rel="noopener" href="https://help.contabo.com/en/support/solutions/articles/103000271595-can-i-setup-nested-virtualization-on-my-server-">Source</a></span></td>
 <td>8/15/14/14/10</td>
 <td>297.00</td>
 <td>297.00</td>
@@ -633,6 +665,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.ncloud.com/product/compute/server">NAVER Cloud High Memory g3</a></td>
 <td>Seoul / Korea target</td>
 <td>60</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested virtualization in High Memory g3. A KVM host alone is insufficient. Source refuses automated checks</span></td>
 <td>22/15/14/9/0</td>
 <td>760.00</td>
 <td>312.31</td>
@@ -659,6 +692,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/ecs/user-guide/general-purpose-instance-families">Alibaba Cloud ECS g9i.8xlarge HK</a></td>
 <td>Hong Kong</td>
 <td>57</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Only ECS Bare Metal (e.g. ebmg9i) and Super Computing Clusters qualify. g9i is excluded. <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/smc/user-guide/preparing-for-server-migration">Source</a></span></td>
 <td>22/18/10/0/7</td>
 <td>1994.71</td>
 <td>Not priced</td>
@@ -685,6 +719,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/213/11518">Tencent Cloud CVM S8.8XLARGE128 HK</a></td>
 <td>Hong Kong</td>
 <td>57</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>CVM S8 excludes nested virtualization. Tencent supports it separately on CBM bare metal. <a target="_blank" rel="noopener" href="https://www.tencentcloud.com/document/product/213/15379">Source</a></span></td>
 <td>22/18/10/0/7</td>
 <td>Quote</td>
 <td>Quote</td>
@@ -711,6 +746,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/running-mode.html">AWS WorkSpaces AutoStop GP.8xlarge</a></td>
 <td>Seoul / Korea target</td>
 <td>57</td>
+<td><b style="color:#2f6f4f">Yes</b><br><span class=small>Enable GeneralPurpose nesting with DCV. AutoStop can interrupt unattended tests after disconnection. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/nested-virtualization.html">Source</a></span></td>
 <td>14/19/14/0/10</td>
 <td>3491.26</td>
 <td>1233.08</td>
@@ -737,6 +773,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax102/">Hetzner AX102 Linux</a></td>
 <td>Falkenstein</td>
 <td>56</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Enable SVM and Linux KVM on this dedicated AX102. Verify /dev/kvm. <a target="_blank" rel="noopener" href="https://docs.hetzner.com/managed/managed-server/managed-vs-bare-metal-server/">Source</a></span></td>
 <td>8/20/3/14/11</td>
 <td>259.00</td>
 <td>259.00</td>
@@ -763,6 +800,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Galaxy Mumbai</a></td>
 <td>Mumbai</td>
 <td>56</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested virtualization for Galaxy in Mumbai. The current Mumbai Ocean failed. <a target="_blank" rel="noopener" href="https://vagon.io/cloud-computer/pricing">Source</a></span></td>
 <td>22/19/5/0/10</td>
 <td>6209.71</td>
 <td>2125.00</td>
@@ -789,6 +827,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Lava Mumbai</a></td>
 <td>Mumbai</td>
 <td>54</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested virtualization for Lava in Mumbai. The current Mumbai Ocean failed. <a target="_blank" rel="noopener" href="https://vagon.io/cloud-computer/pricing">Source</a></span></td>
 <td>20/19/5/0/10</td>
 <td>9542.45</td>
 <td>3235.91</td>
@@ -815,6 +854,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/productdesc-ecs/en-us_topic_0086381982.html">Huawei Cloud aC9.8xlarge.4 HK</a></td>
 <td>Hong Kong</td>
 <td>54</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Huawei prohibits nested virtualization on ECS, including the aC9 family. <a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/productdesc-ecs/ecs_01_0004.html">Source</a></span></td>
 <td>21/18/10/0/5</td>
 <td>Quote</td>
 <td>Quote</td>
@@ -841,6 +881,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Sea Mumbai</a></td>
 <td>Mumbai</td>
 <td>52</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested virtualization for Sea in Mumbai. The current Mumbai Ocean failed. <a target="_blank" rel="noopener" href="https://vagon.io/cloud-computer/pricing">Source</a></span></td>
 <td>19/6/5/8/14</td>
 <td>1098.14</td>
 <td>421.14</td>
@@ -867,6 +908,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://indonesia.tencentcloud.com/document/product/1103/47794">Tencent Lighthouse Windows HK</a></td>
 <td>Hong Kong</td>
 <td>52</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Lighthouse excludes nested virtualization required by the Android emulator on Windows. <a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/45596">Source</a></span></td>
 <td>16/7/10/13/6</td>
 <td>336.10</td>
 <td>336.10</td>
@@ -893,6 +935,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/ecs/user-guide/general-purpose-instance-families">Alibaba Cloud ECS g9i.8xlarge mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>50</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Only ECS Bare Metal (e.g. ebmg9i) and Super Computing Clusters qualify. g9i is excluded. <a target="_blank" rel="noopener" href="https://help.aliyun.com/zh/simple-application-server/product-overview/comparison-between-simple-application-server-and-ecs">Source</a></span></td>
 <td>19/18/7/0/6</td>
 <td>679.50</td>
 <td>Not priced</td>
@@ -919,6 +962,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/213/101709">Tencent Cloud CVM SA5.8XLARGE128 mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>49</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>CVM SA5 excludes nested virtualization. Tencent supports it separately on CBM bare metal. <a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/213/15379?lang=zh">Source</a></span></td>
 <td>19/18/7/0/5</td>
 <td>Quote</td>
 <td>Quote</td>
@@ -945,6 +989,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://support.huaweicloud.com/intl/en-us/productdesc-ecs/en-us_topic_0086381982.html">Huawei Cloud aC9.8xlarge.4 mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>48</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>The mainland ECS rules also exclude nested virtualization on aC9. <a target="_blank" rel="noopener" href="https://support.huaweicloud.com/productdesc-ecs/ecs_01_0004.html">Source</a></span></td>
 <td>19/18/7/0/4</td>
 <td>691.40</td>
 <td>Not priced</td>
@@ -971,6 +1016,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Star Mumbai</a></td>
 <td>Mumbai</td>
 <td>46</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested virtualization for Star in Mumbai. The current Mumbai Ocean failed. <a target="_blank" rel="noopener" href="https://vagon.io/cloud-computer/pricing">Source</a></span></td>
 <td>19/8/5/1/13</td>
 <td>2120.46</td>
 <td>761.91</td>
@@ -997,6 +1043,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">E2E Networks C3.128GB</a></td>
 <td>India, city unconfirmed</td>
 <td>46</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested virtualization and usable /dev/kvm on Linux C3.128GB. <a target="_blank" rel="noopener" href="https://docs.e2enetworks.com/myaccount/node/faq/">Source</a></span></td>
 <td>8/17/4/11/6</td>
 <td>547.61</td>
 <td>182.63</td>
@@ -1023,6 +1070,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://vagon.io/pricing">Vagon Blaze Mumbai</a></td>
 <td>Mumbai</td>
 <td>45</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested virtualization for Blaze in Mumbai. The current Mumbai Ocean failed. <a target="_blank" rel="noopener" href="https://vagon.io/cloud-computer/pricing">Source</a></span></td>
 <td>19/8/5/0/13</td>
 <td>2897.41</td>
 <td>1020.90</td>
@@ -1049,6 +1097,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">UCloud AMD 快杰 16/64 HK</a></td>
 <td>Hong Kong</td>
 <td>45</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm guest AMD-V and nested virtualization on Hong Kong AMD 快杰 16/64. <a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">Source</a></span></td>
 <td>12/6/10/13/4</td>
 <td>265.11</td>
 <td>265.11</td>
@@ -1075,6 +1124,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/119345">Tencent Lighthouse domestic mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>44</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Tencent explicitly excludes Lighthouse from nested virtualization support. <a target="_blank" rel="noopener" href="https://cloud.tencent.com/document/product/1207/45596">Source</a></span></td>
 <td>13/6/7/14/4</td>
 <td>192.15</td>
 <td>192.15</td>
@@ -1101,6 +1151,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.e2enetworks.com/pricing">E2E Networks E1WC-32.128GB</a></td>
 <td>India, city unconfirmed</td>
 <td>44</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm nested virtualization and Windows Hypervisor Platform for E1WC-32.128GB before renting the Windows VM. <a target="_blank" rel="noopener" href="https://docs.e2enetworks.com/myaccount/node/faq/">Source</a></span></td>
 <td>20/16/4/0/4</td>
 <td>3813.77</td>
 <td>1274.12</td>
@@ -1127,6 +1178,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/en/product/swas/pricing?_p_lc=1">Alibaba Simple Application Server Windows HK</a></td>
 <td>Hong Kong</td>
 <td>43</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Simple Application Server excludes nested virtualization, including Windows bundles. <a target="_blank" rel="noopener" href="https://www.alibabacloud.com/help/en/simple-application-server/product-overview/comparison-between-simple-application-server-and-ecs">Source</a></span></td>
 <td>9/3/10/15/6</td>
 <td>102.70</td>
 <td>102.70</td>
@@ -1153,6 +1205,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">UCloud AMD 快杰 16/64 mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>42</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm guest AMD-V and nested virtualization on mainland AMD 快杰 16/64. <a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">Source</a></span></td>
 <td>12/6/7/14/3</td>
 <td>211.65</td>
 <td>211.65</td>
@@ -1179,6 +1232,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.hetzner.com/dedicated-rootserver/ax42/">Hetzner AX42 Linux</a></td>
 <td>Falkenstein</td>
 <td>42</td>
+<td><b style="color:#2f6f4f">Very likely</b><br><span class=small>Use Linux KVM on the dedicated AX42. Confirm AMD-V and /dev/kvm access. <a target="_blank" rel="noopener" href="https://docs.hetzner.com/managed/managed-server/managed-vs-bare-metal-server/">Source</a></span></td>
 <td>7/7/3/15/10</td>
 <td>99.00</td>
 <td>99.00</td>
@@ -1205,6 +1259,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://cloud.baidu.com/product/bcc.html">Baidu AI Cloud BCC ga2 mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>41</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>BCC rules exclude nested virtualization on the general-purpose ga2 family. <a target="_blank" rel="noopener" href="https://intl.cloud.baidu.com/en/doc/BCC/s/gjwvyohty-intl-en">Source</a></span></td>
 <td>17/14/7/0/3</td>
 <td>Quote</td>
 <td>Quote</td>
@@ -1231,6 +1286,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">UCloud UHost 快杰 AMD mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>41</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Check the exact UHost AMD 快杰 size for nested virtualization and guest AMD-V. <a target="_blank" rel="noopener" href="https://m.ucloud.cn/mobile/active/uhost-amd.html">Source</a></span></td>
 <td>17/14/7/0/3</td>
 <td>Quote</td>
 <td>Quote</td>
@@ -1257,6 +1313,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.volcengine.com/product/ecs">Volcano Engine ECS g4al mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>41</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Only Elastic Bare Metal (e.g. ebmg4ied) qualifies. g4al is a general-purpose VM. <a target="_blank" rel="noopener" href="https://docs.volcengine.com/docs/ecs/usage-notes?lang=zh">Source</a></span></td>
 <td>17/14/7/0/3</td>
 <td>Quote</td>
 <td>Quote</td>
@@ -1283,6 +1340,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://yotta.com/shakticloud/Pricing.html">Yotta Shakti Advance A40</a></td>
 <td>India, city unconfirmed</td>
 <td>39</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Verify whether Advance A40 exposes KVM. A GPU allocation alone cannot establish this. <a target="_blank" rel="noopener" href="https://yotta.com/shakticloud/Pricing.html">Source</a></span></td>
 <td>7/19/4/5/4</td>
 <td>1438.05</td>
 <td>479.35</td>
@@ -1309,6 +1367,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://instances.infrawrench.com/runpod/pods/cpu3g-32-128">RunPod CPU cpu3g-32-128</a></td>
 <td>Select by offer</td>
 <td>38</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm usable /dev/kvm in this CPU Pod before relying on Android acceleration. <a target="_blank" rel="noopener" href="https://docs.runpod.io/overview">Source</a></span></td>
 <td>8/18/0/7/5</td>
 <td>937.73</td>
 <td>356.14</td>
@@ -1335,6 +1394,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.tatacommunications.com/cloud">Tata Communications Vayu Cloud</a></td>
 <td>India, city unconfirmed</td>
 <td>29</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Get the Vayu VM family and confirmation of nested virtualization for its Windows image. <a target="_blank" rel="noopener" href="https://www.tatacommunications.com/cloud">Source</a></span></td>
 <td>12/13/4/0/0</td>
 <td>Quote</td>
 <td>Quote</td>
@@ -1361,6 +1421,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://salad.com/pricing/">SaladCloud 4090 lowest</a></td>
 <td>Select by offer</td>
 <td>27</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Treat the isolated 4090 container as unsuitable unless Salad confirms usable /dev/kvm. <a target="_blank" rel="noopener" href="https://docs.salad.com/container-engine/explanation/core-concepts/faqs">Source</a></span></td>
 <td>3/6/0/14/4</td>
 <td>109.05</td>
 <td>36.35</td>
@@ -1387,6 +1448,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.runpod.io/pricing">RunPod RTX 4090</a></td>
 <td>Select by offer</td>
 <td>26</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Confirm usable /dev/kvm in this GPU Pod before relying on Android acceleration. <a target="_blank" rel="noopener" href="https://docs.runpod.io/overview">Source</a></span></td>
 <td>4/6/0/10/6</td>
 <td>606.57</td>
 <td>202.19</td>
@@ -1413,6 +1475,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://www.alibabacloud.com/en/product/swas/pricing?_p_lc=1">Alibaba Simple Application Server mainland</a></td>
 <td>Mainland, Beijing and Shanghai targets</td>
 <td>22</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Mainland Simple Application Server excludes nested virtualization. <a target="_blank" rel="noopener" href="https://help.aliyun.com/zh/simple-application-server/product-overview/comparison-between-simple-application-server-and-ecs">Source</a></span></td>
 <td>8/3/7/0/4</td>
 <td>Quote</td>
 <td>Quote</td>
@@ -1439,6 +1502,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://docs.vast.ai/guides/pricing?ref_id=623346">Vast.ai marketplace</a></td>
 <td>Select by offer</td>
 <td>16</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Check the chosen rental for nested virtualization or container access to /dev/kvm. <a target="_blank" rel="noopener" href="https://docs.vast.ai/linux-virtual-machines">Source</a></span></td>
 <td>4/8/0/0/4</td>
 <td>Live bid</td>
 <td>Live bid</td>
@@ -1465,6 +1529,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://akash.network/docs/learn/core-concepts/providers-leases/">Akash marketplace</a></td>
 <td>Select by offer</td>
 <td>16</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Check whether the chosen provider exposes /dev/kvm to the leased container. <a target="_blank" rel="noopener" href="https://akash.network/docs/learn/core-concepts/shell-access/">Source</a></span></td>
 <td>4/8/0/0/4</td>
 <td>Live bid</td>
 <td>Live bid</td>
@@ -1491,6 +1556,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://docs.io.net/">io.net</a></td>
 <td>Select by offer</td>
 <td>14</td>
+<td><b style="color:#7a5200">Ask first</b><br><span class=small>Container deployment is documented. Host KVM access remains unconfirmed. <a target="_blank" rel="noopener" href="https://io.net/p/what-is-io-net-complete-guide-to-decentralized-gpu-cloud-computing">Source</a></span></td>
 <td>3/8/0/0/3</td>
 <td>Live bid</td>
 <td>Live bid</td>
@@ -1517,6 +1583,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://cocoon.org/architecture">Telegram Cocoon</a></td>
 <td>Job location open</td>
 <td>3</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>The service runs AI requests. It offers no user-controlled emulator host. <a target="_blank" rel="noopener" href="https://cocoon.org/architecture">Source</a></span></td>
 <td>0/0/0/0/3</td>
 <td>Per job</td>
 <td>Per job</td>
@@ -1543,6 +1610,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://rendernetwork.com/how-it-works">Render Network</a></td>
 <td>Job location open</td>
 <td>2</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Use this service for rendering. It offers no Android emulator host. <a target="_blank" rel="noopener" href="https://rendernetwork.com/how-it-works">Source</a></span></td>
 <td>0/0/0/0/2</td>
 <td>Per job</td>
 <td>Per job</td>
@@ -1569,6 +1637,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <td><a target="_blank" rel="noopener" href="https://docs.openclaw.ai/platforms/android">Existing Android phone</a></td>
 <td>Client only</td>
 <td>1</td>
+<td><b style="color:#a3260b">No</b><br><span class=small>Test the app directly on this phone. Use a separate computer for the emulator. <a target="_blank" rel="noopener" href="https://developer.android.com/studio/run/device">Source</a></span></td>
 <td>0/0/0/0/1</td>
 <td>Host extra</td>
 <td>Host extra</td>
@@ -1606,7 +1675,7 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
 <h3>Pilot and decision</h3>
 <ol>
 <li><strong>Before spending</strong>, obtain the exact CPU pair, usable disk, Desktop Experience image, BIOS virtualization and console recovery, named remote-user rights, monthly cap and final tax, renewal and exit totals. Verify eligibility for the <a target="_blank" rel="noopener" href="https://learn.microsoft.com/windows-server/get-started/install-options-server-core-desktop-experience">desktop</a> and <a target="_blank" rel="noopener" href="https://learn.microsoft.com/windows-server/remote/remote-desktop-services/remotepc/remote-desktop-allow-access">remote access</a>. Preserve the current host and existing backup ownership.</li>
-<li><strong>First hour after authorization</strong>, use dummy files and an approved test profile. Capture ten connection measurements at 1080p. Use the earlier thresholds of median ≤60 ms and maximum ≤120 ms with no dropout or freeze over two seconds. Load the actual mix of browsers, Codex, Claude, UI scripts and recording. Test the 30 Mbps uplink under concurrent work. Verify the same pinned Code conversation and a separate local Cowork file task.</li>
+<li><strong>First hour after authorization</strong>, use dummy files and an approved test profile. Capture ten connection measurements at 1080p. Use the earlier thresholds of median ≤60 ms and maximum ≤120 ms with no dropout or freeze over two seconds. Load the actual mix of browsers, GPT, Claude, UI scripts and recording. Test the 30 Mbps uplink under concurrent work. Verify the same pinned Code conversation and a separate local Cowork file task.</li>
 <li><strong>Check persistence and disconnect</strong>, with a fresh scratch directory only. The prior disk thresholds are 100 MiB/s write, 150 MiB/s read and ≤10 ms p95 random reads. Disconnect for ten minutes during a 15-second background log and a timed visible action in a dummy editor. Require the same session, intact files, no log gap above 30 seconds and an action that finished while away. Keep locks and security settings intact. Repeat overnight and at peak load. Report background-only success separately.</li>
 <li><strong>Only migrate after all six checks and the overnight repeat.</strong> If the first host fails, the <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/bundle-options.html">managed fallback</a> uses a published <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/workspaces-limits.html">quota</a> of one GeneralPurpose.8xlarge per region, subject to the actual account. A 14-billed-hour base-disk smoke test models $26 + 14 × $4.97 = <strong>€89.24</strong>. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/running-mode.html">AutoStop</a> cannot hibernate this size. With a <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/modify-workspaces.html">512 + 512 GB</a> target, 749 additional GB cost $85.386/month. The continuous $696 base becomes <strong>€729.52/month</strong> before extras. <a target="_blank" rel="noopener" href="https://docs.aws.amazon.com/workspaces/latest/adminguide/nested-virtualization.html">Nested virtualization</a> can disable security features. Do not change them for this test. If the required security and unattended capabilities cannot coexist, keep the current setup and separate foreground duties from always-on background work.</li>
 </ol>
@@ -1903,4 +1972,4 @@ th,td{border:1px solid #d8d8d0;padding:5px 7px;vertical-align:top;text-align:lef
     };
   }
   w.MovableColumns = MovableColumns;
-})(window);</script><script>(function(){var t=document.getElementById('smallcn'),g=function(i){return document.getElementById(i)};MovableColumns(t,{storageKey:'vm2.smallcn.columns.v1',button:g('mcbtn'),reset:g('mcreset'),hint:g('mchint'),hintText:g('mchint'),scroller:t.parentElement});})();</script></body></html>
+})(window);</script><script>(function(){var t=document.getElementById('smallcn'),g=function(i){return document.getElementById(i)};MovableColumns(t,{storageKey:'vm2.smallcn.columns.v1',button:g('mcbtn'),reset:g('mcreset'),hint:g('mchint'),hintText:g('mchint'),scroller:t.parentElement});})();</script><p class="note"><b>VM choice v2</b> (18 Dec 2026) - researched by GPT for the owner: one big table with every PC part and speed, Chinese- and Indian-located providers, rent vs buy and decentralised compute. <b>News:</b> YourIT answered the email you sent - price, renewals, no Korean mobile check and foreign cards confirmed - and its Seoul server is ranked #1. 84 of 87 outside links were opened and load; 3 sites refuse automated checks and are marked "not checked" on hover. The first comparison stays at <a href="./?v=20261217">VM replacement research v1</a>.</p></body></html>
