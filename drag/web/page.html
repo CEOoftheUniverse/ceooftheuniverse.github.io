@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tiles</title>
+<style>:root{--pink:#d6336c;--card:#fff;--edge:#f0b6c8;--ink:#43243c;--mut:#74546a;--line:#ecd3dc}body{margin:0;padding:16px;font:16px system-ui;background:#fff6f8;min-height:1600px}button{font:inherit}#out{font-size:13px;overflow-wrap:anywhere}</style></head>
+<body><p id="out">order</p><div id="home"></div><p>More text below, so that the page can scroll.</p>
+<script>
+const v=new URLSearchParams(location.search).get('v')||'new',log=[];window.FOOD={S:{},ACT:{},dayKey:()=>'day',keep(){tell()},go(x){log.push('open')}};
+const tell=()=>{const o=[...document.querySelectorAll('#drl .dr')].slice(0,4).map(e=>e.dataset.k).join(' ');document.getElementById('out').textContent='ORDER '+o+' EVENTS '+log.join(' ')};
+let last='';for(const n of ['touchstart','touchmove','touchend','touchcancel','pointerdown','pointermove','pointerup','pointercancel','click','selectstart','contextmenu'])addEventListener(n,()=>{if(last!==n){last=n;log.push(n);setTimeout(tell,60)}},{capture:true,passive:true});
+const s=document.createElement('script');s.src=v+'.js';s.onload=()=>{document.getElementById('home').innerHTML=DOORS.home();tell();setInterval(tell,400)};document.body.append(s);
+</script></body></html>

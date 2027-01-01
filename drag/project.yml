@@ -1,0 +1,21 @@
+name: Tiles
+options:
+  deploymentTarget: { iOS: "17.0" }
+settings:
+  base: { SWIFT_VERSION: "5.0", TARGETED_DEVICE_FAMILY: "1", CODE_SIGNING_ALLOWED: "NO" }
+targets:
+  Tiles:
+    type: application
+    platform: iOS
+    sources: [App]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: org.example.Tiles, INFOPLIST_FILE: App/Info.plist } }
+  TilesUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies: [{ target: Tiles }]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: org.example.TilesUITests, GENERATE_INFOPLIST_FILE: "YES" } }
+schemes:
+  Tiles:
+    build: { targets: { Tiles: all, TilesUITests: [test] } }
+    test: { targets: [TilesUITests] }
