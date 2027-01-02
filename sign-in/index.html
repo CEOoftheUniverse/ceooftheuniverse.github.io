@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One tap and you are in</title>
+<meta name="description" content="Start without an account, with your face or fingerprint, or with a Solana or Ethereum wallet. Nothing is paid and nothing is sent.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<style>
+:root{--ink:#3d2a4f;--soft:#6b5580;--card:#fff;--line:#f0d9ee}
+*{box-sizing:border-box}body{margin:0;font:17px/1.5 ui-rounded,"SF Pro Rounded","Hiragino Maru Gothic ProN",Nunito,system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,#ffe3f1,#fff6d9 45%,#d9f3ff);min-height:100vh}
+main{max-width:520px;margin:0 auto;padding:22px 16px 40px}
+h1{font-size:30px;line-height:1.15;margin:6px 0 4px;text-align:center}.sub{text-align:center;color:var(--soft);margin:0 0 18px}
+.pal{display:block;width:96px;height:84px;margin:0 auto}
+button,.btn{display:flex;align-items:center;gap:14px;width:100%;min-height:68px;margin:0 0 12px;padding:10px 18px;border:2px solid var(--line);border-radius:24px;background:var(--card);color:var(--ink);font:inherit;text-align:left;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 #f3d3e6}
+button:active{transform:translateY(3px);box-shadow:none}button b,.btn b{display:block;font-size:19px}button small,.btn small{display:block;color:var(--soft);font-size:14.5px;line-height:1.35}
+button.first{background:#ffd1e6;border-color:#ff9cc8}.i{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:23px;background:#fff2b8}.i img{width:42px;height:42px;border-radius:50%}
+button:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid #7a4bd1;outline-offset:2px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:16px 18px;margin:0 0 14px}.card h2{font-size:21px;margin:0 0 6px}
+#in{border-color:#8fd9a8;background:#f1fff5}.ok{margin:4px 0}.id{font:14px/1.4 ui-monospace,Consolas,monospace;word-break:break-all;color:var(--soft)}
+#note{min-height:24px;text-align:center;margin:0 0 10px;font-weight:700}
+details{margin:8px 0}summary{cursor:pointer;font-weight:700;padding:8px 0;min-height:44px}pre{white-space:pre-wrap;word-break:break-word;background:#faf4ff;border-radius:14px;padding:12px;font:13.5px/1.45 ui-monospace,Consolas,monospace;margin:0}
+.plain{min-height:48px;justify-content:center;box-shadow:none;margin:10px 0 0}
+</style></head><body><main>
+<svg class="pal" viewBox="0 0 96 84" aria-hidden="true"><path d="M48 8c20 0 37 26 37 46 0 15-15 23-37 23S11 69 11 54C11 34 28 8 48 8z" fill="#fff" stroke="#f3b6d6" stroke-width="3"/><path d="M34 62h28v15H34z" fill="#5b7f6a"/><circle cx="35" cy="44" r="4" fill="#3d2a4f"/><circle cx="61" cy="44" r="4" fill="#3d2a4f"/><circle cx="27" cy="52" r="5" fill="#ffb9d5"/><circle cx="69" cy="52" r="5" fill="#ffb9d5"/><path d="M42 50q6 6 12 0" fill="none" stroke="#3d2a4f" stroke-width="3" stroke-linecap="round"/></svg>
+<h1>One tap and you are in</h1><p class="sub">No password, no e-mail, nothing to pay.</p>
+<div id="in" class="card" hidden role="status"></div>
+<p id="note" role="status"></p>
+<button class="first" data-way="guest"><span class="i">🌸</span><span><b>Start right away</b><small>No account. Everything stays on this phone.</small></span></button>
+<button data-way="passkey"><span class="i">🙂</span><span><b>My face or fingerprint</b><small id="pk">Your phone makes a key and keeps it. Nobody can guess it.</small></span></button>
+<div id="wallets"></div>
+<div class="card"><h2>What a wallet signs</h2><p class="ok">One sentence, and no payment. This page has no part that could send money, and it never asks for the secret words of a wallet.</p>
+<details><summary>Show the sentence</summary><pre id="sent"></pre></details>
+<details><summary>For builders: put it into any product</summary><pre>&lt;script src="zero-login.js"&gt;&lt;/script&gt;
+
+ZeroLogin.ways()            // what this phone can do
+await ZeroLogin.signIn('guest')
+await ZeroLogin.signIn('passkey')
+await ZeroLogin.signIn('solana')
+await ZeroLogin.signIn('ethereum')
+
+// With accounts on a server:
+ZeroLogin.setup({nonce: askServer})
+// then send result.proof to the server,
+// which checks it again.</pre><p class="ok"><a href="zero-login.js">The file</a>: one piece, nothing else to load.</p></details></div>
+</main>
+<script src="zero-login.js"></script>
+<script>
+const $ = s => document.querySelector(s), el = (t, x, c) => { const e = document.createElement(t); if (x) e.textContent = x; if (c) e.className = c; return e; };
+const NAMES = { guest: 'without an account', passkey: 'with your face or fingerprint', solana: 'with a Solana wallet', ethereum: 'with an Ethereum wallet' };
+$('#sent').textContent = location.host + ' wants you to sign in with your Solana account:\n(your public address)\n\nSign me in. This is only a sign-in: nothing is paid and nothing is moved.\n\nURI: ' + location.origin + '\nVersion: 1\nChain ID: mainnet\nNonce: (a number used once)\nIssued At: (the time now)';
+function show(r) {
+  const b = $('#in'), now = r || ZeroLogin.current(); b.hidden = !now; b.replaceChildren(); if (!now) return;
+  b.append(el('h2', 'You are in 🎉'), el('p', 'Signed in ' + NAMES[now.way] + (now.wallet ? ' (' + now.wallet + ')' : '') + '.', 'ok'));
+  if (r && r.way !== 'guest') b.append(el('p', r.made ? '✓ Your key is made. Tap the same button again to use it.' : r.checked ? '✓ The signature was checked on this device.' : '• This device cannot check this signature. A server would do it.', 'ok'));
+  b.append(el('p', '✓ Nothing was paid and nothing was sent.', 'ok'), el('p', now.id, 'id'));
+  const f = el('button', 'Forget me here', 'plain'); f.onclick = () => { ZeroLogin.forget(); show(); $('#note').textContent = 'Forgotten. You can start again.'; }; b.append(f); b.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+async function go(way, o) {
+  $('#note').textContent = way === 'guest' ? '' : 'Your phone or wallet is asking you now…';
+  try { const r = await ZeroLogin.signIn(way, o); $('#note').textContent = ''; show(r); }
+  catch (e) { $('#note').textContent = e.code === 'stopped' ? 'Stopped. You can choose another way.' : e.code === 'wrong' ? 'This signature does not fit. You are not signed in.' : 'That did not work here. Another way will.'; }
+}
+document.querySelectorAll('[data-way]').forEach(b => b.onclick = () => go(b.dataset.way));
+function wallets() {
+  const box = $('#wallets'), w = ZeroLogin.ways(); box.replaceChildren();
+  document.querySelector('[data-way=passkey]').hidden = !w[1].ready;
+  for (const x of w.slice(2)) for (const y of x.wallets) {
+    const b = el('button'), i = el('span', y.icon ? '' : '👛', 'i'), t = el('span'); if (y.icon) { const m = el('img'); m.src = y.icon; m.alt = ''; i.append(m); }
+    t.append(el('b', y.name), el('small', (x.id === 'solana' ? 'Solana' : 'Ethereum') + ' wallet: sign one sentence, pay nothing.')); b.append(i, t); b.onclick = () => go(x.id, { wallet: y.name }); box.append(b);
+  }
+  if (!box.children.length) { const a = el('a', '', 'btn'), t = el('span'); a.href = ZeroLogin.walletPage(); a.append(el('span', '👛', 'i'), t); t.append(el('b', 'I have a wallet'), el('small', 'Solana or Ethereum. On a phone this opens the page inside the Phantom app.')); box.append(a); }
+}
+ZeroLogin.setup({ app: 'One tap test page' });
+addEventListener('zero-login:ways', wallets); wallets(); show();
+</script></body></html>
