@@ -34,6 +34,8 @@ await ZeroLogin.signIn('guest')
 await ZeroLogin.signIn('passkey')
 await ZeroLogin.signIn('solana')
 await ZeroLogin.signIn('ethereum')
+ZeroLogin.offer()           // one thin line, later,
+                            // never over the menu
 
 // With accounts on a server:
 ZeroLogin.setup({nonce: askServer})
@@ -50,11 +52,11 @@ function show(r) {
   b.append(el('h2', 'You are in 🎉'), el('p', 'Signed in ' + NAMES[now.way] + (now.wallet ? ' (' + now.wallet + ')' : '') + '.', 'ok'));
   if (r && r.way !== 'guest') b.append(el('p', r.made ? '✓ Your key is made. Tap the same button again to use it.' : r.checked ? '✓ The signature was checked on this device.' : '• This device cannot check this signature. A server would do it.', 'ok'));
   b.append(el('p', '✓ Nothing was paid and nothing was sent.', 'ok'), el('p', now.id, 'id'));
-  const f = el('button', 'Forget me here', 'plain'); f.onclick = () => { ZeroLogin.forget(); show(); $('#note').textContent = 'Forgotten. You can start again.'; }; b.append(f); b.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  const f = el('button', 'Forget me here', 'plain'); f.onclick = () => { ZeroLogin.forget(); document.getElementById('zl-offer')?.remove(); show(); $('#note').textContent = 'Forgotten. You can start again.'; }; b.append(f); b.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
 }
 async function go(way, o) {
   $('#note').textContent = way === 'guest' ? '' : 'Your phone or wallet is asking you now…';
-  try { const r = await ZeroLogin.signIn(way, o); $('#note').textContent = ''; show(r); }
+  try { const r = await ZeroLogin.signIn(way, o); $('#note').textContent = ''; show(r); if (r.way === 'guest') ZeroLogin.offer({ into: document.querySelector('main'), done: show }); }
   catch (e) { $('#note').textContent = e.code === 'stopped' ? 'Stopped. You can choose another way.' : e.code === 'wrong' ? 'This signature does not fit. You are not signed in.' : 'That did not work here. Another way will.'; }
 }
 document.querySelectorAll('[data-way]').forEach(b => b.onclick = () => go(b.dataset.way));

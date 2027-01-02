@@ -6,6 +6,8 @@
    await ZeroLogin.signIn('guest')       -> {way, id, checked, proof}
    await ZeroLogin.signIn('passkey')        also 'solana', 'ethereum' (add {wallet: name} when there are several)
    ZeroLogin.current()  ZeroLogin.forget()
+   ZeroLogin.offer()                     one thin line at the bottom edge, called after the first useful result. It covers no menu,
+                                         a tap on x closes it for 30 days, and somebody who is signed in never sees it.
 
    checked: true = the signature was checked on this device; null = this device can not check it, the server has to.
    For accounts on a server: give setup({nonce: async () => one-time number from your server}) and send `proof` there.
@@ -165,6 +167,18 @@
     },
     current() { return read().now || null; },
     forget() { const d = read(); delete d.now; delete d.guest; write(d); },
+    offer(o = {}) {
+      const d = read(), t = Object.assign({ text: 'Keep this for next time?', yes: 'One tap', close: 'Close', way: 'passkey', days: 30 }, o);
+      if ((d.now && d.now.way !== 'guest') || Date.now() < (d.quiet || 0) || document.getElementById('zl-offer') || !this.ways().find(x => x.id === t.way && x.ready)) return null;
+      const box = document.createElement('div'), say = document.createElement('span'), yes = document.createElement('button'), no = document.createElement('button');
+      box.id = 'zl-offer'; box.setAttribute('role', 'region'); box.setAttribute('aria-label', t.text);
+      box.style.cssText = 'position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));z-index:5;display:flex;align-items:center;gap:8px;max-width:440px;margin:12px auto;padding:4px 4px 4px 16px;border-radius:999px;background:#fff;color:#3d2a4f;border:2px solid #f0d9ee;box-shadow:0 4px 14px #0002;font:600 15px/1.3 inherit;font-family:inherit';
+      const B = 'min-width:44px;min-height:44px;width:auto;margin:0;padding:0 14px;border:0;border-radius:999px;font:inherit;cursor:pointer;box-shadow:none;display:block;text-align:center;';
+      say.textContent = t.text; say.style.flex = '1'; yes.type = no.type = 'button'; yes.textContent = t.yes; yes.style.cssText = B + 'background:#ffd1e6;color:#3d2a4f'; no.textContent = '\u00d7'; no.setAttribute('aria-label', t.close); no.style.cssText = B + 'background:none;color:#6b5580;font-size:22px';
+      yes.onclick = async () => { try { const r = await this.signIn(t.way); box.remove(); if (t.done) t.done(r); } catch (e) { if (t.fail) t.fail(e); } };
+      no.onclick = () => { const q = read(); q.quiet = Date.now() + t.days * 864e5; write(q); box.remove(); };
+      box.append(say, yes, no); (t.into || document.body).append(box); return box;
+    },
     walletPage: url => 'https://phantom.com/ul/browse/' + encodeURIComponent(url || location.href) + '?ref=' + encodeURIComponent(location.origin)
   };
 })(window);
