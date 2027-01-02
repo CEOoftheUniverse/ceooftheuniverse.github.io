@@ -21,7 +21,7 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:700;padding:8px 0;min-he
 <svg class="pal" viewBox="0 0 96 84" aria-hidden="true"><path d="M48 8c20 0 37 26 37 46 0 15-15 23-37 23S11 69 11 54C11 34 28 8 48 8z" fill="#fff" stroke="#f3b6d6" stroke-width="3"/><path d="M34 62h28v15H34z" fill="#5b7f6a"/><circle cx="35" cy="44" r="4" fill="#3d2a4f"/><circle cx="61" cy="44" r="4" fill="#3d2a4f"/><circle cx="27" cy="52" r="5" fill="#ffb9d5"/><circle cx="69" cy="52" r="5" fill="#ffb9d5"/><path d="M42 50q6 6 12 0" fill="none" stroke="#3d2a4f" stroke-width="3" stroke-linecap="round"/></svg>
 <h1>One tap and you are in</h1><p class="sub">No password, no e-mail, nothing to pay.</p>
 <div id="in" class="card" hidden role="status"></div>
-<p id="note" role="status"></p>
+<div id="slot"></div><p id="note" role="status"></p>
 <button class="first" data-way="guest"><span class="i">🌸</span><span><b>Start right away</b><small>No account. Everything stays on this phone.</small></span></button>
 <button data-way="passkey"><span class="i">🙂</span><span><b>My face or fingerprint</b><small id="pk">Your phone makes a key and keeps it. Nobody can guess it.</small></span></button>
 <div id="wallets"></div>
@@ -56,7 +56,7 @@ function show(r) {
 }
 async function go(way, o) {
   $('#note').textContent = way === 'guest' ? '' : 'Your phone or wallet is asking you now…';
-  try { const r = await ZeroLogin.signIn(way, o); $('#note').textContent = ''; show(r); if (r.way === 'guest') ZeroLogin.offer({ into: document.querySelector('main'), done: show }); }
+  try { const r = await ZeroLogin.signIn(way, o); $('#note').textContent = ''; show(r); if (r.way === 'guest') ZeroLogin.offer({ into: $('#slot'), done: show }); }
   catch (e) { $('#note').textContent = e.code === 'stopped' ? 'Stopped. You can choose another way.' : e.code === 'wrong' ? 'This signature does not fit. You are not signed in.' : 'That did not work here. Another way will.'; }
 }
 document.querySelectorAll('[data-way]').forEach(b => b.onclick = () => go(b.dataset.way));
